@@ -101,7 +101,7 @@
       "rtPct": 63,
       "sec": 1376,
       "label": "第1刷",
-      "snapshot": "history/round-1-independent.cpp",
+      "snapshot": "solution-v1-r1-independent.cpp",
       "codeSha256": "39f1468f0fba36cd"
     },
     {
@@ -124,7 +124,7 @@
       "rtPct": 79,
       "sec": 1529,
       "label": "第1刷优化",
-      "snapshot": "history/round-1-opt1-independent.cpp",
+      "snapshot": "solution-v2-r1-opt1-independent.cpp",
       "codeSha256": "cad1ba8d25d97c95"
     }
   ]

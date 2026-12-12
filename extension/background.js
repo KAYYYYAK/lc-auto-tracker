@@ -1,6 +1,6 @@
 importScripts('nc150-catalog.js');
 
-const WORKFLOW_YAML = "name: AI Review & Repository Index Sync\n\non:\n  push:\n    paths:\n      - 'solutions/**/solution.*'\n      - 'solutions/**/history/**'\n      - 'solutions/**/meta.json'\n      - 'solutions/**/ai-review.md'\n      - 'solutions/**/notes.md'\n      - 'tools/**'\n      - 'extension/nc150-catalog.js'\n      - '.github/workflows/ai-review.yml'\n  workflow_dispatch:\n\npermissions:\n  contents: write\n\n# 索引与 AI 评审由 tools/ 单一生成（tools/build_indexes.py + tools/ai_review.py），\n# 本工作流只负责调用它们并提交派生产物，不再内嵌第二份生成逻辑。\n# 一次 AC 会连续产生多个 push；每个 run 都基于远端最新 head 全量重建，\n# 因此取消被取代的中间 run 是安全的（cancel-in-progress: true）。\n# 触发路径只包含结构化数据源，不包含 README.md / docs/*.md 等派生索引，\n# 再叠加下方的 bot actor 守卫，避免生成提交自触发形成循环。\nconcurrency:\n  group: lc-index-sync-${{ github.ref }}\n  cancel-in-progress: true\n\njobs:\n  review-and-index:\n    if: github.actor != 'github-actions[bot]'\n    runs-on: ubuntu-latest\n    env:\n      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}\n      GEMINI_MODEL: ${{ vars.GEMINI_MODEL != '' && vars.GEMINI_MODEL || 'gemini-3.5-flash-lite' }}\n      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}\n      DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}\n      GLM_API_KEY: ${{ secrets.GLM_API_KEY }}\n      GLM_MODEL: ${{ vars.GLM_MODEL != '' && vars.GLM_MODEL || 'glm-5.3-flashx' }}\n      GLM_BASE_URL: ${{ vars.GLM_BASE_URL }}\n    steps:\n      - name: Checkout repository\n        uses: actions/checkout@v6\n        with:\n          fetch-depth: 0\n\n      - name: Fast-forward to latest remote head\n        run: |\n          git config user.name \"github-actions[bot]\"\n          git config user.email \"41898282+github-actions[bot]@users.noreply.github.com\"\n          git fetch origin \"${GITHUB_REF_NAME}\"\n          git reset --hard \"origin/${GITHUB_REF_NAME}\"\n\n      - name: Commit & Push Indexes (with retry on race)\n        run: |\n          git config user.name \"github-actions[bot]\"\n          git config user.email \"41898282+github-actions[bot]@users.noreply.github.com\"\n          ok=0\n          for attempt in 1 2 3; do\n            echo \"::group::Rebuild indexes (attempt ${attempt})\"\n            python3 tools/ai_review.py || echo \"::warning::AI review failed - continuing to rebuild indexes (already-written reviews are still committed below)\"\n            python3 tools/build_indexes.py || { echo \"::error::index rebuild script failed\"; exit 1; }\n            python3 tools/build_indexes.py --check || { echo \"::error::generated indexes are not idempotent\"; exit 1; }\n            echo \"::endgroup::\"\n\n            git add README.md docs solutions\n            if git diff --cached --quiet; then\n              echo \"No index changes detected (attempt ${attempt})\"\n            else\n              git commit -m \"docs(sync): update root README, topic indexes & AI review\"\n            fi\n\n            if git push origin \"HEAD:${GITHUB_REF_NAME}\"; then\n              echo \"✅ Push succeeded (attempt ${attempt})\"\n              ok=1\n              break\n            fi\n\n            # push 被拒（与其他推送产生竞态）：丢弃本地可重建的同步提交，\n            # 快进到远端最新 head 后重新生成索引再推，直到收敛。\n            echo \"⚠️ Push rejected (attempt ${attempt}) — resetting to remote head and retrying\"\n            git fetch origin \"${GITHUB_REF_NAME}\"\n            git reset --hard \"origin/${GITHUB_REF_NAME}\"\n          done\n\n          if [ \"${ok}\" != \"1\" ]; then\n            echo \"::error::failed to push index sync after 3 attempts (persistent write contention)\"\n            exit 1\n          fi\n";
+const WORKFLOW_YAML = "name: AI Review & Repository Index Sync\n\non:\n  push:\n    paths:\n      - 'solutions/**/solution.*'\n      - 'solutions/**/solution-v*.*'\n      - 'solutions/**/meta.json'\n      - 'solutions/**/ai-review.md'\n      - 'solutions/**/notes.md'\n      - 'tools/**'\n      - 'extension/nc150-catalog.js'\n      - '.github/workflows/ai-review.yml'\n  workflow_dispatch:\n\npermissions:\n  contents: write\n\n# 索引与 AI 评审由 tools/ 单一生成（tools/build_indexes.py + tools/ai_review.py），\n# 本工作流只负责调用它们并提交派生产物，不再内嵌第二份生成逻辑。\n# 一次 AC 会连续产生多个 push；每个 run 都基于远端最新 head 全量重建，\n# 因此取消被取代的中间 run 是安全的（cancel-in-progress: true）。\n# 触发路径只包含结构化数据源，不包含 README.md / docs/*.md 等派生索引，\n# 再叠加下方的 bot actor 守卫，避免生成提交自触发形成循环。\nconcurrency:\n  group: lc-index-sync-${{ github.ref }}\n  cancel-in-progress: true\n\njobs:\n  review-and-index:\n    if: github.actor != 'github-actions[bot]'\n    runs-on: ubuntu-latest\n    env:\n      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}\n      GEMINI_MODEL: ${{ vars.GEMINI_MODEL != '' && vars.GEMINI_MODEL || 'gemini-3.5-flash-lite' }}\n      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}\n      DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}\n      GLM_API_KEY: ${{ secrets.GLM_API_KEY }}\n      GLM_MODEL: ${{ vars.GLM_MODEL != '' && vars.GLM_MODEL || 'glm-5.3-flashx' }}\n      GLM_BASE_URL: ${{ vars.GLM_BASE_URL }}\n    steps:\n      - name: Checkout repository\n        uses: actions/checkout@v6\n        with:\n          fetch-depth: 0\n\n      - name: Fast-forward to latest remote head\n        run: |\n          git config user.name \"github-actions[bot]\"\n          git config user.email \"41898282+github-actions[bot]@users.noreply.github.com\"\n          git fetch origin \"${GITHUB_REF_NAME}\"\n          git reset --hard \"origin/${GITHUB_REF_NAME}\"\n\n      - name: Commit & Push Indexes (with retry on race)\n        run: |\n          git config user.name \"github-actions[bot]\"\n          git config user.email \"41898282+github-actions[bot]@users.noreply.github.com\"\n          ok=0\n          for attempt in 1 2 3; do\n            echo \"::group::Rebuild indexes (attempt ${attempt})\"\n            python3 tools/ai_review.py || echo \"::warning::AI review failed - continuing to rebuild indexes (already-written reviews are still committed below)\"\n            python3 tools/build_indexes.py || { echo \"::error::index rebuild script failed\"; exit 1; }\n            python3 tools/build_indexes.py --check || { echo \"::error::generated indexes are not idempotent\"; exit 1; }\n            echo \"::endgroup::\"\n\n            git add README.md docs solutions\n            if git diff --cached --quiet; then\n              echo \"No index changes detected (attempt ${attempt})\"\n            else\n              git commit -m \"docs(sync): update root README, topic indexes & AI review\"\n            fi\n\n            if git push origin \"HEAD:${GITHUB_REF_NAME}\"; then\n              echo \"✅ Push succeeded (attempt ${attempt})\"\n              ok=1\n              break\n            fi\n\n            # push 被拒（与其他推送产生竞态）：丢弃本地可重建的同步提交，\n            # 快进到远端最新 head 后重新生成索引再推，直到收敛。\n            echo \"⚠️ Push rejected (attempt ${attempt}) — resetting to remote head and retrying\"\n            git fetch origin \"${GITHUB_REF_NAME}\"\n            git reset --hard \"origin/${GITHUB_REF_NAME}\"\n          done\n\n          if [ \"${ok}\" != \"1\" ]; then\n            echo \"::error::failed to push index sync after 3 attempts (persistent write contention)\"\n            exit 1\n          fi\n";
 
 // NeetCode 150 & Blind 75 catalog — single source of truth (extension/nc150-catalog.js).
 // NC150_CATALOG: ordered rows [qid, title, diff, topic, slug, isBlind75(1/0)]; iterate this when order matters.
@@ -271,12 +271,16 @@ function labelAcEvents(events) {
 // 而不是丢弃——否则第一刷推上 GitHub 后，同轮优化（新 rt/mem/sec/hist、同一 roundId）
 // 永远推不上去，只剩 solution.cpp 被静默覆盖、遥测还是第一刷那一版。
 // 显著优化的留痕靠独立的 acEvents 累加表：事件不可变、按 id 去重追加，
-// 每条带自己的时间戳与源码快照（history/round-<刷次>[-opt<序号>]-<独立程度>.<ext>，
-// 如 round-1-independent.cpp / round-1-opt1-with-hint.cpp）。
+// 每条带自己的时间戳与源码版本文件：solution-v<全局版本号>-r<刷次>[-opt<序号>]-<独立程度>.<ext>，
+// 如 solution-v1-r1-independent.cpp / solution-v3-r1-opt2-with-hint.cpp。
+// 版本文件只新增、永不覆盖；远端已有的同内容文件（旧 solution.<ext>、已迁移的版本文件）
+// 经指纹核对后直接认领为该事件的 snapshot，不重复上传。
 // 顺序保持「远端原有 → 本地新增」，不做重排序，保证生成结果稳定可 diff。
 // 返回 { content, snapshots }：snapshots 是 meta 落盘前需先推送的源码快照
 // （先推快照后推 meta：中途失败重试时事件尚未入远端，不会留下「有事件无代码」的半成品）。
-async function buildMeta(payload, remoteText) {
+// existing：{ names: 远端题目目录现有文件名[], unclaimedContents: {文件名: 内容} }
+// unclaimedContents 只含「远端事件尚未认领」的文件内容（旧 solution.<ext>、迁移后的版本文件等）。
+async function buildMeta(payload, remoteText, existing = {}) {
   const rounds = [];
   const indexByKey = new Map();
   const putRound = (rec, replace) => {
@@ -398,8 +402,23 @@ async function buildMeta(payload, remoteText) {
     .sort((a, b) => ((a.e.atMs || 0) - (b.e.atMs || 0)) || (a.i - b.i))
     .map((x) => x.e);
 
-  // 新事件（远端还没有的）补源码指纹 + 快照路径；有本地源码才生成快照。
+  // 新事件（远端还没有的）补源码指纹 + 版本文件路径；有本地源码才生成新版本文件。
+  // 版本号 v<N> 在题目内全局递增、永不复用：从远端已有文件名与事件 snapshot 路径取最大值，
+  // 旧式 solution.<ext> 计为 v1（其后第一个新版本是 v2）。
   const labelled = labelAcEvents(sortedEvents);
+  const existingNames = Array.isArray(existing.names) ? existing.names : [];
+  const unclaimedContents = existing.unclaimedContents || {};
+  const claimedNames = new Set();
+  let versionCounter = 0;
+  const bumpVersionFromName = (name) => {
+    const m = String(name || '').match(/solution-v(\d+)-/);
+    if (m) versionCounter = Math.max(versionCounter, Number(m[1]));
+  };
+  existingNames.forEach(bumpVersionFromName);
+  remoteEvents.forEach((e) => bumpVersionFromName((e.snapshot || '').split('/').pop()));
+  const hasLegacySolutionFile = existingNames.some((n) => /^solution\.[^/]+$/.test(n));
+  if (versionCounter === 0 && hasLegacySolutionFile) versionCounter = 1;
+
   const snapshots = [];
   const finalEvents = [];
   for (const ev of labelled) {
@@ -413,10 +432,24 @@ async function buildMeta(payload, remoteText) {
       // 事件带 codeHash 时，必须与本地现存源码同源才生成快照，否则宁缺毋滥
       // （补录的第一刷事件配上优化后的代码会误导复盘）。无指纹的存量事件按现存源码处理。
       const hashOk = !ev.codeHash || !srcRound || !srcRound.code || ev.codeHash === fnv1aHex(srcRound.code);
-      if (srcRound && srcRound.code && hashOk) {
+      // 优先认领远端已有文件：内容指纹与本事件相同（如旧 solution.<ext>、迁移后已改名的版本文件）就直接引用，不重复上传。
+      const wantHash = ev.codeHash || (srcRound && srcRound.code ? fnv1aHex(srcRound.code) : '');
+      let claimedName = '';
+      if (wantHash) {
+        for (const [name, content] of Object.entries(unclaimedContents)) {
+          if (claimedNames.has(name) || !content) continue;
+          if (fnv1aHex(content) === wantHash) { claimedName = name; break; }
+        }
+      }
+      if (claimedName) {
+        claimedNames.add(claimedName);
+        out.snapshot = claimedName;
+        if (!out.codeSha256) out.codeSha256 = await sha256Hex(unclaimedContents[claimedName]);
+      } else if (srcRound && srcRound.code && hashOk) {
         const ext = LANG_EXT_MAP[String(ev.lang || srcRound.lang || 'cpp').toLowerCase()] || 'txt';
-        const fname = `round-${ev.brush}${ev.optSeq ? `-opt${ev.optSeq}` : ''}-${hintSlugOf(ev.hint)}.${ext}`;
-        out.snapshot = `history/${fname}`;
+        versionCounter += 1;
+        const fname = `solution-v${versionCounter}-r${ev.brush}${ev.optSeq ? `-opt${ev.optSeq}` : ''}-${hintSlugOf(ev.hint)}.${ext}`;
+        out.snapshot = fname;
         out.codeSha256 = await sha256Hex(srcRound.code);
         snapshots.push({ eventId: ev.id, pathTail: out.snapshot, code: srcRound.code });
       }
@@ -460,6 +493,27 @@ async function fetchRemoteText(settings, filePath) {
   }
 }
 
+// 列出远端题目目录下的文件（只取文件名）。目录不存在按空处理；其他错误直接抛出——
+// 版本号是从这里取最大值来分配的，列不准就可能撞名覆盖，所以宁可失败也不盲推。
+async function fetchFolderFileNames(settings, folderPath) {
+  const branch = (settings.ghBranch || 'main').trim();
+  const apiUrl = `https://api.github.com/repos/${encodeURIComponent(settings.ghOwner.trim())}/${encodeURIComponent(settings.ghRepo.trim())}/contents/${encodeRepoPath(folderPath)}`;
+  const resp = await fetch(`${apiUrl}?ref=${encodeURIComponent(branch)}`, {
+    method: 'GET',
+    headers: {
+      'Authorization': `Bearer ${settings.ghToken.trim()}`,
+      'Accept': 'application/vnd.github+json'
+    }
+  });
+  if (resp.status === 404) return [];
+  if (!resp.ok) {
+    throw new Error(`GitHub GET ${folderPath} ${resp.status}: ${(await resp.text()).slice(0, 120)}`);
+  }
+  const info = await resp.json();
+  if (!Array.isArray(info)) return [];
+  return info.filter((x) => x && x.type === 'file' && typeof x.name === 'string').map((x) => x.name);
+}
+
 async function handleGitHubPush(payload, force = false) {
   const settings = await getSettings();
   if (!force && !settings.ghEnabled) {
@@ -484,23 +538,33 @@ async function handleGitHubPush(payload, force = false) {
   const cleanQid = qid ? String(qid).replace(/\D/g, '') : (SLUG_TO_QID[slug] ? String(SLUG_TO_QID[slug]) : '');
   const folderName = cleanQid ? `${cleanQid.padStart(4, '0')}-${slug}` : slug;
   const folderPath = baseDir ? `${baseDir}/${folderName}` : folderName;
-  const langKey = String(current.lang || 'cpp').toLowerCase();
-  const ext = LANG_EXT_MAP[langKey] || langKey || 'txt';
   const dispName = cleanQid ? `${cleanQid}. ${title || slug}` : (title || slug);
 
   // 扩展只推送结构化数据源；README.md / docs/*.md 等派生索引一律不写，
   // 由 CI 的 tools/build_indexes.py 单一生成（见 ai-review.yml 的触发路径）。
-  await upsertGitHubFile(
-    settings,
-    `${folderPath}/solution.${ext}`,
-    current.code,
-    `feat(lc): ${dispName} (${current.rt || 'AC'})`
-  );
-
-  // meta.json：合并远端已有轮次 + 本地轮次（同 roundId 本地替换远端，优化遥测不再被丢弃），
-  // 并累加显著 AC 事件。新事件的源码快照必须先于 meta 推送，失败重试时可重推、不会出现缺代码的事件。
+  // 源码一律存为新的版本文件（solution-v<N>-...），永不覆盖已有文件——「最新版」由 meta 的
+  // acEvents 与 tools 的 pick_code_file（取最大版本号）判定，不再靠覆盖单个 solution.<ext>。
   const remoteMeta = await fetchRemoteText(settings, `${folderPath}/meta.json`);
-  const meta = await buildMeta({ ...payload, qid: cleanQid }, remoteMeta);
+  const existingNames = await fetchFolderFileNames(settings, folderPath);
+  // 未被远端事件认领的既有代码文件（旧 solution.<ext>、迁移后的版本文件）逐个取内容，
+  // 供 buildMeta 按指纹认领，避免同内容重复上传为新版本。
+  const claimedRemoteNames = new Set();
+  try {
+    const parsedRemote = remoteMeta ? JSON.parse(remoteMeta) : null;
+    const evs = parsedRemote && Array.isArray(parsedRemote.acEvents) ? parsedRemote.acEvents : [];
+    evs.forEach((e) => { if (e && e.snapshot) claimedRemoteNames.add(String(e.snapshot).split('/').pop()); });
+  } catch (e) { /* meta 损坏时按无认领处理，走指纹生成新版本 */ }
+  const unclaimedContents = {};
+  for (const name of existingNames) {
+    if (claimedRemoteNames.has(name)) continue;
+    if (!/^solution[^/]*\.[^/]+$/.test(name)) continue;
+    try {
+      const content = await fetchRemoteText(settings, `${folderPath}/${name}`);
+      if (content) unclaimedContents[name] = content;
+    } catch (e) { /* 取不到内容就当不存在该候选，宁可生成新版本文件也不冒认 */ }
+  }
+  const meta = await buildMeta({ ...payload, qid: cleanQid }, remoteMeta, { names: existingNames, unclaimedContents });
+  // 新版本文件必须先于 meta 推送：失败重试时事件尚未入远端，版本号不会被跳号占用，也不会出现「有事件无代码」。
   let snapshotCount = 0;
   for (const snap of meta.snapshots) {
     await upsertGitHubFile(

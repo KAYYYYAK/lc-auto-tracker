@@ -4,7 +4,7 @@ on:
   push:
     paths:
       - 'solutions/**/solution.*'
-      - 'solutions/**/history/**'
+      - 'solutions/**/solution-v*.*'
       - 'solutions/**/meta.json'
       - 'solutions/**/ai-review.md'
       - 'solutions/**/notes.md'

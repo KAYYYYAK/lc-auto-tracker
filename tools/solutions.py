@@ -2,9 +2,10 @@
 """读取 solutions/<题目>/ 下的结构化数据。
 
 数据源（唯一真相）：
-  solution.<ext>   代码（最新一轮 AC 的源码）
+  solution-v<N>-r<brush>[-opt<k>]-<hint>.<ext>
+                   代码版本（每次推上去的不同版本新增一个文件，永不覆盖；最新版 = 最大版本号；
+                   存量旧命名 solution.<ext> 视为 v1，迁移时改名为版本文件）
   meta.json        遥测（每轮一行 rounds + 每一次显著 AC 的累加事件 acEvents，扩展自动写入）
-  history/         每次推上去的不同源码版本的快照（文件名 round-<刷次>[-opt<序号>]-<独立程度>.<ext>，可缺失）
   ai-review.md     AI 评审（含源码 hash，幂等）
   notes.md         手写笔记（永不覆盖）
 
@@ -114,20 +115,40 @@ LANG_EXT_MAP = {
 }
 
 
+VERSIONED_RE = re.compile(r"^solution-v(\d+)(?:-.*)?\.([^./]+)$")
+LEGACY_CODE_RE = re.compile(r"^solution\.([^./]+)$")
+
+
 def pick_code_file(dpath: Path, lang: str | None = None) -> str | None:
-    """统一的代码文件选取：优先最新轮语言对应的扩展名，其次按文件名排序的第一个 solution.*。
+    """统一的代码文件选取（「最新版」= 版本号最大的文件）：
+
+    优先取最新轮语言扩展名对应的最大版本号文件；没有该扩展名的版本文件时取整体最大版本；
+    只有旧命名 solution.<ext> 时按语言扩展名优先、否则取排序第一个。
 
     索引生成与 AI 评审共用这一规则，避免两边选到不同文件（多语言目录时尤其明显）。
     """
-    names = sorted(p.name for p in dpath.iterdir() if p.is_file() and p.name.startswith("solution."))
+    names = sorted(p.name for p in dpath.iterdir() if p.is_file() and p.name.startswith("solution"))
     if not names:
         return None
     ext = LANG_EXT_MAP.get(str(lang).strip().lower()) if lang else None
+    versioned = []
+    for n in names:
+        m = VERSIONED_RE.match(n)
+        if m:
+            versioned.append((int(m.group(1)), m.group(2), n))
+    if versioned:
+        if ext:
+            same_ext = [(v, n) for v, e, n in versioned if e == ext]
+            if same_ext:
+                return max(same_ext)[1]
+        return max(versioned)[2]
+    legacy = [n for n in names if LEGACY_CODE_RE.match(n)]
+    pool = legacy or names
     if ext:
         preferred = f"solution.{ext}"
-        if preferred in names:
+        if preferred in pool:
             return preferred
-    return names[0]
+    return pool[0]
 
 
 def _pick_code_file(dpath: Path) -> str | None:

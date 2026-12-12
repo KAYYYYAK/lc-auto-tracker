@@ -48,7 +48,7 @@
 | ⬜ | 155 | [Min Stack](https://leetcode.com/problems/min-stack/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 150 | [Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 22 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Medium | `NC 150` | — | — | — |
-| ✅ | 739 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Medium | `NC 150` | 🧠 独立无提示 | 12ms (97%) | [Code](../solutions/0739-daily-temperatures/solution.cpp) · [详情](../solutions/0739-daily-temperatures/README.md) |
+| ✅ | 739 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Medium | `NC 150` | 🧠 独立无提示 | 12ms (97%) | [Code](../solutions/0739-daily-temperatures/solution-v1-r1-independent.cpp) · [详情](../solutions/0739-daily-temperatures/README.md) |
 | ⬜ | 853 | [Car Fleet](https://leetcode.com/problems/car-fleet/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 84 | [Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) | Hard | `NC 150` | — | — | — |
 
@@ -56,7 +56,7 @@
 
 | 状态 | 题号 | 题目名称 | 难度 | 题单标签 | 独立程度 | AC 性能 | 源码与解析 |
 | :---: | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
-| ✅ | 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Easy | `NC 150` | 🧠 独立无提示 | 0ms (100%) | [Code](../solutions/0704-binary-search/solution.cpp) · [详情](../solutions/0704-binary-search/README.md) |
+| ✅ | 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Easy | `NC 150` | 🧠 独立无提示 | 0ms (100%) | [Code](../solutions/0704-binary-search/solution-v1-r1-independent.cpp) · [详情](../solutions/0704-binary-search/README.md) |
 | ⬜ | 74 | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 875 | [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 153 | [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | Medium | `Blind 75` `NC 150` | — | — | — |
@@ -112,7 +112,7 @@
 
 | 状态 | 题号 | 题目名称 | 难度 | 题单标签 | 独立程度 | AC 性能 | 源码与解析 |
 | :---: | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
-| ✅ | 703 | [Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/) | Easy | `NC 150` | 🧠 独立无提示 | 18ms (79%) | [Code](../solutions/0703-kth-largest-element-in-a-stream/solution.cpp) · [详情](../solutions/0703-kth-largest-element-in-a-stream/README.md) |
+| ✅ | 703 | [Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/) | Easy | `NC 150` | 🧠 独立无提示 | 18ms (79%) | [Code](../solutions/0703-kth-largest-element-in-a-stream/solution-v2-r1-opt1-independent.cpp) · [详情](../solutions/0703-kth-largest-element-in-a-stream/README.md) |
 | ⬜ | 1046 | [Last Stone Weight](https://leetcode.com/problems/last-stone-weight/) | Easy | `NC 150` | — | — | — |
 | ⬜ | 973 | [K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 215 | [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | Medium | `NC 150` | — | — | — |
@@ -168,7 +168,7 @@
 | 状态 | 题号 | 题目名称 | 难度 | 题单标签 | 独立程度 | AC 性能 | 源码与解析 |
 | :---: | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
 | ⬜ | 70 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | Easy | `Blind 75` `NC 150` | — | — | — |
-| ✅ | 746 | [Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs/) | Easy | `NC 150` | 🧠 独立无提示 | 0ms (100%) | [Code](../solutions/0746-min-cost-climbing-stairs/solution.cpp) · [详情](../solutions/0746-min-cost-climbing-stairs/README.md) |
+| ✅ | 746 | [Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs/) | Easy | `NC 150` | 🧠 独立无提示 | 0ms (100%) | [Code](../solutions/0746-min-cost-climbing-stairs/solution-v1-r1-independent.cpp) · [详情](../solutions/0746-min-cost-climbing-stairs/README.md) |
 | ⬜ | 198 | [House Robber](https://leetcode.com/problems/house-robber/) | Medium | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 213 | [House Robber II](https://leetcode.com/problems/house-robber-ii/) | Medium | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 5 | [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | Medium | `Blind 75` `NC 150` | — | — | — |
