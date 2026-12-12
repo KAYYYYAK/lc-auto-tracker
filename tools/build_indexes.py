@@ -79,6 +79,30 @@ def _parse_mem_mb(text) -> float | None:
     return val * 1024 if unit == "gb" else val / 1024 if unit == "kb" else val
 
 
+def _sec_num(v) -> float | None:
+    try:
+        return float(v)
+    except (TypeError, ValueError):
+        return None
+
+
+def _event_duration(prev, cur) -> str:
+    """事件净耗时：该轮从开始到这次 AC 的累计秒数折算分钟（与轮次表口径一致，至少 1 分钟）。
+    同一轮内的后续事件（如第一刷优化）再标注相对上一条多了多少分钟——优化必然发生在
+    首刷 AC 之后，累计耗时只会更长。复刷是新轮次、秒数重新计起，不标增量。"""
+    sec = _sec_num(cur.get("sec"))
+    if sec is None:
+        return DASH
+    cell = f"{max(1, round(sec / 60))} 分钟"
+    if prev is not None and cur.get("roundId") and prev.get("roundId") == cur.get("roundId"):
+        p_sec = _sec_num(prev.get("sec"))
+        if p_sec is not None and sec >= p_sec:
+            d_mins = round((sec - p_sec) / 60)
+            if d_mins >= 1:
+                cell += f"（+{d_mins}）"
+    return cell
+
+
 def _event_delta(prev, cur) -> str:
     """相对上一条 AC 事件的变化：用时降幅（绝对值优先）+ Beats 变化。无可比数据时返回 —。"""
     parts = []
@@ -302,11 +326,12 @@ def render_solution_readme(s: Solution) -> str:
         "",
         "## 🪜 每一刷 AC 累加记录（第一刷 → 第一刷优化 → 第二刷 …）",
         "",
-        "> 每次推上去的不同源码版本累加一行，带独立日期、独立程度与源码版本文件（文件名含版本号、刷次与独立程度）；"
+        "> 每次推上去的不同源码版本累加一行，带独立日期、净耗时（本轮累计到这次 AC 的分钟数）、"
+        "独立程度与源码版本文件（文件名含版本号、刷次与独立程度）；"
         "性能明显提升的那次标 ★。同源码重复推送不新增行。",
         "",
-        "| 标签 | 日期时间 | 类型 | 独立程度 | 运行用时 | 内存 | 较上一条 AC 的变化 | 代码 |",
-        "| :--- | :--- | :--- | :--- | :---: | :---: | :--- | :---: |",
+        "| 标签 | 日期时间 | 类型 | 独立程度 | 净耗时 | 运行用时 | 内存 | 较上一条 AC 的变化 | 代码 |",
+        "| :--- | :--- | :--- | :--- | :---: | :---: | :---: | :--- | :---: |",
     ]
     kind_disp = {"first": "首次AC", "opt": "优化", "review": "复刷"}
     for i, e in enumerate(events):
@@ -318,12 +343,13 @@ def render_solution_readme(s: Solution) -> str:
         elif i == len(events) - 1 and s.code_file:
             code_cell = f"[Code]({s.code_file})"
         delta = _event_delta(events[i - 1], e) if i > 0 else "—（首条）"
+        dur = _event_duration(events[i - 1] if i > 0 else None, e)
         lines.append(
             f"| {e['label']} | {when} | {kind_disp.get(e['kind'], e['kind'])}{' ★显著' if e.get('improved') else ''} "
-            f"| {e.get('hint') or '-'} | {e.get('rt') or '-'} | {e.get('mem') or '-'} | {delta} | {code_cell} |"
+            f"| {e.get('hint') or '-'} | {dur} | {e.get('rt') or '-'} | {e.get('mem') or '-'} | {delta} | {code_cell} |"
         )
     if not events:
-        lines.append(f"| {DASH} | {DASH} | {DASH} | {DASH} | {DASH} | {DASH} | {DASH} | {DASH} |")
+        lines.append(f"| {DASH} | {DASH} | {DASH} | {DASH} | {DASH} | {DASH} | {DASH} | {DASH} | {DASH} |")
 
     lines += [
         "",
