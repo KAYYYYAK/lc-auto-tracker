@@ -11,14 +11,11 @@ public:
         if (pq.size() < capSize) {
             pq.push(val);
             return pq.top();
-        } 
-        else if (pq.top() < val) {
+        } else if (pq.top() < val) {
             pq.pop();
             pq.push(val);
-            return pq.top();
-        } else {
-            return pq.top();
         }
+        return pq.top();
     }
 
 private:
