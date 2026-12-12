@@ -2,7 +2,7 @@
 <!-- generator: tools/build_indexes.py -->
 # 📚 按题型分类刷题索引 (NeetCode 150 & 扩展题库)
 
-- **总计已 AC**: **3** 题 | **NeetCode 150**: **3/150** | **Blind 75**: **0/75**
+- **总计已 AC**: **4** 题 | **NeetCode 150**: **4/150** | **Blind 75**: **0/75**
 - **返回仓库首页**: [README.md](../README.md) | **Blind 75 专属清单**: [blind-75.md](./blind-75.md)
 
 ## Arrays & Hashing (0/9)
@@ -108,11 +108,11 @@
 | ⬜ | 211 | [Design Add and Search Words Data Structure](https://leetcode.com/problems/design-add-and-search-words-data-structure/) | Medium | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 212 | [Word Search II](https://leetcode.com/problems/word-search-ii/) | Hard | `Blind 75` `NC 150` | — | — | — |
 
-## Heap / Priority Queue (0/7)
+## Heap / Priority Queue (1/7)
 
 | 状态 | 题号 | 题目名称 | 难度 | 题单标签 | 独立程度 | AC 性能 | 源码与解析 |
 | :---: | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
-| ⬜ | 703 | [Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/) | Easy | `NC 150` | — | — | — |
+| ✅ | 703 | [Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/) | Easy | `NC 150` | 🧠 独立无提示 | 20ms (63%) | [Code](../solutions/0703-kth-largest-element-in-a-stream/solution.cpp) · [详情](../solutions/0703-kth-largest-element-in-a-stream/README.md) |
 | ⬜ | 1046 | [Last Stone Weight](https://leetcode.com/problems/last-stone-weight/) | Easy | `NC 150` | — | — | — |
 | ⬜ | 973 | [K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 215 | [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | Medium | `NC 150` | — | — | — |
