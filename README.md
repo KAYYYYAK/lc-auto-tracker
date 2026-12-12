@@ -32,4 +32,4 @@
 | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
 | 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Binary Search | `NC150` | 🧠 独立无提示 | 第1刷 | 2026-12-12 | 0ms (100%) / 31.3MB (19%) | [Code](solutions/0704-binary-search/solution.cpp) · [详情](solutions/0704-binary-search/README.md) |
 | 739 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Stack | `NC150` | 🧠 独立无提示 | 第1刷 | 2026-12-12 | 12ms (97%) / 103.2MB (67%) | [Code](solutions/0739-daily-temperatures/solution.cpp) · [详情](solutions/0739-daily-temperatures/README.md) |
-| 746 | [Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs/) | 1-D DP | `NC150` | 🧠 独立无提示 | 第1刷 | 2026-12-12 | 0ms (100%) / 17.4MB (76%) | [Code](solutions/0746-min-cost-climbing-stairs/solution.cpp) · [详情](solutions/0746-min-cost-climbing-stairs/README.md) |
+| 746 | [Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs/) | 1-D DP | `NC150` | 🧠 独立无提示 | 第1刷 | 2026-12-13 | 0ms (100%) / 17.4MB (76%) | [Code](solutions/0746-min-cost-climbing-stairs/solution.cpp) · [详情](solutions/0746-min-cost-climbing-stairs/README.md) |
