@@ -112,7 +112,7 @@
 
 | 状态 | 题号 | 题目名称 | 难度 | 题单标签 | 独立程度 | AC 性能 | 源码与解析 |
 | :---: | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
-| ✅ | 703 | [Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/) | Easy | `NC 150` | 🧠 独立无提示 | 20ms (63%) | [Code](../solutions/0703-kth-largest-element-in-a-stream/solution.cpp) · [详情](../solutions/0703-kth-largest-element-in-a-stream/README.md) |
+| ✅ | 703 | [Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/) | Easy | `NC 150` | 🧠 独立无提示 | 18ms (79%) | [Code](../solutions/0703-kth-largest-element-in-a-stream/solution.cpp) · [详情](../solutions/0703-kth-largest-element-in-a-stream/README.md) |
 | ⬜ | 1046 | [Last Stone Weight](https://leetcode.com/problems/last-stone-weight/) | Easy | `NC 150` | — | — | — |
 | ⬜ | 973 | [K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 215 | [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | Medium | `NC 150` | — | — | — |
