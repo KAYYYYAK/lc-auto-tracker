@@ -68,17 +68,21 @@ def existing_sha(review_path: Path) -> str | None:
 MIN_REVIEW_CHARS = 300
 
 
+# 完整回答的结尾：句号/问号/感叹号、引号收尾（…风险。”）、括号、代码围栏、粗体收尾等都算正常收束。
+_REVIEW_ENDINGS = ("。", ".", "！", "!", "？", "?", "」", "』", "”", '"', "'", "）", ")", "]", "}", "```", "**", "*", "`")
+
+
 def is_complete_review(text) -> bool:
     """评审是否完整：五段式 prompts 的正常产出实际在 500~1300 字且必含时间/空间复杂度；
-    66 字的截断残文（只有开场白）必然不满足。短文本再加一条结尾标点检查：
-    <600 字却断在半句（739 曾断在「面试者」）也判不完整，长文本则不卡结尾形式，
-    避免误杀排版特殊的完整回答。"""
+    66 字的截断残文（只有开场白）必然不满足。结尾检查不分长短：703 曾在第 5 段话术
+    中间断句（956 字、断在「在维护过程中」），739 曾断在「面试者」——被截断的回答
+    无论多长都不会以正常标点收尾。"""
     b = (text or "").strip()
     if len(b) < MIN_REVIEW_CHARS:
         return False
     if "时间" not in b or "空间" not in b:
         return False
-    if len(b) < 600 and not b.endswith(("。", ".", "」", "）", ")", "```")):
+    if not b.endswith(_REVIEW_ENDINGS):
         return False
     return True
 
