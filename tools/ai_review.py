@@ -3,8 +3,12 @@
 """为 solutions/<题目>/ 里新增或代码有改动的题解生成 AI 复杂度评审。
 
 输出：solutions/<题目>/ai-review.md
-文件头带 `<!-- ai-review-meta: source-sha256:... -->`，源码未变则跳过，
+文件头带 `<!-- ai-review-meta: source-sha256:... -->`，源码未变且已有评审完整则跳过，
 因此重试循环 / 重复触发都不会重复调用 LLM（幂等，不重复计费）。
+
+完整性校验：LLM 偶尔只回一段开头就截断（695 曾只剩 66 字）。这类残文不落盘、
+不写 sha，下次触发自动重生成；已存的残缺评审（sha 对得上但正文不完整）也会被识别并重生成，
+不会像以前那样被 sha 命中后永久跳过。
 
 手写笔记不受影响（notes.md），本脚本只写 ai-review.md。
 """
@@ -61,6 +65,39 @@ def existing_sha(review_path: Path) -> str | None:
     return None
 
 
+MIN_REVIEW_CHARS = 300
+
+
+def is_complete_review(text) -> bool:
+    """评审是否完整：五段式 prompts 的正常产出实际在 500~1300 字且必含时间/空间复杂度；
+    66 字的截断残文（只有开场白）必然不满足。短文本再加一条结尾标点检查：
+    <600 字却断在半句（739 曾断在「面试者」）也判不完整，长文本则不卡结尾形式，
+    避免误杀排版特殊的完整回答。"""
+    b = (text or "").strip()
+    if len(b) < MIN_REVIEW_CHARS:
+        return False
+    if "时间" not in b or "空间" not in b:
+        return False
+    if len(b) < 600 and not b.endswith(("。", ".", "」", "）", ")", "```")):
+        return False
+    return True
+
+
+def existing_review_incomplete(review_path: Path) -> bool:
+    """已存评审是否残缺（含文件不存在/为空）。sha 命中但正文残缺时必须重生成，
+    否则残文会被永久跳过（695 的故障形态）。
+    注意：这里直接读文件，不要用 read_ai_review——它的参数是目录、内部会再拼 AI_REVIEW_FILE。"""
+    if not review_path.exists():
+        return True
+    try:
+        text = review_path.read_text(encoding="utf-8").strip()
+    except Exception:
+        return True
+    if text.startswith(AI_META_PREFIX) and "-->" in text:
+        text = text.split("-->", 1)[-1].strip()
+    return not is_complete_review(text)
+
+
 def http_detail(exc) -> str:
     try:
         body = exc.read().decode("utf-8", "replace")[:400].replace("\n", " ")
@@ -85,7 +122,11 @@ def call_llm(prompt: str, env: dict) -> str:
         )
         with urllib.request.urlopen(req, timeout=60) as resp:
             data = json.loads(resp.read().decode())
-        return data["candidates"][0]["content"]["parts"][0]["text"]
+        cand = data["candidates"][0]
+        finish = cand.get("finishReason")
+        if finish and finish != "STOP":
+            raise RuntimeError(f"Gemini response truncated (finishReason={finish})")
+        return cand["content"]["parts"][0]["text"]
 
     if glm_key:
         model = env.get("GLM_MODEL", "").strip() or "glm-5.3-flashx"
@@ -104,7 +145,10 @@ def call_llm(prompt: str, env: dict) -> str:
             )
             try:
                 with urllib.request.urlopen(req, timeout=60) as resp:
-                    return json.loads(resp.read().decode())["choices"][0]["message"]["content"]
+                    choice = json.loads(resp.read().decode())["choices"][0]
+                if choice.get("finish_reason") == "length":
+                    raise RuntimeError("GLM response truncated (finish_reason=length)")
+                return choice["message"]["content"]
             except Exception as exc:  # noqa: BLE001
                 last = http_detail(exc)
         raise RuntimeError(f"all GLM endpoints failed: {last}")
@@ -122,9 +166,28 @@ def call_llm(prompt: str, env: dict) -> str:
             headers={"Content-Type": "application/json", "Authorization": f"Bearer {key}"},
         )
         with urllib.request.urlopen(req, timeout=60) as resp:
-            return json.loads(resp.read().decode())["choices"][0]["message"]["content"]
+            choice = json.loads(resp.read().decode())["choices"][0]
+        if choice.get("finish_reason") == "length":
+            raise RuntimeError("LLM response truncated (finish_reason=length)")
+        return choice["message"]["content"]
 
     return ""
+
+
+def generate_review(prompt: str, env: dict, attempts: int = 2) -> str:
+    """调用 LLM 并校验完整性：截断/残缺响应不算成功，重试 attempts 次；
+    全部失败抛 RuntimeError（由调用方记为 failed 且不落盘，下次触发自动再试）。"""
+    last_err = "empty response"
+    for _ in range(attempts):
+        try:
+            text = call_llm(prompt, env)
+        except Exception as exc:  # noqa: BLE001
+            last_err = str(exc)
+            continue
+        if is_complete_review(text):
+            return text.strip()
+        last_err = f"incomplete response ({len((text or '').strip())} chars)"
+    raise RuntimeError(last_err)
 
 
 def main() -> int:
@@ -151,9 +214,11 @@ def main() -> int:
             continue
         cur = sha_of(code)
         prev = existing_sha(dpath / AI_REVIEW_FILE)
-        if prev == cur:
+        if prev == cur and not existing_review_incomplete(dpath / AI_REVIEW_FILE):
             print(f"skip (unchanged): {dpath.name}")
             continue
+        if prev == cur:
+            print(f"regenerate (incomplete existing review): {dpath.name}")
         targets.append((dpath, code_file, code, cur))
 
     print(f"AI review targets: {', '.join(t[0].name for t in targets) if targets else '(none)'}")
@@ -170,12 +235,11 @@ def main() -> int:
     written, failed = [], []
     for dpath, code_file, code, cur in targets:
         try:
-            review = call_llm(PROMPT.format(path=code_file.as_posix(), code=code), os.environ).strip()
+            # 校验完整性并重试：截断残文绝不落盘（落盘并记 sha 后会被永久跳过）。
+            review = generate_review(PROMPT.format(path=code_file.as_posix(), code=code), os.environ)
         except Exception as exc:  # noqa: BLE001
             failed.append(f"{code_file.as_posix()}: {exc}")
             print(f"LLM review failed for {code_file}: {exc}")
-            continue
-        if not review:
             continue
         out = dpath / AI_REVIEW_FILE
         out.write_text(f"{AI_META_PREFIX} source-sha256:{cur} -->\n{review}\n", encoding="utf-8")
