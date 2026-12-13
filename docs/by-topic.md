@@ -207,7 +207,7 @@
 | ⬜ | 846 | [Hand of Straights](https://leetcode.com/problems/hand-of-straights/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 1899 | [Merge Triplets to Form Target Triplet](https://leetcode.com/problems/merge-triplets-to-form-target-triplet/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 763 | [Partition Labels](https://leetcode.com/problems/partition-labels/) | Medium | `NC 150` | — | — | — |
-| ✅ | 678 | [Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string/) | Medium | `NC 150` | 💡 看Tag/思路提示 | 2ms (12%) | [Code](../solutions/0678-valid-parenthesis-string/solution-v1-r1-independent.cpp) · [详情](../solutions/0678-valid-parenthesis-string/README.md) |
+| ✅ | 678 | [Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string/) | Medium | `NC 150` | 📖 看题解复现 | 0ms (100%) | [Code](../solutions/0678-valid-parenthesis-string/solution-v2-r1-opt2-from-editorial.cpp) · [详情](../solutions/0678-valid-parenthesis-string/README.md) |
 
 ## Intervals (0/6)
 

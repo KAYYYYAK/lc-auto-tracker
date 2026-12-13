@@ -30,7 +30,7 @@
 
 | 题号 | 题目名称 | 所属题型 | 题单 | 独立程度 | 轮次 | 最近日期 | AC 性能 (用时 / 内存) | 代码与评审 |
 | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| 678 | [Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string/) | Greedy | `NC150` | 💡 看Tag/思路提示 | 第1刷 | 2026-12-13 | 2ms (12%) / 10.9MB (5%) | [Code](solutions/0678-valid-parenthesis-string/solution-v1-r1-independent.cpp) · [详情](solutions/0678-valid-parenthesis-string/README.md) |
+| 678 | [Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string/) | Greedy | `NC150` | 📖 看题解复现 | 第1刷（+2优化） | 2026-12-13 | 0ms (100%) / 8MB (75%) | [Code](solutions/0678-valid-parenthesis-string/solution-v2-r1-opt2-from-editorial.cpp) · [详情](solutions/0678-valid-parenthesis-string/README.md) |
 | 684 | [Redundant Connection](https://leetcode.com/problems/redundant-connection/) | Graphs | `NC150` | 📖 看题解复现 | 第1刷（+2优化） | 2026-12-13 | 0ms (100%) / 13.1MB (56%) | [Code](solutions/0684-redundant-connection/solution-v2-r1-opt2-from-editorial.cpp) · [详情](solutions/0684-redundant-connection/README.md) |
 | 695 | [Max Area of Island](https://leetcode.com/problems/max-area-of-island/) | Graphs | `NC150` | 🧠 独立无提示 | 第1刷（+3优化） | 2026-12-13 | 1ms (86%) / 27.2MB (96%) | [Code](solutions/0695-max-area-of-island/solution-v2-r1-opt3-independent.cpp) · [详情](solutions/0695-max-area-of-island/README.md) |
 | 703 | [Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/) | Heap / Priority Queue | `NC150` | 🧠 独立无提示 | 第1刷（+1优化） | 2026-12-13 | 18ms (79%) / 32.9MB (78%) | [Code](solutions/0703-kth-largest-element-in-a-stream/solution-v2-r1-opt1-independent.cpp) · [详情](solutions/0703-kth-largest-element-in-a-stream/README.md) |
