@@ -9,8 +9,8 @@
 | 题单维度 | 已完成 | 总题数 | 完成率 | 快捷导航 |
 | :--- | :---: | :---: | :---: | :--- |
 | **Blind 75 核心题单** | **0** | 75 | **0.0%** | [查看 Blind 75 专属清单 →](docs/blind-75.md) |
-| **NeetCode 150 完整题单** | **7** | 150 | **4.7%** | [按 18 大题型分类浏览 →](docs/by-topic.md) |
-| **全仓库累计 AC 题目** | **7** | — | — | 包含题单外每日一题 / 公司高频题 |
+| **NeetCode 150 完整题单** | **8** | 150 | **5.3%** | [按 18 大题型分类浏览 →](docs/by-topic.md) |
+| **全仓库累计 AC 题目** | **8** | — | — | 包含题单外每日一题 / 公司高频题 |
 
 ## 🧩 各题型完成度速览
 
@@ -20,7 +20,7 @@
 | [Sliding Window](docs/by-topic.md) | 0/6 | 0% | [Stack](docs/by-topic.md) | 1/7 | 14% |
 | [Binary Search](docs/by-topic.md) | 1/7 | 14% | [Linked List](docs/by-topic.md) | 0/11 | 0% |
 | [Trees](docs/by-topic.md) | 0/15 | 0% | [Tries](docs/by-topic.md) | 0/3 | 0% |
-| [Heap / Priority Queue](docs/by-topic.md) | 1/7 | 14% | [Backtracking](docs/by-topic.md) | 0/9 | 0% |
+| [Heap / Priority Queue](docs/by-topic.md) | 2/7 | 29% | [Backtracking](docs/by-topic.md) | 0/9 | 0% |
 | [Graphs](docs/by-topic.md) | 2/13 | 15% | [Advanced Graphs](docs/by-topic.md) | 0/6 | 0% |
 | [1-D DP](docs/by-topic.md) | 1/12 | 8% | [2-D DP](docs/by-topic.md) | 0/11 | 0% |
 | [Greedy](docs/by-topic.md) | 1/8 | 13% | [Intervals](docs/by-topic.md) | 0/6 | 0% |
@@ -30,6 +30,7 @@
 
 | 题号 | 题目名称 | 所属题型 | 题单 | 独立程度 | 轮次 | 最近日期 | AC 性能 (用时 / 内存) | 代码与评审 |
 | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| 621 | [Task Scheduler](https://leetcode.com/problems/task-scheduler/) | Heap / Priority Queue | `NC150` | 🧠 独立无提示 | 第1刷 | 2026-12-13 | 41ms (34%) / 48.1MB (10%) | [Code](solutions/0621-task-scheduler/solution-v1-r1-independent.cpp) · [详情](solutions/0621-task-scheduler/README.md) |
 | 678 | [Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string/) | Greedy | `NC150` | 📖 看题解复现 | 第1刷（+2优化） | 2026-12-13 | 0ms (100%) / 8MB (75%) | [Code](solutions/0678-valid-parenthesis-string/solution-v2-r1-opt2-from-editorial.cpp) · [详情](solutions/0678-valid-parenthesis-string/README.md) |
 | 684 | [Redundant Connection](https://leetcode.com/problems/redundant-connection/) | Graphs | `NC150` | 📖 看题解复现 | 第1刷（+2优化） | 2026-12-13 | 0ms (100%) / 13.1MB (56%) | [Code](solutions/0684-redundant-connection/solution-v2-r1-opt2-from-editorial.cpp) · [详情](solutions/0684-redundant-connection/README.md) |
 | 695 | [Max Area of Island](https://leetcode.com/problems/max-area-of-island/) | Graphs | `NC150` | 🧠 独立无提示 | 第1刷（+3优化） | 2026-12-13 | 1ms (86%) / 27.2MB (96%) | [Code](solutions/0695-max-area-of-island/solution-v2-r1-opt3-independent.cpp) · [详情](solutions/0695-max-area-of-island/README.md) |
