@@ -2,7 +2,7 @@
 <!-- generator: tools/build_indexes.py -->
 # 📚 按题型分类刷题索引 (NeetCode 150 & 扩展题库)
 
-- **总计已 AC**: **6** 题 | **NeetCode 150**: **6/150** | **Blind 75**: **0/75**
+- **总计已 AC**: **7** 题 | **NeetCode 150**: **7/150** | **Blind 75**: **0/75**
 - **返回仓库首页**: [README.md](../README.md) | **Blind 75 专属清单**: [blind-75.md](./blind-75.md)
 
 ## Arrays & Hashing (0/9)
@@ -196,7 +196,7 @@
 | ⬜ | 312 | [Burst Balloons](https://leetcode.com/problems/burst-balloons/) | Hard | `NC 150` | — | — | — |
 | ⬜ | 10 | [Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) | Hard | `NC 150` | — | — | — |
 
-## Greedy (0/8)
+## Greedy (1/8)
 
 | 状态 | 题号 | 题目名称 | 难度 | 题单标签 | 独立程度 | AC 性能 | 源码与解析 |
 | :---: | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -207,7 +207,7 @@
 | ⬜ | 846 | [Hand of Straights](https://leetcode.com/problems/hand-of-straights/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 1899 | [Merge Triplets to Form Target Triplet](https://leetcode.com/problems/merge-triplets-to-form-target-triplet/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 763 | [Partition Labels](https://leetcode.com/problems/partition-labels/) | Medium | `NC 150` | — | — | — |
-| ⬜ | 678 | [Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string/) | Medium | `NC 150` | — | — | — |
+| ✅ | 678 | [Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string/) | Medium | `NC 150` | 💡 看Tag/思路提示 | 2ms (12%) | [Code](../solutions/0678-valid-parenthesis-string/solution-v1-r1-independent.cpp) · [详情](../solutions/0678-valid-parenthesis-string/README.md) |
 
 ## Intervals (0/6)
 
