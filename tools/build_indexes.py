@@ -299,12 +299,114 @@ def render_blind75(solved: list, by_id: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def _round_segments(r: dict, evs: list) -> list:
+    """把一轮的 hist 按 AC 事件切成若干段，返回 [(事件|None, 该段轨迹切片), ...]。
+
+    切分点优先用事件的 histLen（tracker 在每次 AC 时记录的 1-based 结束位置，精确）；
+    存量事件没有 histLen 时推断：AC 出现次数与事件数相等就按顺序对齐（695 等已推数据正是如此），
+    否则在 AC 位置中均匀选取；最后一个切点强制到轨迹末尾，保证各段拼起来不缺步。
+    """
+    hist = list(r.get("hist") or [])
+    if not evs:
+        return [(None, hist)]
+    n = len(hist)
+    ac_pos = [i + 1 for i, t in enumerate(hist) if t == "AC"]
+    bounds: list = []
+    for e in evs:
+        hl = e.get("histLen")
+        bounds.append(hl if isinstance(hl, int) and not isinstance(hl, bool) and 1 <= hl <= n else None)
+    if any(b is None for b in bounds):
+        if len(ac_pos) == len(evs):
+            filled = list(ac_pos)
+        elif ac_pos:
+            if len(evs) == 1:
+                filled = [ac_pos[-1]]
+            else:
+                filled = []
+                start = 0
+                for i in range(len(evs)):
+                    want = round(i * (len(ac_pos) - 1) / (len(evs) - 1))
+                    ai = max(start, min(want, len(ac_pos) - 1))
+                    filled.append(ac_pos[ai])
+                    start = ai
+        else:
+            filled = [n] * len(evs)
+        bounds = [b if b is not None else f for b, f in zip(bounds, filled)]
+    segs = []
+    prev = 0
+    for i, (e, b) in enumerate(zip(evs, bounds)):
+        end = n if i == len(evs) - 1 else max(prev, min(b, n))
+        segs.append((e, hist[prev:end]))
+        prev = end
+    return segs
+
+
+def _group_events_by_round(s: Solution, events: list) -> list:
+    """把标注后的 AC 事件按 roundId 分配到各轮；无 roundId 的合成事件按顺序填入尚无事件的轮次。"""
+    groups: list = [[] for _ in s.rounds]
+    if not groups:
+        return groups
+    by_rid = {}
+    for idx, r in enumerate(s.rounds):
+        rid = r.get("roundId")
+        if rid and rid not in by_rid:
+            by_rid[rid] = idx
+    for e in events:
+        rid = e.get("roundId")
+        if rid and rid in by_rid:
+            groups[by_rid[rid]].append(e)
+        else:
+            target = next((i for i, g in enumerate(groups) if not g), len(groups) - 1)
+            groups[target].append(e)
+    return groups
+
+
+def _slice_counts(slice_: list) -> tuple:
+    """轨迹切片的计数：OK≈编译运行，其余结果≈提交；CE/RE/WA(含 TLE/MLE) 逐项数。"""
+    runs = sum(1 for t in slice_ if t == "OK")
+    ce = sum(1 for t in slice_ if t == "CE")
+    re_ = sum(1 for t in slice_ if t == "RE")
+    wa = sum(1 for t in slice_ if t.startswith("WA") or t in ("TLE", "MLE"))
+    submits = len(slice_) - runs
+    return runs, ce, re_, wa, submits
+
+
+_SEG_COUNT_KEYS = ("runs", "ce", "re", "wa", "submits")
+
+
+def _segment_counts(prev_ev, ev, slice_: list) -> tuple:
+    """分段行的计数：优先用事件存的累计计数快照之差（精确）；存量事件无快照时从轨迹切片反推。"""
+    def _vals(e):
+        if e and all(isinstance(e.get(k), (int, float)) and not isinstance(e.get(k), bool) for k in _SEG_COUNT_KEYS):
+            return [e[k] for k in _SEG_COUNT_KEYS]
+        return None
+
+    cur_vals = _vals(ev)
+    if cur_vals is not None:
+        prev_vals = _vals(prev_ev) or [0] * len(_SEG_COUNT_KEYS)
+        diffs = [int(c - p) for c, p in zip(cur_vals, prev_vals)]
+        if all(d >= 0 for d in diffs):
+            return tuple(diffs)
+    return _slice_counts(slice_)
+
+
 def render_solution_readme(s: Solution) -> str:
     latest = s.latest
     total_rounds = s.rounds_count
-    traj = " -> ".join(latest.get("hist") or []) or "AC"
     mins = s.minutes
     events = labelled_ac_events(s)
+    groups = _group_events_by_round(s, events)
+    # 摘要轨迹按事件分段标记（同一轮内的优化能看出从哪里开始）；只有一段时保持原样。
+    if s.rounds and groups:
+        segs = _round_segments(s.rounds[-1], groups[-1])
+        if len(segs) > 1:
+            traj = " ｜ ".join(
+                f"【{ev['label']}】" + ("->".join(slice_) or "-") for ev, slice_ in segs if ev
+            )
+        else:
+            traj = " -> ".join(latest.get("hist") or []) or "AC"
+    else:
+        traj = " -> ".join(latest.get("hist") or []) or "AC"
     last_label = events[-1]["label"] if events else f"第{total_rounds}刷"
     opt_count = sum(1 for e in events if e["kind"] == "opt")
     events_summary = (
@@ -364,19 +466,50 @@ def render_solution_readme(s: Solution) -> str:
         "| :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- | :---: | :---: |",
     ]
 
+    # 多轮历史：一轮有多个 AC 事件（首刷 + 几次优化）时按事件切分轨迹分行列出，
+    # 每行显示该段的轨迹切片与段内耗时（事件累计秒数之差）；只有一段的轮次保持原样整行。
+    any_segmented = any(len(_round_segments(r, groups[i] if i < len(groups) else [])) > 1
+                          for i, r in enumerate(s.rounds))
     for idx, r in enumerate(s.rounds, start=1):
-        r_sec = r.get("sec")
-        try:
-            r_mins = max(1, round(float(r_sec) / 60)) if r_sec is not None else r.get("mins", "-")
-        except (TypeError, ValueError):
-            r_mins = "-"
-        r_traj = "->".join(r.get("hist") or []) or "-"
-        lines.append(
-            f"| 第{idx}刷 | {r.get('date') or '-'} | {r.get('hint') or HINT_DEFAULT} "
-            f"| {r.get('runs') or 0} | {r.get('ce') or 0}/{r.get('re') or 0}/{r.get('wa') or 0} "
-            f"| {r.get('submits') or 0} | {r_mins} min | `{r_traj}` "
-            f"| {r.get('rt') or '-'} | {r.get('mem') or '-'} |"
-        )
+        evs = groups[idx - 1] if idx - 1 < len(groups) else []
+        segs = _round_segments(r, evs)
+        if len(segs) == 1:
+            ev = segs[0][0]
+            r_sec = r.get("sec")
+            try:
+                r_mins = max(1, round(float(r_sec) / 60)) if r_sec is not None else r.get("mins", "-")
+            except (TypeError, ValueError):
+                r_mins = "-"
+            r_traj = "->".join(r.get("hist") or []) or "-"
+            label = ev["label"] if ev else f"第{idx}刷"
+            lines.append(
+                f"| {label} | {r.get('date') or '-'} | {r.get('hint') or HINT_DEFAULT} "
+                f"| {r.get('runs') or 0} | {r.get('ce') or 0}/{r.get('re') or 0}/{r.get('wa') or 0} "
+                f"| {r.get('submits') or 0} | {r_mins} min | `{r_traj}` "
+                f"| {r.get('rt') or '-'} | {r.get('mem') or '-'} |"
+            )
+            continue
+        prev_sec = 0.0
+        prev_ev = None
+        for ev, slice_ in segs:
+            runs_c, ce_c, re_c, wa_c, submits_c = _segment_counts(prev_ev, ev, slice_)
+            prev_ev = ev
+            ev_sec = _sec_num(ev.get("sec")) if ev else None
+            if ev_sec is None:
+                seg_mins = "-"
+            else:
+                seg_mins = max(1, round((ev_sec - prev_sec) / 60)) if ev_sec >= prev_sec else "-"
+                prev_sec = ev_sec
+            seg_traj = "->".join(slice_) or "-"
+            lines.append(
+                f"| {ev['label']} | {ev.get('date') or r.get('date') or '-'} "
+                f"| {ev.get('hint') or r.get('hint') or HINT_DEFAULT} "
+                f"| {runs_c} | {ce_c}/{re_c}/{wa_c} | {submits_c} | {seg_mins} min | `{seg_traj}` "
+                f"| {ev.get('rt') or '-'} | {ev.get('mem') or '-'} |"
+            )
+
+    if any_segmented:
+        lines += ["", "> 同一轮内按每次 AC 事件分行：轨迹为该段切片、净耗时为段内时长；编译/提交次数优先用事件存的累计计数之差，存量记录无此快照时按轨迹切片统计。"]
 
     block = review_block_text(s)
     if block:

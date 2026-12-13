@@ -244,6 +244,15 @@ function hintSlugOf(hint) {
   return 'independent';
 }
 
+// hist 中最后一个 AC 的结束位置（1-based）；无 AC 时退回轨迹总长。供合成事件的 histLen 使用，
+// 让 README 能把轨迹按事件切分显示（与 tracker 事件的 histLen 同义）。
+function lastAcHistLen(hist) {
+  const h = Array.isArray(hist) ? hist : [];
+  let last = 0;
+  h.forEach((t, i) => { if (t === 'AC') last = i + 1; });
+  return last || h.length;
+}
+
 function isAcRound(r) {
   return Boolean(r && (r.last === 'AC' || (Array.isArray(r.hist) && r.hist.includes('AC'))));
 }
@@ -353,6 +362,8 @@ async function buildMeta(payload, remoteText, existing = {}) {
       ...(typeof r.rtPct === 'number' ? { rtPct: r.rtPct } : {}),
       ...(typeof r.memPct === 'number' ? { memPct: r.memPct } : {}),
       sec: r.sec || 0,
+      runs: r.runs || 0, ce: r.ce || 0, re: r.re || 0, wa: r.wa || 0, submits: r.submits || 0,
+      histLen: lastAcHistLen(r.hist),
       hint: r.hint || '',
       lang: r.lang || 'cpp',
       codeHash: (() => { const src = codeByRoundId.get(r.roundId); return src && src.code ? fnv1aHex(src.code) : ''; })(),
@@ -389,6 +400,8 @@ async function buildMeta(payload, remoteText, existing = {}) {
       ...(typeof r.rtPct === 'number' ? { rtPct: r.rtPct } : {}),
       ...(typeof r.memPct === 'number' ? { memPct: r.memPct } : {}),
       sec: r.sec || 0,
+      runs: r.runs || 0, ce: r.ce || 0, re: r.re || 0, wa: r.wa || 0, submits: r.submits || 0,
+      histLen: lastAcHistLen(r.hist),
       hint: r.hint || raw.hint || '',
       lang: r.lang || raw.lang || 'cpp',
       codeHash: hash,

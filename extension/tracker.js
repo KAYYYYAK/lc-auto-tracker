@@ -1005,6 +1005,14 @@
               rtPct: rtP,
               memPct: memP,
               sec: r.sec || 0,
+              // 累计计数快照：README 分段行用相邻事件之差得到本段的编译/提交/报错次数（精确口径）
+              runs: r.runs || 0,
+              ce: r.ce || 0,
+              re: r.re || 0,
+              wa: r.wa || 0,
+              submits: r.submits || 0,
+              // histLen = 本次 AC 在 hist 中的结束位置（1-based，含当前这次 AC；此刻 tag 尚未 push）
+              histLen: (Array.isArray(r.hist) ? r.hist.length : 0) + 1,
               hint: r.hint || '',
               lang: r.lang || '',
               codeHash: r.code ? fnv1aHex(r.code) : '',
