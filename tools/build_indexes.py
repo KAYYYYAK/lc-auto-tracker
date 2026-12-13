@@ -131,9 +131,27 @@ def _event_delta(prev, cur) -> str:
     return "；".join(parts) if parts else DASH
 
 
+def _event_pushed_code(s: Solution, e: dict) -> bool:
+    """该事件的对应代码是否已推送到仓库（snapshot 文件存在）。
+    只在本地测过、没有点推送的 AC 不计入（678 的第1刷优化即此类：事件进了 meta 但代码从未推）。
+    无存储事件的存量合成事件例外：它们来自只会随代码一同推送的旧 meta，有代码文件即视为已推。"""
+    snap = e.get("snapshot") or ""
+    if snap:
+        return (s.dir_path / snap).is_file()
+    if e.get("_synthesized"):
+        return s.code_file is not None
+    return False
+
+
+def _displayed_events(s: Solution, events: list | None = None) -> list:
+    """实际在 README 显示的 AC 事件（编号仍按完整序列计算，过滤不改变已有标签）。"""
+    evs = labelled_ac_events(s) if events is None else events
+    return [e for e in evs if _event_pushed_code(s, e)]
+
+
 def _rounds_label(s: Solution) -> str:
-    """根目录总表的轮次列：刷次取 AC 事件编号，优化单独计数（同轮优化不虚增刷次）。"""
-    events = labelled_ac_events(s)
+    """根目录总表的轮次列：刷次取已显示 AC 事件编号，优化单独计数（同轮优化不虚增刷次）。"""
+    events = _displayed_events(s)
     if not events:
         return f"第{s.rounds_count}刷"
     brush = events[-1]["brush"]
@@ -394,7 +412,9 @@ def render_solution_readme(s: Solution) -> str:
     latest = s.latest
     total_rounds = s.rounds_count
     mins = s.minutes
-    events = labelled_ac_events(s)
+    # 显示口径：只展示代码已推送的 AC 事件；未推代码的本地测试 AC 不进累加表/分段轨迹，
+    # 但其轨迹切片会并入下一个已显示事件的段内（分段切分只按显示事件切）。
+    events = _displayed_events(s)
     groups = _group_events_by_round(s, events)
     # 摘要轨迹按事件分段标记（同一轮内的优化能看出从哪里开始）；只有一段时保持原样。
     if s.rounds and groups:
@@ -435,7 +455,8 @@ def render_solution_readme(s: Solution) -> str:
         "",
         "> 每次推上去的不同源码版本累加一行，带独立日期、净耗时（本轮累计到这次 AC 的时长）、"
         "独立程度与源码版本文件（文件名含版本号、刷次与独立程度）；"
-        "性能明显提升的那次标 ★。同源码重复推送不新增行。",
+        "性能明显提升的那次标 ★。没有推送对应代码的 AC 不在此显示（只在本地测试过的提交不算）；"
+        "同源码重复推送不新增行。",
         "",
         "| 标签 | 日期时间 | 类型 | 独立程度 | 净耗时 | 运行用时 | 内存 | 较上一条 AC 的变化 | 代码 |",
         "| :--- | :--- | :--- | :--- | :---: | :---: | :---: | :--- | :---: |",
