@@ -1,0 +1,100 @@
+{
+  "slug": "valid-parenthesis-string",
+  "qid": 678,
+  "title": "Valid Parenthesis String",
+  "rounds": [
+    {
+      "roundId": "r-2026-12-13-4598adec-c8d0-4cd7-ae80-43c88626b901",
+      "date": "2026-12-13",
+      "hint": "💡 看Tag/思路提示",
+      "lang": "cpp",
+      "runs": 23,
+      "ce": 7,
+      "re": 5,
+      "wa": 5,
+      "submits": 5,
+      "sec": 6284,
+      "rt": "2ms (12%)",
+      "mem": "10.9MB (5%)",
+      "hist": [
+        "OK",
+        "OK",
+        "OK",
+        "WA(65/85)",
+        "CE",
+        "CE",
+        "RE",
+        "OK",
+        "TLE",
+        "CE",
+        "CE",
+        "CE",
+        "CE",
+        "TLE",
+        "OK",
+        "WA(83/85)",
+        "CE",
+        "OK",
+        "WA(77/85)",
+        "OK",
+        "OK",
+        "RE",
+        "RE",
+        "RE",
+        "RE",
+        "OK",
+        "AC"
+      ],
+      "rtPct": 12,
+      "memPct": 5,
+      "updatedAt": 1797159673845,
+      "acEvents": [
+        {
+          "id": "r-2026-12-13-4598adec-c8d0-4cd7-ae80-43c88626b901:ac:1797159667247",
+          "roundId": "r-2026-12-13-4598adec-c8d0-4cd7-ae80-43c88626b901",
+          "kind": "first",
+          "at": "2026-12-13 19:01",
+          "atMs": 1797159667247,
+          "date": "2026-12-13",
+          "rt": "2ms (12%)",
+          "mem": "10.9MB (5%)",
+          "rtPct": 12,
+          "memPct": 5,
+          "sec": 6171,
+          "hint": "🧠 独立无提示",
+          "lang": "cpp",
+          "codeHash": "109e8686",
+          "improved": [
+            "rt",
+            "mem"
+          ]
+        }
+      ]
+    }
+  ],
+  "acEvents": [
+    {
+      "id": "r-2026-12-13-4598adec-c8d0-4cd7-ae80-43c88626b901:ac:1797159667247",
+      "roundId": "r-2026-12-13-4598adec-c8d0-4cd7-ae80-43c88626b901",
+      "kind": "first",
+      "at": "2026-12-13 19:01",
+      "atMs": 1797159667247,
+      "date": "2026-12-13",
+      "rt": "2ms (12%)",
+      "mem": "10.9MB (5%)",
+      "rtPct": 12,
+      "memPct": 5,
+      "sec": 6171,
+      "hint": "🧠 独立无提示",
+      "lang": "cpp",
+      "codeHash": "109e8686",
+      "improved": [
+        "rt",
+        "mem"
+      ],
+      "label": "第1刷",
+      "snapshot": "solution-v1-r1-independent.cpp",
+      "codeSha256": "a68430a9503dafe4"
+    }
+  ]
+}
