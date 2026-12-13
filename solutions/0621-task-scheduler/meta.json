@@ -1,0 +1,90 @@
+{
+  "slug": "task-scheduler",
+  "qid": 621,
+  "title": "Task Scheduler",
+  "rounds": [
+    {
+      "roundId": "r-2026-12-13-7cb19408-fb20-4e92-bea1-d109e6c72291",
+      "date": "2026-12-13",
+      "hint": "🧠 独立无提示",
+      "lang": "cpp",
+      "runs": 16,
+      "ce": 9,
+      "re": 4,
+      "wa": 2,
+      "submits": 1,
+      "sec": 3061,
+      "rt": "41ms (34%)",
+      "mem": "48.1MB (10%)",
+      "hist": [
+        "CE",
+        "CE",
+        "CE",
+        "CE",
+        "CE",
+        "CE",
+        "RE",
+        "TLE",
+        "CE",
+        "RE",
+        "RE",
+        "TLE",
+        "CE",
+        "CE",
+        "RE",
+        "OK",
+        "AC"
+      ],
+      "rtPct": 34,
+      "memPct": 10,
+      "updatedAt": 1797170759921,
+      "acEvents": [
+        {
+          "id": "r-2026-12-13-7cb19408-fb20-4e92-bea1-d109e6c72291:ac:1797170759921",
+          "roundId": "r-2026-12-13-7cb19408-fb20-4e92-bea1-d109e6c72291",
+          "kind": "first",
+          "at": "2026-12-13 22:05",
+          "atMs": 1797170759921,
+          "date": "2026-12-13",
+          "rt": "41ms (34%)",
+          "mem": "48.1MB (10%)",
+          "rtPct": 34,
+          "memPct": 10,
+          "sec": 3054,
+          "hint": "🧠 独立无提示",
+          "lang": "cpp",
+          "codeHash": "103c4f44",
+          "improved": [
+            "rt",
+            "mem"
+          ]
+        }
+      ]
+    }
+  ],
+  "acEvents": [
+    {
+      "id": "r-2026-12-13-7cb19408-fb20-4e92-bea1-d109e6c72291:ac:1797170759921",
+      "roundId": "r-2026-12-13-7cb19408-fb20-4e92-bea1-d109e6c72291",
+      "kind": "first",
+      "at": "2026-12-13 22:05",
+      "atMs": 1797170759921,
+      "date": "2026-12-13",
+      "rt": "41ms (34%)",
+      "mem": "48.1MB (10%)",
+      "rtPct": 34,
+      "memPct": 10,
+      "sec": 3054,
+      "hint": "🧠 独立无提示",
+      "lang": "cpp",
+      "codeHash": "103c4f44",
+      "improved": [
+        "rt",
+        "mem"
+      ],
+      "label": "第1刷",
+      "snapshot": "solution-v1-r1-independent.cpp",
+      "codeSha256": "7439163928268e4c"
+    }
+  ]
+}
