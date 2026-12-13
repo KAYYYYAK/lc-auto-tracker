@@ -149,7 +149,7 @@
 | ⬜ | 210 | [Course Schedule II](https://leetcode.com/problems/course-schedule-ii/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 261 | [Graph Valid Tree](https://leetcode.com/problems/graph-valid-tree/) | Medium | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 323 | [Number of Connected Components in an Undirected Graph](https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/) | Medium | `Blind 75` `NC 150` | — | — | — |
-| ✅ | 684 | [Redundant Connection](https://leetcode.com/problems/redundant-connection/) | Medium | `NC 150` | 📖 看题解复现 | 3ms (28%) | [Code](../solutions/0684-redundant-connection/solution-v1-r1-from-editorial.cpp) · [详情](../solutions/0684-redundant-connection/README.md) |
+| ✅ | 684 | [Redundant Connection](https://leetcode.com/problems/redundant-connection/) | Medium | `NC 150` | 📖 看题解复现 | 0ms (100%) | [Code](../solutions/0684-redundant-connection/solution-v2-r1-opt2-from-editorial.cpp) · [详情](../solutions/0684-redundant-connection/README.md) |
 | ⬜ | 127 | [Word Ladder](https://leetcode.com/problems/word-ladder/) | Hard | `NC 150` | — | — | — |
 
 ## Advanced Graphs (0/6)
