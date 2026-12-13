@@ -55,7 +55,7 @@ def _qid_disp(qid: int) -> str:
 
 def _mins_cell(s: Solution) -> str:
     m = s.minutes
-    return DASH if m == "-" else f"{m} 分钟"
+    return DASH if m == "-" else f"{m} min"
 
 
 _RUNTIME_RE = re.compile(r"([\d.]+)\s*(ms|s)", re.I)
@@ -87,13 +87,13 @@ def _sec_num(v) -> float | None:
 
 
 def _event_duration(prev, cur) -> str:
-    """事件净耗时：该轮从开始到这次 AC 的累计秒数折算分钟（与轮次表口径一致，至少 1 分钟）。
-    同一轮内的后续事件（如第一刷优化）再标注相对上一条多了多少分钟——优化必然发生在
+    """事件净耗时：该轮从开始到这次 AC 的累计秒数折算 min（与轮次表口径一致，至少 1 min）。
+    同一轮内的后续事件（如第一刷优化）再标注相对上一条多了多少 min——优化必然发生在
     首刷 AC 之后，累计耗时只会更长。复刷是新轮次、秒数重新计起，不标增量。"""
     sec = _sec_num(cur.get("sec"))
     if sec is None:
         return DASH
-    cell = f"{max(1, round(sec / 60))} 分钟"
+    cell = f"{max(1, round(sec / 60))} min"
     if prev is not None and cur.get("roundId") and prev.get("roundId") == cur.get("roundId"):
         p_sec = _sec_num(prev.get("sec"))
         if p_sec is not None and sec >= p_sec:
@@ -427,13 +427,13 @@ def render_solution_readme(s: Solution) -> str:
         f"- **独立程度**: {s.hint}",
         f"- **语言**: `{latest.get('lang') or 'cpp'}`",
         f"- **AC 性能**: 运行用时 **{s.rt}** | 内存消耗 **{s.mem}**",
-        f"- **本轮净耗时**: **{mins} 分钟**（自动过滤失焦与 60s 无操作空闲时间）",
+        f"- **本轮净耗时**: **{mins} min**（自动过滤失焦与 60s 无操作空闲时间）",
         f"- **AC 累加记录**: {events_summary}",
         f"- **过程轨迹**: `{traj}`",
         "",
         "## 🪜 每一刷 AC 累加记录（第一刷 → 第一刷优化 → 第二刷 …）",
         "",
-        "> 每次推上去的不同源码版本累加一行，带独立日期、净耗时（本轮累计到这次 AC 的分钟数）、"
+        "> 每次推上去的不同源码版本累加一行，带独立日期、净耗时（本轮累计到这次 AC 的时长）、"
         "独立程度与源码版本文件（文件名含版本号、刷次与独立程度）；"
         "性能明显提升的那次标 ★。同源码重复推送不新增行。",
         "",
@@ -482,7 +482,7 @@ def render_solution_readme(s: Solution) -> str:
                 r_mins = "-"
             r_traj = "->".join(r.get("hist") or []) or "-"
             label = ev["label"] if ev else f"第{idx}刷"
-            r_dur = "-" if r_mins == "-" else f"{r_mins} 分钟"
+            r_dur = "-" if r_mins == "-" else f"{r_mins} min"
             lines.append(
                 f"| {label} | {r.get('date') or '-'} | {r.get('hint') or HINT_DEFAULT} "
                 f"| {r.get('runs') or 0} | {r.get('ce') or 0}/{r.get('re') or 0}/{r.get('wa') or 0} "
@@ -490,7 +490,7 @@ def render_solution_readme(s: Solution) -> str:
                 f"| {r.get('rt') or '-'} | {r.get('mem') or '-'} |"
             )
             continue
-        # 分段行净耗时与累加表同口径：本轮累计分钟数（括号内为本段增量，如 47 分钟（+15））。
+        # 分段行净耗时与累加表同口径：本轮累计时长（括号内为本段增量，如 47 min（+15））。
         prev_ev = None
         for ev, slice_ in segs:
             runs_c, ce_c, re_c, wa_c, submits_c = _segment_counts(prev_ev, ev, slice_)
