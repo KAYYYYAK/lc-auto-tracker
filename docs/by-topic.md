@@ -116,7 +116,7 @@
 | ⬜ | 1046 | [Last Stone Weight](https://leetcode.com/problems/last-stone-weight/) | Easy | `NC 150` | — | — | — |
 | ⬜ | 973 | [K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 215 | [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | Medium | `NC 150` | — | — | — |
-| ✅ | 621 | [Task Scheduler](https://leetcode.com/problems/task-scheduler/) | Medium | `NC 150` | 🧠 独立无提示 | 41ms (34%) | [Code](../solutions/0621-task-scheduler/solution-v1-r1-independent.cpp) · [详情](../solutions/0621-task-scheduler/README.md) |
+| ✅ | 621 | [Task Scheduler](https://leetcode.com/problems/task-scheduler/) | Medium | `NC 150` | 💡 看Tag/思路提示 | 39ms (36%) | [Code](../solutions/0621-task-scheduler/solution-v2-r1-opt1-with-hint.cpp) · [详情](../solutions/0621-task-scheduler/README.md) |
 | ⬜ | 355 | [Design Twitter](https://leetcode.com/problems/design-twitter/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 295 | [Find Median from Data Stream](https://leetcode.com/problems/find-median-from-data-stream/) | Hard | `Blind 75` `NC 150` | — | — | — |
 
