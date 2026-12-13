@@ -5,7 +5,7 @@
 由 CI（.github/workflows/ai-review.yml）调用。**扩展不再生成任何 .md。**
 
 派生产物（禁止手改，首行带 AUTO-GENERATED 标记）：
-  README.md                      根目录进度看板
+  docs/dashboard.md              刷题总进度看板（根 README.md 是手写项目介绍，不由此生成）
   docs/by-topic.md               按题型分类索引
   docs/blind-75.md               Blind 75 清单
   solutions/<题目>/README.md      每题遥测页（遥测 + AI 评审 + 手写笔记）
@@ -150,7 +150,7 @@ def _displayed_events(s: Solution, events: list | None = None) -> list:
 
 
 def _rounds_label(s: Solution) -> str:
-    """根目录总表的轮次列：刷次取已显示 AC 事件编号，优化单独计数（同轮优化不虚增刷次）。"""
+    """总看板的轮次列：刷次取已显示 AC 事件编号，优化单独计数（同轮优化不虚增刷次）。"""
     events = _displayed_events(s)
     if not events:
         return f"第{s.rounds_count}刷"
@@ -159,7 +159,8 @@ def _rounds_label(s: Solution) -> str:
     return f"第{brush}刷（+{opts}优化）" if opts else f"第{brush}刷"
 
 
-def render_root_readme(solved: list, by_id: dict) -> str:
+def render_dashboard(solved: list, by_id: dict) -> str:
+    """刷题总进度看板（docs/dashboard.md；根 README.md 为手写项目介绍，本生成器不再写它）。"""
     b75_total = sum(1 for m in by_id.values() if m["b75"])
     b75_done = sum(1 for s in solved if s.is_b75)
     nc_done = sum(1 for s in solved if s.is_nc150)
@@ -170,19 +171,19 @@ def render_root_readme(solved: list, by_id: dict) -> str:
     lines = [
         PUBLIC_MARKER,
         GEN_HINT,
-        "# 🚀 LeetCode Solutions & Telemetry Archive",
+        "# 📊 LC Auto Tracker · 进度总看板",
         "",
-        "> 由 **LC Auto Tracker** 全自动同步归档：每次 AC 自动推送源码、判题性能 Beats、"
-        "报错轨迹与 AI 复杂度评审。",
+        "> [← 项目介绍](../README.md) ｜ 由 **LC Auto Tracker** 同步归档：手动推送后 CI 自动生成本看板、"
+        "源码版本、判题性能 Beats、报错轨迹与 AI 复杂度评审。",
         "",
         "## 📊 刷题总进度看板",
         "",
         "| 题单维度 | 已完成 | 总题数 | 完成率 | 快捷导航 |",
         "| :--- | :---: | :---: | :---: | :--- |",
         f"| **Blind 75 核心题单** | **{b75_done}** | {b75_total} | "
-        f"**{_pct1(b75_done, b75_total)}%** | [查看 Blind 75 专属清单 →](docs/blind-75.md) |",
+        f"**{_pct1(b75_done, b75_total)}%** | [查看 Blind 75 专属清单 →](blind-75.md) |",
         f"| **NeetCode 150 完整题单** | **{nc_done}** | {nc_total} | "
-        f"**{_pct1(nc_done, nc_total)}%** | [按 18 大题型分类浏览 →](docs/by-topic.md) |",
+        f"**{_pct1(nc_done, nc_total)}%** | [按 18 大题型分类浏览 →](by-topic.md) |",
         f"| **全仓库累计 AC 题目** | **{len(solved)}** | — | — | 包含题单外每日一题 / 公司高频题 |",
         "",
         "## 🧩 各题型完成度速览",
@@ -201,7 +202,7 @@ def render_root_readme(solved: list, by_id: dict) -> str:
             tp = TOPIC_ORDER[j]
             ids = [q for q, m in by_id.items() if m["topic"] == tp]
             done = sum(1 for q in ids if q in solved_qids)
-            cells.append(f"[{tp}](docs/by-topic.md) | {done}/{len(ids)} | {_pct_round(done, len(ids))}%")
+            cells.append(f"[{tp}](by-topic.md) | {done}/{len(ids)} | {_pct_round(done, len(ids))}%")
         lines.append(f"| {cells[0]} | {cells[1]} |")
 
     # 总目录
@@ -223,7 +224,7 @@ def render_root_readme(solved: list, by_id: dict) -> str:
         lines.append(
             f"| {_qid_disp(s.qid)} | [{s.title}](https://leetcode.com/problems/{s.slug}/) "
             f"| {s.topic} | {badge_str} | {s.hint} | {_rounds_label(s)} | {s.date} "
-            f"| {perf} | {s.code_link('')} |"
+            f"| {perf} | {s.code_link('../')} |"
         )
     return "\n".join(lines) + "\n"
 
@@ -242,7 +243,7 @@ def render_by_topic(solved: list, by_id: dict) -> str:
         "",
         f"- **总计已 AC**: **{len(solved)}** 题 | **NeetCode 150**: **{nc_done}/{nc_total}** "
         f"| **Blind 75**: **{b75_done}/{b75_total}**",
-        "- **返回仓库首页**: [README.md](../README.md) | **Blind 75 专属清单**: [blind-75.md](./blind-75.md)",
+        "- **项目介绍**: [README.md](../README.md) | **总看板**: [dashboard.md](./dashboard.md) | **Blind 75 专属清单**: [blind-75.md](./blind-75.md)",
         "",
     ]
 
@@ -296,7 +297,7 @@ def render_blind75(solved: list, by_id: dict) -> str:
         "# 🎯 Blind 75 核心通关进度清单",
         "",
         f"- **当前进度**: **{b75_done} / {len(b75_items)}** ({_pct1(b75_done, len(b75_items))}%)",
-        "- **返回仓库首页**: [README.md](../README.md) | **按 18 大题型分类**: [by-topic.md](./by-topic.md)",
+        "- **项目介绍**: [README.md](../README.md) | **总看板**: [dashboard.md](./dashboard.md) | **按 18 大题型分类**: [by-topic.md](./by-topic.md)",
         "",
         "| 状态 | 题号 | 题目名称 | 所属题型 | 难度 | 独立程度 | 净耗时 | AC 性能 | 源码与解析 |",
         "| :---: | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: |",
@@ -570,10 +571,12 @@ def main() -> int:
     ap.add_argument("--allow-regress", action="store_true", help="允许 AC 总数下降")
     args = ap.parse_args()
 
-    root_readme = ROOT / "README.md"
+    # 总看板已迁到 docs/dashboard.md；根 README.md 是手写项目介绍，不再由本生成器写，
+    # AC 总数回退保护改从看板读取旧总数（首次迁移时看板尚不存在，old_total 为 None 不拦截）。
+    dashboard = ROOT / "docs" / "dashboard.md"
     old_total = None
-    if root_readme.exists():
-        m = TOTAL_RE.search(root_readme.read_text(encoding="utf-8"))
+    if dashboard.exists():
+        m = TOTAL_RE.search(dashboard.read_text(encoding="utf-8"))
         if m:
             old_total = int(m.group(1))
 
@@ -582,7 +585,7 @@ def main() -> int:
     guard_regression(old_total, len(solved), args.allow_regress)
 
     diffs: list = []
-    _write(root_readme, render_root_readme(solved, by_id), args.check, diffs)
+    _write(dashboard, render_dashboard(solved, by_id), args.check, diffs)
     _write(ROOT / "docs" / "by-topic.md", render_by_topic(solved, by_id), args.check, diffs)
     _write(ROOT / "docs" / "blind-75.md", render_blind75(solved, by_id), args.check, diffs)
     for s in solved:

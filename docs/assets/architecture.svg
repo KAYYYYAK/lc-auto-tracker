@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 560" font-family="'Segoe UI','Microsoft YaHei',sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1240" height="560" rx="14" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="36" y="34" font-size="21" font-weight="700" fill="#0f172a">系统架构：从刷题页到自动生成的看板</text>
+
+  <!-- Row 1: collection -->
+  <g font-size="14.5" fill="#1e293b">
+    <rect x="30" y="60" width="235" height="104" rx="12" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/>
+    <text x="48" y="90" font-size="17" font-weight="700" fill="#1d4ed8">LeetCode 题目页</text>
+    <text x="48" y="114">HUD 悬浮条：计时 / 独立程度</text>
+    <text x="48" y="136">捕获提交源码与每次判题结果</text>
+    <text x="48" y="158">CE / RE / WA / OK / AC 轨迹</text>
+
+    <rect x="325" y="60" width="240" height="104" rx="12" fill="#dcfce7" stroke="#22c55e" stroke-width="1.5"/>
+    <text x="343" y="90" font-size="17" font-weight="700" fill="#15803d">tracker.js 采集</text>
+    <text x="343" y="114">轮次与净耗时（过滤空闲时间）</text>
+    <text x="343" y="136">24h 规则区分优化 / 复刷</text>
+    <text x="343" y="158">每次显著 AC 记一条事件</text>
+
+    <rect x="625" y="60" width="240" height="104" rx="12" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
+    <text x="643" y="90" font-size="17" font-weight="700" fill="#b45309">chrome.storage</text>
+    <text x="643" y="114">bridge.js 跨标签 / 弹窗同步</text>
+    <text x="643" y="136">备份 JSON 导入导出</text>
+    <text x="643" y="158">删除墓碑防旧数据复活</text>
+
+    <rect x="925" y="60" width="285" height="104" rx="12" fill="#fae8ff" stroke="#a855f7" stroke-width="1.5"/>
+    <text x="943" y="90" font-size="17" font-weight="700" fill="#9333ea">background.js 推送</text>
+    <text x="943" y="114">手动点 GH 才推送（不自动）</text>
+    <text x="943" y="136">分配版本号 · 只新增不覆盖</text>
+    <text x="943" y="158">同内容文件按指纹认领，不重复传</text>
+  </g>
+  <line x1="265" y1="112" x2="318" y2="112" stroke="#475569" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="565" y1="112" x2="618" y2="112" stroke="#475569" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="865" y1="112" x2="918" y2="112" stroke="#475569" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="872" y="100" font-size="12.5" fill="#475569">手动点「GH」</text>
+
+  <!-- popup side box -->
+  <g font-size="14.5" fill="#1e293b">
+    <rect x="625" y="196" width="240" height="72" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+    <text x="643" y="224" font-size="16" font-weight="700" fill="#334155">popup 弹窗</text>
+    <text x="643" y="247">看记录 · 切独立程度 · 复制到 Excel</text>
+  </g>
+  <line x1="745" y1="164" x2="745" y2="189" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="768" y1="268" x2="768" y2="176" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- Row 2: repo -->
+  <line x1="1067" y1="164" x2="1067" y2="296" stroke="#475569" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="1076" y="238" font-size="12.5" fill="#475569">GitHub API</text>
+  <g font-size="14.5" fill="#1e293b">
+    <rect x="270" y="300" width="700" height="96" rx="12" fill="#0f172a"/>
+    <text x="292" y="330" font-size="17" font-weight="700" fill="#7dd3fc">GitHub 仓库（main）· 结构化数据源</text>
+    <text x="292" y="356" fill="#e2e8f0">solutions/&lt;题目&gt;/solution-v1-r1-independent.cpp（每版一个文件，永不覆盖）</text>
+    <text x="292" y="379" fill="#e2e8f0">meta.json（rounds 轮次 + acEvents 事件累加）· ai-review.md · notes.md</text>
+  </g>
+
+  <!-- Row 3: CI -->
+  <line x1="430" y1="396" x2="430" y2="448" stroke="#475569" stroke-width="2.5" marker-end="url(#arr)"/>
+  <g font-size="14.5" fill="#1e293b">
+    <rect x="60" y="452" width="520" height="84" rx="12" fill="#ffe4e6" stroke="#f43f5e" stroke-width="1.5"/>
+    <text x="78" y="480" font-size="16" font-weight="700" fill="#be123c">GitHub Actions（CI）</text>
+    <text x="78" y="504">ai_review.py：评审生成 + 完整性校验与重试</text>
+    <text x="78" y="526">build_indexes.py：索引唯一生成器 + AC 总数回退保护</text>
+
+    <rect x="660" y="452" width="520" height="84" rx="12" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5"/>
+    <text x="678" y="480" font-size="16" font-weight="700" fill="#0369a1">自动生成（请勿手改）</text>
+    <text x="678" y="504">总看板 dashboard.md · 按题型 / Blind 75 索引</text>
+    <text x="678" y="526">每道题 README：累加表 · 分段轨迹 · AI 评审</text>
+  </g>
+  <line x1="580" y1="494" x2="650" y2="494" stroke="#475569" stroke-width="2.5" marker-end="url(#arr)"/>
+</svg>

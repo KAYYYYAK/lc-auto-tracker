@@ -1422,7 +1422,7 @@
       lblGh.style.display = 'inline-block';
       if (res.ok) {
         lblGh.textContent = res.readmeUpdated ? 'GH+目录✓' : 'GH✓';
-        lblGh.title = `已推送至 GitHub: ${res.path || ''}${res.readmeUpdated ? '（根目录 README 总表已同步更新）' : ''}`;
+        lblGh.title = `已推送至 GitHub: ${res.path || ''}${res.readmeUpdated ? '（总看板已同步更新）' : ''}`;
         lblGh.style.background = '#166534';
         lblGh.style.color = '#dcfce7';
       } else {

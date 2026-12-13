@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 400" font-family="'Segoe UI','Microsoft YaHei',sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1240" height="400" rx="14" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="36" y="36" font-size="21" font-weight="700" fill="#0f172a">一道题的一生：从第一次 AC 到每次优化，哪份代码被保留、哪次不展示</text>
+
+  <line x1="70" y1="205" x2="1170" y2="205" stroke="#94a3b8" stroke-width="3" marker-end="url(#arr)"/>
+
+  <!-- Node 1: first AC pushed -->
+  <circle cx="210" cy="205" r="16" fill="#22c55e" stroke="#ffffff" stroke-width="3"/>
+  <text x="210" y="212" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+  <g font-size="14" fill="#1e293b">
+    <rect x="80" y="62" width="260" height="96" rx="12" fill="#dcfce7" stroke="#22c55e" stroke-width="1.5"/>
+    <text x="98" y="90" font-size="16" font-weight="700" fill="#15803d">第1刷 AC · 独立无提示</text>
+    <text x="98" y="114">79ms (5%) → 点 GH 推送</text>
+    <text x="98" y="136" font-family="Consolas,monospace" font-size="12.5">solution-v1-r1-independent.cpp</text>
+  </g>
+  <line x1="210" y1="158" x2="210" y2="186" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="210" y="252" font-size="14.5" font-weight="700" fill="#166534" text-anchor="middle">展示 ★</text>
+  <text x="210" y="273" font-size="12.5" fill="#475569" text-anchor="middle">累加表第 1 行</text>
+
+  <!-- Node 2: significant opt pushed -->
+  <circle cx="500" cy="205" r="16" fill="#0284c7" stroke="#ffffff" stroke-width="3"/>
+  <text x="500" y="212" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+  <g font-size="14" fill="#1e293b">
+    <rect x="370" y="62" width="270" height="96" rx="12" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5"/>
+    <text x="388" y="90" font-size="16" font-weight="700" fill="#0369a1">第1刷优化 AC ★显著</text>
+    <text x="388" y="114">1ms / 28.2MB · 点 GH 推送</text>
+    <text x="388" y="136" font-family="Consolas,monospace" font-size="12.5">solution-v2-r1-opt1-independent.cpp</text>
+  </g>
+  <line x1="500" y1="158" x2="500" y2="186" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="500" y="252" font-size="14.5" font-weight="700" fill="#0369a1" text-anchor="middle">展示 ★</text>
+  <text x="500" y="273" font-size="12.5" fill="#475569" text-anchor="middle">新增版本文件，不覆盖 v1</text>
+
+  <!-- Node 3: unpushed test AC -->
+  <circle cx="790" cy="205" r="16" fill="#ffffff" stroke="#94a3b8" stroke-width="2.5" stroke-dasharray="4 3"/>
+  <text x="790" y="212" font-size="15" font-weight="700" fill="#64748b" text-anchor="middle">3</text>
+  <g font-size="14" fill="#64748b">
+    <rect x="662" y="252" width="256" height="96" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="6 4"/>
+    <text x="680" y="280" font-size="16" font-weight="700" fill="#475569">本地测试 AC（未推送）</text>
+    <text x="680" y="304">只在 LeetCode 上验证过</text>
+    <text x="680" y="326">没有点 GH · 代码未留档</text>
+  </g>
+  <line x1="790" y1="221" x2="790" y2="245" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="790" y="180" font-size="14.5" font-weight="700" fill="#94a3b8" text-anchor="middle">不展示</text>
+  <text x="790" y="160" font-size="12.5" fill="#94a3b8" text-anchor="middle">轨迹并入下一段</text>
+
+  <!-- Node 4: opt pushed from editorial -->
+  <circle cx="1050" cy="205" r="16" fill="#9333ea" stroke="#ffffff" stroke-width="3"/>
+  <text x="1050" y="212" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+  <g font-size="14" fill="#1e293b">
+    <rect x="920" y="62" width="270" height="96" rx="12" fill="#fae8ff" stroke="#a855f7" stroke-width="1.5"/>
+    <text x="938" y="90" font-size="16" font-weight="700" fill="#9333ea">第1刷优化2 · 看题解复现</text>
+    <text x="938" y="114">0ms (100%) · 点 GH 推送</text>
+    <text x="938" y="136" font-family="Consolas,monospace" font-size="12">solution-v3-r1-opt2-from-editorial.cpp</text>
+  </g>
+  <line x1="1050" y1="158" x2="1050" y2="186" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="1050" y="252" font-size="14.5" font-weight="700" fill="#9333ea" text-anchor="middle">展示</text>
+  <text x="1050" y="273" font-size="12.5" fill="#475569" text-anchor="middle">编号保留（优化2）</text>
+
+  <text x="36" y="382" font-size="13" fill="#64748b">原则：手动推送即归档；没推代码的 AC 不进 README（695/678 的未推事件行即按此隐藏），代码文件只新增、永不覆盖。</text>
+</svg>

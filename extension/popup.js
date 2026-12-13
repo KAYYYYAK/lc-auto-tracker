@@ -589,7 +589,7 @@
 
   document.getElementById('btn-rebuild-index').onclick = () => {
     // 索引已改由 CI 的 tools/build_indexes.py 单一生成，扩展不再刷新 README/docs。
-    setStatus('ℹ️ 仓库根 README 与 docs 索引由 GitHub Actions 在推送 solution/meta 后自动重建，无需手动刷新。');
+    setStatus('ℹ️ 总看板（docs/dashboard.md）与索引由 GitHub Actions 在推送版本/meta 后自动重建，无需手动刷新。');
   };
 
   document.getElementById('btn-deploy-wf').onclick = () => {
