@@ -139,7 +139,7 @@
 | 状态 | 题号 | 题目名称 | 难度 | 题单标签 | 独立程度 | AC 性能 | 源码与解析 |
 | :---: | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
 | ⬜ | 200 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | Medium | `Blind 75` `NC 150` | — | — | — |
-| ✅ | 695 | [Max Area of Island](https://leetcode.com/problems/max-area-of-island/) | Medium | `NC 150` | 🧠 独立无提示 | 0ms (100%) | [Code](../solutions/0695-max-area-of-island/solution-v1-r1-opt2-independent.cpp) · [详情](../solutions/0695-max-area-of-island/README.md) |
+| ✅ | 695 | [Max Area of Island](https://leetcode.com/problems/max-area-of-island/) | Medium | `NC 150` | 🧠 独立无提示 | 1ms (86%) | [Code](../solutions/0695-max-area-of-island/solution-v2-r1-opt3-independent.cpp) · [详情](../solutions/0695-max-area-of-island/README.md) |
 | ⬜ | 133 | [Clone Graph](https://leetcode.com/problems/clone-graph/) | Medium | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 286 | [Walls and Gates](https://leetcode.com/problems/walls-and-gates/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 994 | [Rotting Oranges](https://leetcode.com/problems/rotting-oranges/) | Medium | `NC 150` | — | — | — |
