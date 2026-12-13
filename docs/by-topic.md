@@ -2,7 +2,7 @@
 <!-- generator: tools/build_indexes.py -->
 # 📚 按题型分类刷题索引 (NeetCode 150 & 扩展题库)
 
-- **总计已 AC**: **5** 题 | **NeetCode 150**: **5/150** | **Blind 75**: **0/75**
+- **总计已 AC**: **6** 题 | **NeetCode 150**: **6/150** | **Blind 75**: **0/75**
 - **返回仓库首页**: [README.md](../README.md) | **Blind 75 专属清单**: [blind-75.md](./blind-75.md)
 
 ## Arrays & Hashing (0/9)
@@ -134,7 +134,7 @@
 | ⬜ | 17 | [Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 51 | [N-Queens](https://leetcode.com/problems/n-queens/) | Hard | `NC 150` | — | — | — |
 
-## Graphs (1/13)
+## Graphs (2/13)
 
 | 状态 | 题号 | 题目名称 | 难度 | 题单标签 | 独立程度 | AC 性能 | 源码与解析 |
 | :---: | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -149,7 +149,7 @@
 | ⬜ | 210 | [Course Schedule II](https://leetcode.com/problems/course-schedule-ii/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 261 | [Graph Valid Tree](https://leetcode.com/problems/graph-valid-tree/) | Medium | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 323 | [Number of Connected Components in an Undirected Graph](https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/) | Medium | `Blind 75` `NC 150` | — | — | — |
-| ⬜ | 684 | [Redundant Connection](https://leetcode.com/problems/redundant-connection/) | Medium | `NC 150` | — | — | — |
+| ✅ | 684 | [Redundant Connection](https://leetcode.com/problems/redundant-connection/) | Medium | `NC 150` | 📖 看题解复现 | 3ms (28%) | [Code](../solutions/0684-redundant-connection/solution-v1-r1-from-editorial.cpp) · [详情](../solutions/0684-redundant-connection/README.md) |
 | ⬜ | 127 | [Word Ladder](https://leetcode.com/problems/word-ladder/) | Hard | `NC 150` | — | — | — |
 
 ## Advanced Graphs (0/6)
