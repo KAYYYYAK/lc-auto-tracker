@@ -1,0 +1,173 @@
+{
+  "slug": "max-area-of-island",
+  "qid": 695,
+  "title": "Max Area of Island",
+  "rounds": [
+    {
+      "roundId": "r-2026-12-13-2dffbdb0-310b-4186-8484-7cc4aa0c006c",
+      "date": "2026-12-13",
+      "hint": "🧠 独立无提示",
+      "lang": "cpp",
+      "runs": 12,
+      "ce": 4,
+      "re": 0,
+      "wa": 3,
+      "submits": 6,
+      "sec": 1999,
+      "rt": "0ms (100%)",
+      "mem": "27.9MB (55%)",
+      "hist": [
+        "CE",
+        "OK",
+        "OK",
+        "OK",
+        "WA(304/728)",
+        "WA(10/728)",
+        "WA(304/728)",
+        "OK",
+        "OK",
+        "OK",
+        "AC",
+        "CE",
+        "CE",
+        "CE",
+        "OK",
+        "AC",
+        "OK",
+        "AC"
+      ],
+      "rtPct": 100,
+      "memPct": 55,
+      "updatedAt": 1797097684709,
+      "acEvents": [
+        {
+          "id": "r-2026-12-13-2dffbdb0-310b-4186-8484-7cc4aa0c006c:ac:1797097268038",
+          "roundId": "r-2026-12-13-2dffbdb0-310b-4186-8484-7cc4aa0c006c",
+          "kind": "first",
+          "at": "2026-12-13 01:41",
+          "atMs": 1797097268038,
+          "date": "2026-12-13",
+          "rt": "79ms (5%)",
+          "mem": "44.8MB (5%)",
+          "rtPct": 5,
+          "memPct": 5,
+          "sec": 1495,
+          "hint": "🧠 独立无提示",
+          "lang": "cpp",
+          "codeHash": "712266e2",
+          "improved": [
+            "rt",
+            "mem"
+          ]
+        },
+        {
+          "id": "r-2026-12-13-2dffbdb0-310b-4186-8484-7cc4aa0c006c:ac:1797097623418",
+          "roundId": "r-2026-12-13-2dffbdb0-310b-4186-8484-7cc4aa0c006c",
+          "kind": "opt",
+          "at": "2026-12-13 01:47",
+          "atMs": 1797097623418,
+          "date": "2026-12-13",
+          "rt": "1ms (85%)",
+          "mem": "28.2MB (47%)",
+          "rtPct": 85,
+          "memPct": 47,
+          "sec": 1850,
+          "hint": "🧠 独立无提示",
+          "lang": "cpp",
+          "codeHash": "7d48db11",
+          "improved": [
+            "rt",
+            "mem"
+          ]
+        },
+        {
+          "id": "r-2026-12-13-2dffbdb0-310b-4186-8484-7cc4aa0c006c:ac:1797097684709",
+          "roundId": "r-2026-12-13-2dffbdb0-310b-4186-8484-7cc4aa0c006c",
+          "kind": "opt",
+          "at": "2026-12-13 01:48",
+          "atMs": 1797097684709,
+          "date": "2026-12-13",
+          "rt": "0ms (100%)",
+          "mem": "27.9MB (55%)",
+          "rtPct": 100,
+          "memPct": 55,
+          "sec": 1911,
+          "hint": "🧠 独立无提示",
+          "lang": "cpp",
+          "codeHash": "c074c700",
+          "improved": [
+            "rt",
+            "mem"
+          ]
+        }
+      ]
+    }
+  ],
+  "acEvents": [
+    {
+      "id": "r-2026-12-13-2dffbdb0-310b-4186-8484-7cc4aa0c006c:ac:1797097268038",
+      "roundId": "r-2026-12-13-2dffbdb0-310b-4186-8484-7cc4aa0c006c",
+      "kind": "first",
+      "at": "2026-12-13 01:41",
+      "atMs": 1797097268038,
+      "date": "2026-12-13",
+      "rt": "79ms (5%)",
+      "mem": "44.8MB (5%)",
+      "rtPct": 5,
+      "memPct": 5,
+      "sec": 1495,
+      "hint": "🧠 独立无提示",
+      "lang": "cpp",
+      "codeHash": "712266e2",
+      "improved": [
+        "rt",
+        "mem"
+      ],
+      "label": "第1刷"
+    },
+    {
+      "id": "r-2026-12-13-2dffbdb0-310b-4186-8484-7cc4aa0c006c:ac:1797097623418",
+      "roundId": "r-2026-12-13-2dffbdb0-310b-4186-8484-7cc4aa0c006c",
+      "kind": "opt",
+      "at": "2026-12-13 01:47",
+      "atMs": 1797097623418,
+      "date": "2026-12-13",
+      "rt": "1ms (85%)",
+      "mem": "28.2MB (47%)",
+      "rtPct": 85,
+      "memPct": 47,
+      "sec": 1850,
+      "hint": "🧠 独立无提示",
+      "lang": "cpp",
+      "codeHash": "7d48db11",
+      "improved": [
+        "rt",
+        "mem"
+      ],
+      "label": "第1刷优化"
+    },
+    {
+      "id": "r-2026-12-13-2dffbdb0-310b-4186-8484-7cc4aa0c006c:ac:1797097684709",
+      "roundId": "r-2026-12-13-2dffbdb0-310b-4186-8484-7cc4aa0c006c",
+      "kind": "opt",
+      "at": "2026-12-13 01:48",
+      "atMs": 1797097684709,
+      "date": "2026-12-13",
+      "rt": "0ms (100%)",
+      "mem": "27.9MB (55%)",
+      "rtPct": 100,
+      "memPct": 55,
+      "sec": 1911,
+      "hint": "🧠 独立无提示",
+      "lang": "cpp",
+      "codeHash": "c074c700",
+      "improved": [
+        "rt",
+        "mem"
+      ],
+      "label": "第1刷优化2",
+      "snapshot": "solution-v1-r1-opt2-independent.cpp",
+      "codeSha256": "00e273860205212a"
+    }
+  ]
+}
