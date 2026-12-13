@@ -121,8 +121,13 @@ def _event_delta(prev, cur) -> str:
     if isinstance(p_pct, (int, float)) and isinstance(c_pct, (int, float)) and c_pct != p_pct:
         parts.append(f"Beats {p_pct:.0f}%→{c_pct:.0f}%")
     p_mb, c_mb = _parse_mem_mb(prev.get("mem")), _parse_mem_mb(cur.get("mem"))
-    if p_mb is not None and c_mb is not None and p_mb > 0 and abs(p_mb - c_mb) >= 1:
+    # 内存绝对值按一位小数显示：0.7MB 这类差值虽 <1MB，但判题内存本身就只精确到 0.1MB，
+    # 门槛放到 0.05（浮点差值如 10.0-9.9=0.0999…），任何可显示的差都标出来，另加内存 Beats 变化兜底。
+    if p_mb is not None and c_mb is not None and p_mb > 0 and abs(p_mb - c_mb) >= 0.05:
         parts.append(f"内存 {'↓' if c_mb < p_mb else '↑'}{abs(p_mb - c_mb):.1f}MB")
+    p_mp, c_mp = prev.get("memPct"), cur.get("memPct")
+    if isinstance(p_mp, (int, float)) and isinstance(c_mp, (int, float)) and c_mp != p_mp:
+        parts.append(f"内存Beats {p_mp:.0f}%→{c_mp:.0f}%")
     return "；".join(parts) if parts else DASH
 
 
