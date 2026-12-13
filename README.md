@@ -9,8 +9,8 @@
 | 题单维度 | 已完成 | 总题数 | 完成率 | 快捷导航 |
 | :--- | :---: | :---: | :---: | :--- |
 | **Blind 75 核心题单** | **0** | 75 | **0.0%** | [查看 Blind 75 专属清单 →](docs/blind-75.md) |
-| **NeetCode 150 完整题单** | **4** | 150 | **2.7%** | [按 18 大题型分类浏览 →](docs/by-topic.md) |
-| **全仓库累计 AC 题目** | **4** | — | — | 包含题单外每日一题 / 公司高频题 |
+| **NeetCode 150 完整题单** | **5** | 150 | **3.3%** | [按 18 大题型分类浏览 →](docs/by-topic.md) |
+| **全仓库累计 AC 题目** | **5** | — | — | 包含题单外每日一题 / 公司高频题 |
 
 ## 🧩 各题型完成度速览
 
@@ -21,7 +21,7 @@
 | [Binary Search](docs/by-topic.md) | 1/7 | 14% | [Linked List](docs/by-topic.md) | 0/11 | 0% |
 | [Trees](docs/by-topic.md) | 0/15 | 0% | [Tries](docs/by-topic.md) | 0/3 | 0% |
 | [Heap / Priority Queue](docs/by-topic.md) | 1/7 | 14% | [Backtracking](docs/by-topic.md) | 0/9 | 0% |
-| [Graphs](docs/by-topic.md) | 0/13 | 0% | [Advanced Graphs](docs/by-topic.md) | 0/6 | 0% |
+| [Graphs](docs/by-topic.md) | 1/13 | 8% | [Advanced Graphs](docs/by-topic.md) | 0/6 | 0% |
 | [1-D DP](docs/by-topic.md) | 1/12 | 8% | [2-D DP](docs/by-topic.md) | 0/11 | 0% |
 | [Greedy](docs/by-topic.md) | 0/8 | 0% | [Intervals](docs/by-topic.md) | 0/6 | 0% |
 | [Math & Geometry](docs/by-topic.md) | 0/8 | 0% | [Bit Manipulation](docs/by-topic.md) | 0/7 | 0% |
@@ -30,6 +30,7 @@
 
 | 题号 | 题目名称 | 所属题型 | 题单 | 独立程度 | 轮次 | 最近日期 | AC 性能 (用时 / 内存) | 代码与评审 |
 | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| 695 | [Max Area of Island](https://leetcode.com/problems/max-area-of-island/) | Graphs | `NC150` | 🧠 独立无提示 | 第1刷（+2优化） | 2026-12-13 | 0ms (100%) / 27.9MB (55%) | [Code](solutions/0695-max-area-of-island/solution-v1-r1-opt2-independent.cpp) · [详情](solutions/0695-max-area-of-island/README.md) |
 | 703 | [Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/) | Heap / Priority Queue | `NC150` | 🧠 独立无提示 | 第1刷（+1优化） | 2026-12-13 | 18ms (79%) / 32.9MB (78%) | [Code](solutions/0703-kth-largest-element-in-a-stream/solution-v2-r1-opt1-independent.cpp) · [详情](solutions/0703-kth-largest-element-in-a-stream/README.md) |
 | 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Binary Search | `NC150` | 🧠 独立无提示 | 第1刷 | 2026-12-12 | 0ms (100%) / 31.3MB (19%) | [Code](solutions/0704-binary-search/solution-v1-r1-independent.cpp) · [详情](solutions/0704-binary-search/README.md) |
 | 739 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Stack | `NC150` | 🧠 独立无提示 | 第1刷 | 2026-12-12 | 12ms (97%) / 103.2MB (67%) | [Code](solutions/0739-daily-temperatures/solution-v1-r1-independent.cpp) · [详情](solutions/0739-daily-temperatures/README.md) |
