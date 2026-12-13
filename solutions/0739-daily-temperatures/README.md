@@ -24,7 +24,7 @@
 
 | 轮次 | 日期 | 独立程度 | 编译次数 | 报错 (CE/RE/WA) | 提交次数 | 净耗时 | 过程轨迹 | 运行用时 | 内存消耗 |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- | :---: | :---: |
-| 第1刷 | 2026-12-12 | 🧠 独立无提示 | 20 | 7/0/1 | 10 | 39 min | `OK->AC->OK->AC->OK->AC->OK->OK->OK->OK->OK->OK->CE->CE->CE->OK->OK->WA(6/48)->AC->CE->CE->OK->AC->CE->OK->AC->AC->CE->OK->AC` | 12ms (97%) | 103.2MB (67%) |
+| 第1刷 | 2026-12-12 | 🧠 独立无提示 | 20 | 7/0/1 | 10 | 39 分钟 | `OK->AC->OK->AC->OK->AC->OK->OK->OK->OK->OK->OK->CE->CE->CE->OK->OK->WA(6/48)->AC->CE->CE->OK->AC->CE->OK->AC->AC->CE->OK->AC` | 12ms (97%) | 103.2MB (67%) |
 
 <!-- AI-REVIEW-START -->
 <!-- ai-review-meta: source-sha256:1ab126219a4a952b -->

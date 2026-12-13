@@ -482,34 +482,30 @@ def render_solution_readme(s: Solution) -> str:
                 r_mins = "-"
             r_traj = "->".join(r.get("hist") or []) or "-"
             label = ev["label"] if ev else f"第{idx}刷"
+            r_dur = "-" if r_mins == "-" else f"{r_mins} 分钟"
             lines.append(
                 f"| {label} | {r.get('date') or '-'} | {r.get('hint') or HINT_DEFAULT} "
                 f"| {r.get('runs') or 0} | {r.get('ce') or 0}/{r.get('re') or 0}/{r.get('wa') or 0} "
-                f"| {r.get('submits') or 0} | {r_mins} min | `{r_traj}` "
+                f"| {r.get('submits') or 0} | {r_dur} | `{r_traj}` "
                 f"| {r.get('rt') or '-'} | {r.get('mem') or '-'} |"
             )
             continue
-        prev_sec = 0.0
+        # 分段行净耗时与累加表同口径：本轮累计分钟数（括号内为本段增量，如 47 分钟（+15））。
         prev_ev = None
         for ev, slice_ in segs:
             runs_c, ce_c, re_c, wa_c, submits_c = _segment_counts(prev_ev, ev, slice_)
+            seg_dur = _event_duration(prev_ev, ev)
             prev_ev = ev
-            ev_sec = _sec_num(ev.get("sec")) if ev else None
-            if ev_sec is None:
-                seg_mins = "-"
-            else:
-                seg_mins = max(1, round((ev_sec - prev_sec) / 60)) if ev_sec >= prev_sec else "-"
-                prev_sec = ev_sec
             seg_traj = "->".join(slice_) or "-"
             lines.append(
                 f"| {ev['label']} | {ev.get('date') or r.get('date') or '-'} "
                 f"| {ev.get('hint') or r.get('hint') or HINT_DEFAULT} "
-                f"| {runs_c} | {ce_c}/{re_c}/{wa_c} | {submits_c} | {seg_mins} min | `{seg_traj}` "
+                f"| {runs_c} | {ce_c}/{re_c}/{wa_c} | {submits_c} | {seg_dur} | `{seg_traj}` "
                 f"| {ev.get('rt') or '-'} | {ev.get('mem') or '-'} |"
             )
 
     if any_segmented:
-        lines += ["", "> 同一轮内按每次 AC 事件分行：轨迹为该段切片、净耗时为段内时长；编译/提交次数优先用事件存的累计计数之差，存量记录无此快照时按轨迹切片统计。"]
+        lines += ["", "> 同一轮内按每次 AC 事件分行：轨迹为该段切片、净耗时为本轮累计时长（括号内为本段增量）；编译/提交次数优先用事件存的累计计数之差，存量记录无此快照时按轨迹切片统计。"]
 
     block = review_block_text(s)
     if block:
