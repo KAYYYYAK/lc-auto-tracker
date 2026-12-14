@@ -1,0 +1,98 @@
+{
+  "slug": "valid-sudoku",
+  "qid": 36,
+  "title": "Valid Sudoku",
+  "rounds": [
+    {
+      "roundId": "r-2026-12-14-9c140860-9438-43ee-aa0e-b316e4236359",
+      "date": "2026-12-14",
+      "hint": "🧠 独立无提示",
+      "lang": "cpp",
+      "runs": 5,
+      "ce": 3,
+      "re": 1,
+      "wa": 0,
+      "submits": 2,
+      "sec": 1289,
+      "rt": "1ms (66%)",
+      "mem": "22.1MB (45%)",
+      "hist": [
+        "CE",
+        "CE",
+        "CE",
+        "RE",
+        "OK",
+        "AC",
+        "AC"
+      ],
+      "rtPct": 66,
+      "memPct": 45,
+      "updatedAt": 1797263468457,
+      "acEvents": [
+        {
+          "id": "r-2026-12-14-9c140860-9438-43ee-aa0e-b316e4236359:ac:1797263410822",
+          "roundId": "r-2026-12-14-9c140860-9438-43ee-aa0e-b316e4236359",
+          "kind": "first",
+          "at": "2026-12-14 23:50",
+          "atMs": 1797263410822,
+          "date": "2026-12-14",
+          "rt": "0ms (100%)",
+          "mem": "22.2MB (45%)",
+          "rtPct": 100,
+          "memPct": 45,
+          "sec": 1229,
+          "hint": "🧠 独立无提示",
+          "lang": "cpp",
+          "codeHash": "05c84304",
+          "improved": [
+            "rt",
+            "mem"
+          ]
+        }
+      ]
+    }
+  ],
+  "acEvents": [
+    {
+      "id": "r-2026-12-14-9c140860-9438-43ee-aa0e-b316e4236359:ac:1797263410822",
+      "roundId": "r-2026-12-14-9c140860-9438-43ee-aa0e-b316e4236359",
+      "kind": "first",
+      "at": "2026-12-14 23:50",
+      "atMs": 1797263410822,
+      "date": "2026-12-14",
+      "rt": "0ms (100%)",
+      "mem": "22.2MB (45%)",
+      "rtPct": 100,
+      "memPct": 45,
+      "sec": 1229,
+      "hint": "🧠 独立无提示",
+      "lang": "cpp",
+      "codeHash": "05c84304",
+      "improved": [
+        "rt",
+        "mem"
+      ],
+      "label": "第1刷"
+    },
+    {
+      "id": "r-2026-12-14-9c140860-9438-43ee-aa0e-b316e4236359:ac:v:5709b6e6",
+      "roundId": "r-2026-12-14-9c140860-9438-43ee-aa0e-b316e4236359",
+      "kind": "opt",
+      "at": "",
+      "atMs": 1797263468457,
+      "date": "2026-12-14",
+      "rt": "1ms (66%)",
+      "mem": "22.1MB (45%)",
+      "rtPct": 66,
+      "memPct": 45,
+      "sec": 1289,
+      "hint": "🧠 独立无提示",
+      "lang": "cpp",
+      "codeHash": "5709b6e6",
+      "improved": [],
+      "label": "第1刷优化",
+      "snapshot": "solution-v1-r1-opt1-independent.cpp",
+      "codeSha256": "bf938ee5a520c265"
+    }
+  ]
+}
