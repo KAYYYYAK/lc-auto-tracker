@@ -1,0 +1,81 @@
+{
+  "slug": "diameter-of-binary-tree",
+  "qid": 543,
+  "title": "Diameter of Binary Tree",
+  "rounds": [
+    {
+      "roundId": "r-2026-12-14-20c2a0da-2a6b-4cad-aaf7-2b27ae5aebbd",
+      "date": "2026-12-14",
+      "hint": "🧠 独立无提示",
+      "lang": "cpp",
+      "runs": 7,
+      "ce": 2,
+      "re": 0,
+      "wa": 0,
+      "submits": 1,
+      "sec": 1011,
+      "rt": "0ms (100%)",
+      "mem": "23.5MB (96%)",
+      "hist": [
+        "CE",
+        "OK",
+        "CE",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "AC"
+      ],
+      "rtPct": 100,
+      "memPct": 96,
+      "updatedAt": 1797222231520,
+      "acEvents": [
+        {
+          "id": "r-2026-12-14-20c2a0da-2a6b-4cad-aaf7-2b27ae5aebbd:ac:1797222231520",
+          "roundId": "r-2026-12-14-20c2a0da-2a6b-4cad-aaf7-2b27ae5aebbd",
+          "kind": "first",
+          "at": "2026-12-14 12:23",
+          "atMs": 1797222231520,
+          "date": "2026-12-14",
+          "rt": "0ms (100%)",
+          "mem": "23.5MB (96%)",
+          "rtPct": 100,
+          "memPct": 96,
+          "sec": 999,
+          "hint": "🧠 独立无提示",
+          "lang": "cpp",
+          "codeHash": "264d920a",
+          "improved": [
+            "rt",
+            "mem"
+          ]
+        }
+      ]
+    }
+  ],
+  "acEvents": [
+    {
+      "id": "r-2026-12-14-20c2a0da-2a6b-4cad-aaf7-2b27ae5aebbd:ac:1797222231520",
+      "roundId": "r-2026-12-14-20c2a0da-2a6b-4cad-aaf7-2b27ae5aebbd",
+      "kind": "first",
+      "at": "2026-12-14 12:23",
+      "atMs": 1797222231520,
+      "date": "2026-12-14",
+      "rt": "0ms (100%)",
+      "mem": "23.5MB (96%)",
+      "rtPct": 100,
+      "memPct": 96,
+      "sec": 999,
+      "hint": "🧠 独立无提示",
+      "lang": "cpp",
+      "codeHash": "264d920a",
+      "improved": [
+        "rt",
+        "mem"
+      ],
+      "label": "第1刷",
+      "snapshot": "solution-v1-r1-independent.cpp",
+      "codeSha256": "02abb74a85e999b9"
+    }
+  ]
+}
