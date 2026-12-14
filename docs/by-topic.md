@@ -2,7 +2,7 @@
 <!-- generator: tools/build_indexes.py -->
 # 📚 按题型分类刷题索引 (NeetCode 150 & 扩展题库)
 
-- **总计已 AC**: **10** 题 | **NeetCode 150**: **10/150** | **Blind 75**: **0/75**
+- **总计已 AC**: **11** 题 | **NeetCode 150**: **11/150** | **Blind 75**: **0/75**
 - **项目介绍**: [README.md](../README.md) | **总看板**: [dashboard.md](./dashboard.md) | **Blind 75 专属清单**: [blind-75.md](./blind-75.md)
 
 ## Arrays & Hashing (0/9)
@@ -180,14 +180,14 @@
 | ⬜ | 300 | [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/) | Medium | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 416 | [Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) | Medium | `NC 150` | — | — | — |
 
-## 2-D DP (0/11)
+## 2-D DP (1/11)
 
 | 状态 | 题号 | 题目名称 | 难度 | 题单标签 | 独立程度 | AC 性能 | 源码与解析 |
 | :---: | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
 | ⬜ | 62 | [Unique Paths](https://leetcode.com/problems/unique-paths/) | Medium | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 1143 | [Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/) | Medium | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 309 | [Best Time to Buy and Sell Stock with Cooldown](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/) | Medium | `NC 150` | — | — | — |
-| ⬜ | 518 | [Coin Change II](https://leetcode.com/problems/coin-change-ii/) | Medium | `NC 150` | — | — | — |
+| ✅ | 518 | [Coin Change II](https://leetcode.com/problems/coin-change-ii/) | Medium | `NC 150` | 📖 看题解复现 | 5ms (90%) | [Code](../solutions/0518-coin-change-ii/solution-v1-r1-with-hint.cpp) · [详情](../solutions/0518-coin-change-ii/README.md) |
 | ⬜ | 494 | [Target Sum](https://leetcode.com/problems/target-sum/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 97 | [Interleaving String](https://leetcode.com/problems/interleaving-string/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 329 | [Longest Increasing Path in a Matrix](https://leetcode.com/problems/longest-increasing-path-in-a-matrix/) | Hard | `NC 150` | — | — | — |
