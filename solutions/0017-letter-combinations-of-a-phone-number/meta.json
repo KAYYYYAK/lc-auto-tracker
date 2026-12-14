@@ -8,14 +8,14 @@
       "date": "2026-12-14",
       "hint": "📖 看题解复现",
       "lang": "cpp",
-      "runs": 31,
+      "runs": 32,
       "ce": 15,
       "re": 0,
       "wa": 0,
-      "submits": 2,
-      "sec": 4755,
-      "rt": "0ms (100%)",
-      "mem": "9.1MB (74%)",
+      "submits": 3,
+      "sec": 5049,
+      "rt": "1ms (44%)",
+      "mem": "8.9MB (95%)",
       "hist": [
         "CE",
         "OK",
@@ -47,11 +47,13 @@
         "OK",
         "AC",
         "OK",
+        "AC",
+        "OK",
         "AC"
       ],
-      "rtPct": 100,
-      "memPct": 74,
-      "updatedAt": 1797249558274,
+      "rtPct": 44,
+      "memPct": 95,
+      "updatedAt": 1797249936811,
       "acEvents": [
         {
           "id": "r-2026-12-14-8aa2a7ba-4420-44a6-a08d-a640817fe7ac:ac:1797240032997",
@@ -88,6 +90,25 @@
           "hint": "📖 看题解复现",
           "lang": "cpp",
           "codeHash": "d463e9cf",
+          "improved": [
+            "mem"
+          ]
+        },
+        {
+          "id": "r-2026-12-14-8aa2a7ba-4420-44a6-a08d-a640817fe7ac:ac:1797249936811",
+          "roundId": "r-2026-12-14-8aa2a7ba-4420-44a6-a08d-a640817fe7ac",
+          "kind": "opt",
+          "at": "2026-12-14 20:05",
+          "atMs": 1797249936811,
+          "date": "2026-12-14",
+          "rt": "1ms (44%)",
+          "mem": "8.9MB (95%)",
+          "rtPct": 44,
+          "memPct": 95,
+          "sec": 5038,
+          "hint": "📖 看题解复现",
+          "lang": "cpp",
+          "codeHash": "e97a4744",
           "improved": [
             "mem"
           ]
@@ -140,6 +161,28 @@
       "label": "第1刷优化",
       "snapshot": "solution-v2-r1-opt1-from-editorial.cpp",
       "codeSha256": "be6c01c805619e54"
+    },
+    {
+      "id": "r-2026-12-14-8aa2a7ba-4420-44a6-a08d-a640817fe7ac:ac:1797249936811",
+      "roundId": "r-2026-12-14-8aa2a7ba-4420-44a6-a08d-a640817fe7ac",
+      "kind": "opt",
+      "at": "2026-12-14 20:05",
+      "atMs": 1797249936811,
+      "date": "2026-12-14",
+      "rt": "1ms (44%)",
+      "mem": "8.9MB (95%)",
+      "rtPct": 44,
+      "memPct": 95,
+      "sec": 5038,
+      "hint": "📖 看题解复现",
+      "lang": "cpp",
+      "codeHash": "e97a4744",
+      "improved": [
+        "mem"
+      ],
+      "label": "第1刷优化2",
+      "snapshot": "solution-v3-r1-opt2-from-editorial.cpp",
+      "codeSha256": "2fa1b8065176a7fd"
     }
   ]
 }
