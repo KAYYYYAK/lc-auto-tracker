@@ -9,14 +9,14 @@
 | 题单维度 | 已完成 | 总题数 | 完成率 | 快捷导航 |
 | :--- | :---: | :---: | :---: | :--- |
 | **Blind 75 核心题单** | **0** | 75 | **0.0%** | [查看 Blind 75 专属清单 →](blind-75.md) |
-| **NeetCode 150 完整题单** | **14** | 150 | **9.3%** | [按 18 大题型分类浏览 →](by-topic.md) |
-| **全仓库累计 AC 题目** | **14** | — | — | 包含题单外每日一题 / 公司高频题 |
+| **NeetCode 150 完整题单** | **15** | 150 | **10.0%** | [按 18 大题型分类浏览 →](by-topic.md) |
+| **全仓库累计 AC 题目** | **15** | — | — | 包含题单外每日一题 / 公司高频题 |
 
 ## 🧩 各题型完成度速览
 
 | 所属题型 (Pattern) | 进度 | 完成率 | 所属题型 (Pattern) | 进度 | 完成率 |
 | :--- | :---: | :---: | :--- | :---: | :---: |
-| [Arrays & Hashing](by-topic.md) | 0/9 | 0% | [Two Pointers](by-topic.md) | 0/5 | 0% |
+| [Arrays & Hashing](by-topic.md) | 1/9 | 11% | [Two Pointers](by-topic.md) | 0/5 | 0% |
 | [Sliding Window](by-topic.md) | 1/6 | 17% | [Stack](by-topic.md) | 2/7 | 29% |
 | [Binary Search](by-topic.md) | 1/7 | 14% | [Linked List](by-topic.md) | 0/11 | 0% |
 | [Trees](by-topic.md) | 1/15 | 7% | [Tries](by-topic.md) | 0/3 | 0% |
@@ -32,6 +32,7 @@
 | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
 | 17 | [Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | Backtracking | `NC150` | 📖 看题解复现 | 第1刷（+2优化） | 2026-12-14 | 1ms (44%) / 8.9MB (95%) | [Code](../solutions/0017-letter-combinations-of-a-phone-number/solution-v3-r1-opt2-from-editorial.cpp) · [详情](../solutions/0017-letter-combinations-of-a-phone-number/README.md) |
 | 22 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Stack | `NC150` | 🧠 独立无提示 | 第1刷（+3优化） | 2026-12-14 | 3ms (89%) / 13.2MB (70%) | [Code](../solutions/0022-generate-parentheses/solution-v3-r1-opt3-independent.cpp) · [详情](../solutions/0022-generate-parentheses/README.md) |
+| 36 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | Arrays & Hashing | `NC150` | 🧠 独立无提示 | 第1刷（+1优化） | 2026-12-14 | 1ms (66%) / 22.1MB (45%) | [Code](../solutions/0036-valid-sudoku/solution-v1-r1-opt1-independent.cpp) · [详情](../solutions/0036-valid-sudoku/README.md) |
 | 494 | [Target Sum](https://leetcode.com/problems/target-sum/) | 2-D DP | `NC150` | 📖 看题解复现 | 第1刷 | 2026-12-14 | 0ms (100%) / 12.7MB (58%) | [Code](../solutions/0494-target-sum/solution-v1-r1-from-editorial.cpp) · [详情](../solutions/0494-target-sum/README.md) |
 | 518 | [Coin Change II](https://leetcode.com/problems/coin-change-ii/) | 2-D DP | `NC150` | 📖 看题解复现 | 第1刷（+1优化） | 2026-12-14 | 3ms (99%) / 10.4MB (80%) | [Code](../solutions/0518-coin-change-ii/solution-v2-r1-opt1-from-editorial.cpp) · [详情](../solutions/0518-coin-change-ii/README.md) |
 | 543 | [Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) | Trees | `NC150` | 🧠 独立无提示 | 第1刷（+1优化） | 2026-12-14 | 0ms (100%) / 23.8MB (33%) | [Code](../solutions/0543-diameter-of-binary-tree/solution-v2-r1-opt1-independent.cpp) · [详情](../solutions/0543-diameter-of-binary-tree/README.md) |
