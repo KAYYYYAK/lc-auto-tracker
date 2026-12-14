@@ -16,7 +16,7 @@
 | ⬜ | 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 271 | [Encode and Decode Strings](https://leetcode.com/problems/encode-and-decode-strings/) | Medium | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | `Blind 75` `NC 150` | — | — | — |
-| ✅ | 36 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | Medium | `NC 150` | 🧠 独立无提示 | 1ms (66%) | [Code](../solutions/0036-valid-sudoku/solution-v1-r1-opt1-independent.cpp) · [详情](../solutions/0036-valid-sudoku/README.md) |
+| ✅ | 36 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | Medium | `NC 150` | 🧠 独立无提示 | 1ms (66%) | [Code](../solutions/0036-valid-sudoku/solution-v2-r1-opt2-independent.cpp) · [详情](../solutions/0036-valid-sudoku/README.md) |
 | ⬜ | 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | `Blind 75` `NC 150` | — | — | — |
 
 ## Two Pointers (0/5)
