@@ -1,0 +1,102 @@
+{
+  "slug": "letter-combinations-of-a-phone-number",
+  "qid": 17,
+  "title": "Letter Combinations of a Phone Number",
+  "rounds": [
+    {
+      "roundId": "r-2026-12-14-8aa2a7ba-4420-44a6-a08d-a640817fe7ac",
+      "date": "2026-12-14",
+      "hint": "🧠 独立无提示",
+      "lang": "cpp",
+      "runs": 30,
+      "ce": 15,
+      "re": 0,
+      "wa": 0,
+      "submits": 1,
+      "sec": 4281,
+      "rt": "0ms (100%)",
+      "mem": "9.3MB (24%)",
+      "hist": [
+        "CE",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "CE",
+        "CE",
+        "CE",
+        "CE",
+        "CE",
+        "CE",
+        "CE",
+        "OK",
+        "CE",
+        "CE",
+        "OK",
+        "CE",
+        "CE",
+        "CE",
+        "CE",
+        "CE",
+        "OK",
+        "OK",
+        "OK",
+        "AC"
+      ],
+      "rtPct": 100,
+      "memPct": 24,
+      "updatedAt": 1797240032997,
+      "acEvents": [
+        {
+          "id": "r-2026-12-14-8aa2a7ba-4420-44a6-a08d-a640817fe7ac:ac:1797240032997",
+          "roundId": "r-2026-12-14-8aa2a7ba-4420-44a6-a08d-a640817fe7ac",
+          "kind": "first",
+          "at": "2026-12-14 17:20",
+          "atMs": 1797240032997,
+          "date": "2026-12-14",
+          "rt": "0ms (100%)",
+          "mem": "9.3MB (24%)",
+          "rtPct": 100,
+          "memPct": 24,
+          "sec": 4216,
+          "hint": "🧠 独立无提示",
+          "lang": "cpp",
+          "codeHash": "bd7392cc",
+          "improved": [
+            "rt",
+            "mem"
+          ]
+        }
+      ]
+    }
+  ],
+  "acEvents": [
+    {
+      "id": "r-2026-12-14-8aa2a7ba-4420-44a6-a08d-a640817fe7ac:ac:1797240032997",
+      "roundId": "r-2026-12-14-8aa2a7ba-4420-44a6-a08d-a640817fe7ac",
+      "kind": "first",
+      "at": "2026-12-14 17:20",
+      "atMs": 1797240032997,
+      "date": "2026-12-14",
+      "rt": "0ms (100%)",
+      "mem": "9.3MB (24%)",
+      "rtPct": 100,
+      "memPct": 24,
+      "sec": 4216,
+      "hint": "🧠 独立无提示",
+      "lang": "cpp",
+      "codeHash": "bd7392cc",
+      "improved": [
+        "rt",
+        "mem"
+      ],
+      "label": "第1刷",
+      "snapshot": "solution-v1-r1-independent.cpp",
+      "codeSha256": "3794d10dd8aaa732"
+    }
+  ]
+}
