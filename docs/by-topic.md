@@ -47,7 +47,7 @@
 | ⬜ | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 155 | [Min Stack](https://leetcode.com/problems/min-stack/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 150 | [Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/) | Medium | `NC 150` | — | — | — |
-| ✅ | 22 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Medium | `NC 150` | 🧠 独立无提示 | 9ms (8%) | [Code](../solutions/0022-generate-parentheses/solution-v1-r1-opt1-independent.cpp) · [详情](../solutions/0022-generate-parentheses/README.md) |
+| ✅ | 22 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Medium | `NC 150` | 🧠 独立无提示 | 9ms (8%) | [Code](../solutions/0022-generate-parentheses/solution-v2-r1-opt2-independent.cpp) · [详情](../solutions/0022-generate-parentheses/README.md) |
 | ✅ | 739 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Medium | `NC 150` | 🧠 独立无提示 | 12ms (97%) | [Code](../solutions/0739-daily-temperatures/solution-v1-r1-independent.cpp) · [详情](../solutions/0739-daily-temperatures/README.md) |
 | ⬜ | 853 | [Car Fleet](https://leetcode.com/problems/car-fleet/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 84 | [Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) | Hard | `NC 150` | — | — | — |
