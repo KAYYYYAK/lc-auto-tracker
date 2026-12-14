@@ -1,0 +1,85 @@
+{
+  "slug": "coin-change-ii",
+  "qid": 518,
+  "title": "Coin Change II",
+  "rounds": [
+    {
+      "roundId": "r-2026-12-14-1c6e4ce5-92c9-43fe-ad68-cbb45691fae8",
+      "date": "2026-12-14",
+      "hint": "📖 看题解复现",
+      "lang": "cpp",
+      "runs": 8,
+      "ce": 2,
+      "re": 4,
+      "wa": 1,
+      "submits": 4,
+      "sec": 1816,
+      "rt": "5ms (90%)",
+      "mem": "10.4MB (75%)",
+      "hist": [
+        "CE",
+        "CE",
+        "OK",
+        "OK",
+        "OK",
+        "TLE",
+        "RE",
+        "RE",
+        "RE",
+        "OK",
+        "RE",
+        "AC"
+      ],
+      "rtPct": 90,
+      "memPct": 75,
+      "updatedAt": 1797231506950,
+      "acEvents": [
+        {
+          "id": "r-2026-12-14-1c6e4ce5-92c9-43fe-ad68-cbb45691fae8:ac:1797231500559",
+          "roundId": "r-2026-12-14-1c6e4ce5-92c9-43fe-ad68-cbb45691fae8",
+          "kind": "first",
+          "at": "2026-12-14 14:58",
+          "atMs": 1797231500559,
+          "date": "2026-12-14",
+          "rt": "5ms (90%)",
+          "mem": "10.4MB (75%)",
+          "rtPct": 90,
+          "memPct": 75,
+          "sec": 1794,
+          "hint": "💡 看Tag/思路提示",
+          "lang": "cpp",
+          "codeHash": "2581e734",
+          "improved": [
+            "rt",
+            "mem"
+          ]
+        }
+      ]
+    }
+  ],
+  "acEvents": [
+    {
+      "id": "r-2026-12-14-1c6e4ce5-92c9-43fe-ad68-cbb45691fae8:ac:1797231500559",
+      "roundId": "r-2026-12-14-1c6e4ce5-92c9-43fe-ad68-cbb45691fae8",
+      "kind": "first",
+      "at": "2026-12-14 14:58",
+      "atMs": 1797231500559,
+      "date": "2026-12-14",
+      "rt": "5ms (90%)",
+      "mem": "10.4MB (75%)",
+      "rtPct": 90,
+      "memPct": 75,
+      "sec": 1794,
+      "hint": "💡 看Tag/思路提示",
+      "lang": "cpp",
+      "codeHash": "2581e734",
+      "improved": [
+        "rt",
+        "mem"
+      ],
+      "label": "第1刷",
+      "snapshot": "solution-v1-r1-with-hint.cpp",
+      "codeSha256": "273ebdf84854a317"
+    }
+  ]
+}
