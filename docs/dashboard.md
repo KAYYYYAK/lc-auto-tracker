@@ -9,15 +9,15 @@
 | 题单维度 | 已完成 | 总题数 | 完成率 | 快捷导航 |
 | :--- | :---: | :---: | :---: | :--- |
 | **Blind 75 核心题单** | **0** | 75 | **0.0%** | [查看 Blind 75 专属清单 →](blind-75.md) |
-| **NeetCode 150 完整题单** | **8** | 150 | **5.3%** | [按 18 大题型分类浏览 →](by-topic.md) |
-| **全仓库累计 AC 题目** | **8** | — | — | 包含题单外每日一题 / 公司高频题 |
+| **NeetCode 150 完整题单** | **9** | 150 | **6.0%** | [按 18 大题型分类浏览 →](by-topic.md) |
+| **全仓库累计 AC 题目** | **9** | — | — | 包含题单外每日一题 / 公司高频题 |
 
 ## 🧩 各题型完成度速览
 
 | 所属题型 (Pattern) | 进度 | 完成率 | 所属题型 (Pattern) | 进度 | 完成率 |
 | :--- | :---: | :---: | :--- | :---: | :---: |
 | [Arrays & Hashing](by-topic.md) | 0/9 | 0% | [Two Pointers](by-topic.md) | 0/5 | 0% |
-| [Sliding Window](by-topic.md) | 0/6 | 0% | [Stack](by-topic.md) | 1/7 | 14% |
+| [Sliding Window](by-topic.md) | 1/6 | 17% | [Stack](by-topic.md) | 1/7 | 14% |
 | [Binary Search](by-topic.md) | 1/7 | 14% | [Linked List](by-topic.md) | 0/11 | 0% |
 | [Trees](by-topic.md) | 0/15 | 0% | [Tries](by-topic.md) | 0/3 | 0% |
 | [Heap / Priority Queue](by-topic.md) | 2/7 | 29% | [Backtracking](by-topic.md) | 0/9 | 0% |
@@ -30,6 +30,7 @@
 
 | 题号 | 题目名称 | 所属题型 | 题单 | 独立程度 | 轮次 | 最近日期 | AC 性能 (用时 / 内存) | 代码与评审 |
 | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| 567 | [Permutation in String](https://leetcode.com/problems/permutation-in-string/) | Sliding Window | `NC150` | 🧠 独立无提示 | 第1刷 | 2026-12-14 | 0ms (100%) / 9.8MB (79%) | [Code](../solutions/0567-permutation-in-string/solution-v1-r1-independent.cpp) · [详情](../solutions/0567-permutation-in-string/README.md) |
 | 621 | [Task Scheduler](https://leetcode.com/problems/task-scheduler/) | Heap / Priority Queue | `NC150` | 📖 看题解复现 | 第1刷（+2优化） | 2026-12-13 | 0ms (100%) / 38.1MB (84%) | [Code](../solutions/0621-task-scheduler/solution-v3-r1-opt2-from-editorial.cpp) · [详情](../solutions/0621-task-scheduler/README.md) |
 | 678 | [Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string/) | Greedy | `NC150` | 📖 看题解复现 | 第1刷（+1优化） | 2026-12-13 | 0ms (100%) / 8MB (75%) | [Code](../solutions/0678-valid-parenthesis-string/solution-v2-r1-opt2-from-editorial.cpp) · [详情](../solutions/0678-valid-parenthesis-string/README.md) |
 | 684 | [Redundant Connection](https://leetcode.com/problems/redundant-connection/) | Graphs | `NC150` | 📖 看题解复现 | 第1刷（+1优化） | 2026-12-13 | 0ms (100%) / 13.1MB (56%) | [Code](../solutions/0684-redundant-connection/solution-v2-r1-opt2-from-editorial.cpp) · [详情](../solutions/0684-redundant-connection/README.md) |

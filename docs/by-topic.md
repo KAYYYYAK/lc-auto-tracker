@@ -2,7 +2,7 @@
 <!-- generator: tools/build_indexes.py -->
 # 📚 按题型分类刷题索引 (NeetCode 150 & 扩展题库)
 
-- **总计已 AC**: **8** 题 | **NeetCode 150**: **8/150** | **Blind 75**: **0/75**
+- **总计已 AC**: **9** 题 | **NeetCode 150**: **9/150** | **Blind 75**: **0/75**
 - **项目介绍**: [README.md](../README.md) | **总看板**: [dashboard.md](./dashboard.md) | **Blind 75 专属清单**: [blind-75.md](./blind-75.md)
 
 ## Arrays & Hashing (0/9)
@@ -29,14 +29,14 @@
 | ⬜ | 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 42 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Hard | `NC 150` | — | — | — |
 
-## Sliding Window (0/6)
+## Sliding Window (1/6)
 
 | 状态 | 题号 | 题目名称 | 难度 | 题单标签 | 独立程度 | AC 性能 | 源码与解析 |
 | :---: | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
 | ⬜ | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 424 | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | Medium | `Blind 75` `NC 150` | — | — | — |
-| ⬜ | 567 | [Permutation in String](https://leetcode.com/problems/permutation-in-string/) | Medium | `NC 150` | — | — | — |
+| ✅ | 567 | [Permutation in String](https://leetcode.com/problems/permutation-in-string/) | Medium | `NC 150` | 🧠 独立无提示 | 0ms (100%) | [Code](../solutions/0567-permutation-in-string/solution-v1-r1-independent.cpp) · [详情](../solutions/0567-permutation-in-string/README.md) |
 | ⬜ | 76 | [Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/) | Hard | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 239 | [Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) | Hard | `NC 150` | — | — | — |
 
