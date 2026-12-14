@@ -202,7 +202,7 @@
 | :---: | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
 | ⬜ | 53 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Medium | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 55 | [Jump Game](https://leetcode.com/problems/jump-game/) | Medium | `Blind 75` `NC 150` | — | — | — |
-| ✅ | 45 | [Jump Game II](https://leetcode.com/problems/jump-game-ii/) | Medium | `NC 150` | 🧠 独立无提示 | 58ms (19%) | [Code](../solutions/0045-jump-game-ii/solution-v1-r1-independent.cpp) · [详情](../solutions/0045-jump-game-ii/README.md) |
+| ✅ | 45 | [Jump Game II](https://leetcode.com/problems/jump-game-ii/) | Medium | `NC 150` | 💡 看Tag/思路提示 | 0ms (100%) | [Code](../solutions/0045-jump-game-ii/solution-v2-r1-opt2-with-hint.cpp) · [详情](../solutions/0045-jump-game-ii/README.md) |
 | ⬜ | 134 | [Gas Station](https://leetcode.com/problems/gas-station/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 846 | [Hand of Straights](https://leetcode.com/problems/hand-of-straights/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 1899 | [Merge Triplets to Form Target Triplet](https://leetcode.com/problems/merge-triplets-to-form-target-triplet/) | Medium | `NC 150` | — | — | — |
