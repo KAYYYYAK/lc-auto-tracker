@@ -2,7 +2,7 @@
 <!-- generator: tools/build_indexes.py -->
 # 📚 按题型分类刷题索引 (NeetCode 150 & 扩展题库)
 
-- **总计已 AC**: **16** 题 | **NeetCode 150**: **16/150** | **Blind 75**: **0/75**
+- **总计已 AC**: **17** 题 | **NeetCode 150**: **17/150** | **Blind 75**: **0/75**
 - **项目介绍**: [README.md](../README.md) | **总看板**: [dashboard.md](./dashboard.md) | **Blind 75 专属清单**: [blind-75.md](./blind-75.md)
 
 ## Arrays & Hashing (1/9)
@@ -163,7 +163,7 @@
 | ⬜ | 269 | [Alien Dictionary](https://leetcode.com/problems/alien-dictionary/) | Hard | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 787 | [Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/) | Medium | `NC 150` | — | — | — |
 
-## 1-D DP (1/12)
+## 1-D DP (2/12)
 
 | 状态 | 题号 | 题目名称 | 难度 | 题单标签 | 独立程度 | AC 性能 | 源码与解析 |
 | :---: | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -178,7 +178,7 @@
 | ⬜ | 152 | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) | Medium | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 139 | [Word Break](https://leetcode.com/problems/word-break/) | Medium | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 300 | [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/) | Medium | `Blind 75` `NC 150` | — | — | — |
-| ⬜ | 416 | [Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) | Medium | `NC 150` | — | — | — |
+| ✅ | 416 | [Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) | Medium | `NC 150` | 🧠 独立无提示 | 20ms (98%) | [Code](../solutions/0416-partition-equal-subset-sum/solution-v1-r1-independent.cpp) · [详情](../solutions/0416-partition-equal-subset-sum/README.md) |
 
 ## 2-D DP (2/11)
 

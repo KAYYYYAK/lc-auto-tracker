@@ -9,8 +9,8 @@
 | 题单维度 | 已完成 | 总题数 | 完成率 | 快捷导航 |
 | :--- | :---: | :---: | :---: | :--- |
 | **Blind 75 核心题单** | **0** | 75 | **0.0%** | [查看 Blind 75 专属清单 →](blind-75.md) |
-| **NeetCode 150 完整题单** | **16** | 150 | **10.7%** | [按 18 大题型分类浏览 →](by-topic.md) |
-| **全仓库累计 AC 题目** | **16** | — | — | 包含题单外每日一题 / 公司高频题 |
+| **NeetCode 150 完整题单** | **17** | 150 | **11.3%** | [按 18 大题型分类浏览 →](by-topic.md) |
+| **全仓库累计 AC 题目** | **17** | — | — | 包含题单外每日一题 / 公司高频题 |
 
 ## 🧩 各题型完成度速览
 
@@ -22,7 +22,7 @@
 | [Trees](by-topic.md) | 1/15 | 7% | [Tries](by-topic.md) | 0/3 | 0% |
 | [Heap / Priority Queue](by-topic.md) | 2/7 | 29% | [Backtracking](by-topic.md) | 2/9 | 22% |
 | [Graphs](by-topic.md) | 2/13 | 15% | [Advanced Graphs](by-topic.md) | 0/6 | 0% |
-| [1-D DP](by-topic.md) | 1/12 | 8% | [2-D DP](by-topic.md) | 2/11 | 18% |
+| [1-D DP](by-topic.md) | 2/12 | 17% | [2-D DP](by-topic.md) | 2/11 | 18% |
 | [Greedy](by-topic.md) | 1/8 | 13% | [Intervals](by-topic.md) | 0/6 | 0% |
 | [Math & Geometry](by-topic.md) | 0/8 | 0% | [Bit Manipulation](by-topic.md) | 0/7 | 0% |
 
@@ -34,6 +34,7 @@
 | 22 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Stack | `NC150` | 🧠 独立无提示 | 第1刷（+3优化） | 2026-12-14 | 3ms (89%) / 13.2MB (70%) | [Code](../solutions/0022-generate-parentheses/solution-v3-r1-opt3-independent.cpp) · [详情](../solutions/0022-generate-parentheses/README.md) |
 | 36 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | Arrays & Hashing | `NC150` | 📖 看题解复现 | 第1刷（+3优化） | 2026-12-14 | 0ms (100%) / 21.6MB (89%) | [Code](../solutions/0036-valid-sudoku/solution-v3-r1-opt3-from-editorial.cpp) · [详情](../solutions/0036-valid-sudoku/README.md) |
 | 40 | [Combination Sum II](https://leetcode.com/problems/combination-sum-ii/) | Backtracking | `NC150` | 🧠 独立无提示 | 第1刷（+1优化） | 2026-12-15 | 0ms (100%) / 13.9MB (76%) | [Code](../solutions/0040-combination-sum-ii/solution-v2-r1-opt1-independent.cpp) · [详情](../solutions/0040-combination-sum-ii/README.md) |
+| 416 | [Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) | 1-D DP | `NC150` | 🧠 独立无提示 | 第1刷 | 2026-12-15 | 20ms (98%) / 15.5MB (69%) | [Code](../solutions/0416-partition-equal-subset-sum/solution-v1-r1-independent.cpp) · [详情](../solutions/0416-partition-equal-subset-sum/README.md) |
 | 494 | [Target Sum](https://leetcode.com/problems/target-sum/) | 2-D DP | `NC150` | 📖 看题解复现 | 第1刷 | 2026-12-14 | 0ms (100%) / 12.7MB (58%) | [Code](../solutions/0494-target-sum/solution-v1-r1-from-editorial.cpp) · [详情](../solutions/0494-target-sum/README.md) |
 | 518 | [Coin Change II](https://leetcode.com/problems/coin-change-ii/) | 2-D DP | `NC150` | 📖 看题解复现 | 第1刷（+1优化） | 2026-12-14 | 3ms (99%) / 10.4MB (80%) | [Code](../solutions/0518-coin-change-ii/solution-v2-r1-opt1-from-editorial.cpp) · [详情](../solutions/0518-coin-change-ii/README.md) |
 | 543 | [Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) | Trees | `NC150` | 🧠 独立无提示 | 第1刷（+1优化） | 2026-12-14 | 0ms (100%) / 23.8MB (33%) | [Code](../solutions/0543-diameter-of-binary-tree/solution-v2-r1-opt1-independent.cpp) · [详情](../solutions/0543-diameter-of-binary-tree/README.md) |
