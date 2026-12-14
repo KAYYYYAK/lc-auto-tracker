@@ -2,7 +2,7 @@
 <!-- generator: tools/build_indexes.py -->
 # 📚 按题型分类刷题索引 (NeetCode 150 & 扩展题库)
 
-- **总计已 AC**: **9** 题 | **NeetCode 150**: **9/150** | **Blind 75**: **0/75**
+- **总计已 AC**: **10** 题 | **NeetCode 150**: **10/150** | **Blind 75**: **0/75**
 - **项目介绍**: [README.md](../README.md) | **总看板**: [dashboard.md](./dashboard.md) | **Blind 75 专属清单**: [blind-75.md](./blind-75.md)
 
 ## Arrays & Hashing (0/9)
@@ -80,13 +80,13 @@
 | ⬜ | 23 | [Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | Hard | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 25 | [Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | Hard | `NC 150` | — | — | — |
 
-## Trees (0/15)
+## Trees (1/15)
 
 | 状态 | 题号 | 题目名称 | 难度 | 题单标签 | 独立程度 | AC 性能 | 源码与解析 |
 | :---: | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
 | ⬜ | 226 | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | Easy | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 104 | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | Easy | `Blind 75` `NC 150` | — | — | — |
-| ⬜ | 543 | [Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) | Easy | `NC 150` | — | — | — |
+| ✅ | 543 | [Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) | Easy | `NC 150` | 🧠 独立无提示 | 0ms (100%) | [Code](../solutions/0543-diameter-of-binary-tree/solution-v1-r1-independent.cpp) · [详情](../solutions/0543-diameter-of-binary-tree/README.md) |
 | ⬜ | 110 | [Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/) | Easy | `NC 150` | — | — | — |
 | ⬜ | 100 | [Same Tree](https://leetcode.com/problems/same-tree/) | Easy | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 572 | [Subtree of Another Tree](https://leetcode.com/problems/subtree-of-another-tree/) | Easy | `Blind 75` `NC 150` | — | — | — |
