@@ -1,0 +1,94 @@
+{
+  "slug": "combination-sum-ii",
+  "qid": 40,
+  "title": "Combination Sum II",
+  "rounds": [
+    {
+      "roundId": "r-2026-12-14-d749f040-fdb5-478c-89a2-a9415adf4989",
+      "date": "2026-12-15",
+      "hint": "🧠 独立无提示",
+      "lang": "cpp",
+      "runs": 20,
+      "ce": 11,
+      "re": 0,
+      "wa": 0,
+      "submits": 1,
+      "sec": 1572,
+      "rt": "29ms (5%)",
+      "mem": "23.4MB (5%)",
+      "hist": [
+        "OK",
+        "OK",
+        "CE",
+        "CE",
+        "CE",
+        "CE",
+        "CE",
+        "CE",
+        "CE",
+        "OK",
+        "OK",
+        "CE",
+        "OK",
+        "OK",
+        "OK",
+        "CE",
+        "CE",
+        "CE",
+        "OK",
+        "OK",
+        "AC"
+      ],
+      "rtPct": 5,
+      "memPct": 5,
+      "updatedAt": 1797265561330,
+      "acEvents": [
+        {
+          "id": "r-2026-12-14-d749f040-fdb5-478c-89a2-a9415adf4989:ac:1797265561330",
+          "roundId": "r-2026-12-14-d749f040-fdb5-478c-89a2-a9415adf4989",
+          "kind": "first",
+          "at": "2026-12-15 00:26",
+          "atMs": 1797265561330,
+          "date": "2026-12-15",
+          "rt": "29ms (5%)",
+          "mem": "23.4MB (5%)",
+          "rtPct": 5,
+          "memPct": 5,
+          "sec": 1550,
+          "hint": "🧠 独立无提示",
+          "lang": "cpp",
+          "codeHash": "928199b1",
+          "improved": [
+            "rt",
+            "mem"
+          ]
+        }
+      ]
+    }
+  ],
+  "acEvents": [
+    {
+      "id": "r-2026-12-14-d749f040-fdb5-478c-89a2-a9415adf4989:ac:1797265561330",
+      "roundId": "r-2026-12-14-d749f040-fdb5-478c-89a2-a9415adf4989",
+      "kind": "first",
+      "at": "2026-12-15 00:26",
+      "atMs": 1797265561330,
+      "date": "2026-12-15",
+      "rt": "29ms (5%)",
+      "mem": "23.4MB (5%)",
+      "rtPct": 5,
+      "memPct": 5,
+      "sec": 1550,
+      "hint": "🧠 独立无提示",
+      "lang": "cpp",
+      "codeHash": "928199b1",
+      "improved": [
+        "rt",
+        "mem"
+      ],
+      "label": "第1刷",
+      "snapshot": "solution-v1-r1-independent.cpp",
+      "codeSha256": "ed9715fa0d302b44"
+    }
+  ]
+}
