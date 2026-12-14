@@ -1,0 +1,81 @@
+{
+  "slug": "jump-game-ii",
+  "qid": 45,
+  "title": "Jump Game IIMed.",
+  "rounds": [
+    {
+      "roundId": "r-2026-12-15-01732144-10a7-469b-a601-8e569b672cb3",
+      "date": "2026-12-15",
+      "hint": "🧠 独立无提示",
+      "lang": "cpp",
+      "runs": 7,
+      "ce": 2,
+      "re": 1,
+      "wa": 0,
+      "submits": 1,
+      "sec": 938,
+      "rt": "58ms (19%)",
+      "mem": "21.8MB (15%)",
+      "hist": [
+        "CE",
+        "RE",
+        "OK",
+        "OK",
+        "OK",
+        "CE",
+        "OK",
+        "AC"
+      ],
+      "rtPct": 19,
+      "memPct": 15,
+      "updatedAt": 1797272474373,
+      "acEvents": [
+        {
+          "id": "r-2026-12-15-01732144-10a7-469b-a601-8e569b672cb3:ac:1797272474374",
+          "roundId": "r-2026-12-15-01732144-10a7-469b-a601-8e569b672cb3",
+          "kind": "first",
+          "at": "2026-12-15 02:21",
+          "atMs": 1797272474374,
+          "date": "2026-12-15",
+          "rt": "58ms (19%)",
+          "mem": "21.8MB (15%)",
+          "rtPct": 19,
+          "memPct": 15,
+          "sec": 929,
+          "hint": "🧠 独立无提示",
+          "lang": "cpp",
+          "codeHash": "7537a24f",
+          "improved": [
+            "rt",
+            "mem"
+          ]
+        }
+      ]
+    }
+  ],
+  "acEvents": [
+    {
+      "id": "r-2026-12-15-01732144-10a7-469b-a601-8e569b672cb3:ac:1797272474374",
+      "roundId": "r-2026-12-15-01732144-10a7-469b-a601-8e569b672cb3",
+      "kind": "first",
+      "at": "2026-12-15 02:21",
+      "atMs": 1797272474374,
+      "date": "2026-12-15",
+      "rt": "58ms (19%)",
+      "mem": "21.8MB (15%)",
+      "rtPct": 19,
+      "memPct": 15,
+      "sec": 929,
+      "hint": "🧠 独立无提示",
+      "lang": "cpp",
+      "codeHash": "7537a24f",
+      "improved": [
+        "rt",
+        "mem"
+      ],
+      "label": "第1刷",
+      "snapshot": "solution-v1-r1-independent.cpp",
+      "codeSha256": "5ec4854f8b25761f"
+    }
+  ]
+}
