@@ -2,7 +2,7 @@
 <!-- generator: tools/build_indexes.py -->
 # 📚 按题型分类刷题索引 (NeetCode 150 & 扩展题库)
 
-- **总计已 AC**: **17** 题 | **NeetCode 150**: **17/150** | **Blind 75**: **0/75**
+- **总计已 AC**: **18** 题 | **NeetCode 150**: **18/150** | **Blind 75**: **0/75**
 - **项目介绍**: [README.md](../README.md) | **总看板**: [dashboard.md](./dashboard.md) | **Blind 75 专属清单**: [blind-75.md](./blind-75.md)
 
 ## Arrays & Hashing (1/9)
@@ -220,7 +220,7 @@
 | ⬜ | 253 | [Meeting Rooms II](https://leetcode.com/problems/meeting-rooms-ii/) | Medium | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 1851 | [Minimum Interval to Include Each Query](https://leetcode.com/problems/minimum-interval-to-include-each-query/) | Hard | `NC 150` | — | — | — |
 
-## Math & Geometry (0/8)
+## Math & Geometry (1/8)
 
 | 状态 | 题号 | 题目名称 | 难度 | 题单标签 | 独立程度 | AC 性能 | 源码与解析 |
 | :---: | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -230,7 +230,7 @@
 | ⬜ | 202 | [Happy Number](https://leetcode.com/problems/happy-number/) | Easy | `NC 150` | — | — | — |
 | ⬜ | 66 | [Plus One](https://leetcode.com/problems/plus-one/) | Easy | `NC 150` | — | — | — |
 | ⬜ | 50 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Medium | `NC 150` | — | — | — |
-| ⬜ | 43 | [Multiply Strings](https://leetcode.com/problems/multiply-strings/) | Medium | `NC 150` | — | — | — |
+| ✅ | 43 | [Multiply Strings](https://leetcode.com/problems/multiply-strings/) | Medium | `NC 150` | 💡 看Tag/思路提示 | 4ms (43%) | [Code](../solutions/0043-multiply-strings/solution-v1-r1-with-hint.cpp) · [详情](../solutions/0043-multiply-strings/README.md) |
 | ⬜ | 2013 | [Detect Squares](https://leetcode.com/problems/detect-squares/) | Medium | `NC 150` | — | — | — |
 
 ## Bit Manipulation (0/7)
