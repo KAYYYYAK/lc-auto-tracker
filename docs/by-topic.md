@@ -178,7 +178,7 @@
 | ⬜ | 152 | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) | Medium | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 139 | [Word Break](https://leetcode.com/problems/word-break/) | Medium | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 300 | [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/) | Medium | `Blind 75` `NC 150` | — | — | — |
-| ✅ | 416 | [Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) | Medium | `NC 150` | 🧠 独立无提示 | 20ms (98%) | [Code](../solutions/0416-partition-equal-subset-sum/solution-v1-r1-independent.cpp) · [详情](../solutions/0416-partition-equal-subset-sum/README.md) |
+| ✅ | 416 | [Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) | Medium | `NC 150` | 🧠 独立无提示 | 60ms (89%) | [Code](../solutions/0416-partition-equal-subset-sum/solution-v2-r1-opt2-independent.cpp) · [详情](../solutions/0416-partition-equal-subset-sum/README.md) |
 
 ## 2-D DP (2/11)
 
