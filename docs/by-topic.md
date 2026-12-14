@@ -2,7 +2,7 @@
 <!-- generator: tools/build_indexes.py -->
 # 📚 按题型分类刷题索引 (NeetCode 150 & 扩展题库)
 
-- **总计已 AC**: **15** 题 | **NeetCode 150**: **15/150** | **Blind 75**: **0/75**
+- **总计已 AC**: **16** 题 | **NeetCode 150**: **16/150** | **Blind 75**: **0/75**
 - **项目介绍**: [README.md](../README.md) | **总看板**: [dashboard.md](./dashboard.md) | **Blind 75 专属清单**: [blind-75.md](./blind-75.md)
 
 ## Arrays & Hashing (1/9)
@@ -120,7 +120,7 @@
 | ⬜ | 355 | [Design Twitter](https://leetcode.com/problems/design-twitter/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 295 | [Find Median from Data Stream](https://leetcode.com/problems/find-median-from-data-stream/) | Hard | `Blind 75` `NC 150` | — | — | — |
 
-## Backtracking (1/9)
+## Backtracking (2/9)
 
 | 状态 | 题号 | 题目名称 | 难度 | 题单标签 | 独立程度 | AC 性能 | 源码与解析 |
 | :---: | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -128,7 +128,7 @@
 | ⬜ | 39 | [Combination Sum](https://leetcode.com/problems/combination-sum/) | Medium | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 46 | [Permutations](https://leetcode.com/problems/permutations/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 90 | [Subsets II](https://leetcode.com/problems/subsets-ii/) | Medium | `NC 150` | — | — | — |
-| ⬜ | 40 | [Combination Sum II](https://leetcode.com/problems/combination-sum-ii/) | Medium | `NC 150` | — | — | — |
+| ✅ | 40 | [Combination Sum II](https://leetcode.com/problems/combination-sum-ii/) | Medium | `NC 150` | 🧠 独立无提示 | 29ms (5%) | [Code](../solutions/0040-combination-sum-ii/solution-v1-r1-independent.cpp) · [详情](../solutions/0040-combination-sum-ii/README.md) |
 | ⬜ | 79 | [Word Search](https://leetcode.com/problems/word-search/) | Medium | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 131 | [Palindrome Partitioning](https://leetcode.com/problems/palindrome-partitioning/) | Medium | `NC 150` | — | — | — |
 | ✅ | 17 | [Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | Medium | `NC 150` | 📖 看题解复现 | 1ms (44%) | [Code](../solutions/0017-letter-combinations-of-a-phone-number/solution-v3-r1-opt2-from-editorial.cpp) · [详情](../solutions/0017-letter-combinations-of-a-phone-number/README.md) |
