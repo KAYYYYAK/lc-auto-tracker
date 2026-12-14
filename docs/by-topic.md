@@ -131,7 +131,7 @@
 | ⬜ | 40 | [Combination Sum II](https://leetcode.com/problems/combination-sum-ii/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 79 | [Word Search](https://leetcode.com/problems/word-search/) | Medium | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 131 | [Palindrome Partitioning](https://leetcode.com/problems/palindrome-partitioning/) | Medium | `NC 150` | — | — | — |
-| ✅ | 17 | [Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | Medium | `NC 150` | 🧠 独立无提示 | 0ms (100%) | [Code](../solutions/0017-letter-combinations-of-a-phone-number/solution-v1-r1-independent.cpp) · [详情](../solutions/0017-letter-combinations-of-a-phone-number/README.md) |
+| ✅ | 17 | [Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | Medium | `NC 150` | 📖 看题解复现 | 0ms (100%) | [Code](../solutions/0017-letter-combinations-of-a-phone-number/solution-v2-r1-opt1-from-editorial.cpp) · [详情](../solutions/0017-letter-combinations-of-a-phone-number/README.md) |
 | ⬜ | 51 | [N-Queens](https://leetcode.com/problems/n-queens/) | Hard | `NC 150` | — | — | — |
 
 ## Graphs (2/13)
