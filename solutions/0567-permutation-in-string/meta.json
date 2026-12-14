@@ -1,0 +1,93 @@
+{
+  "slug": "permutation-in-string",
+  "qid": 567,
+  "title": "Permutation in String",
+  "rounds": [
+    {
+      "roundId": "r-2026-12-13-cdc89e7e-94e3-447a-9479-c01cb225aaee",
+      "date": "2026-12-14",
+      "hint": "🧠 独立无提示",
+      "lang": "cpp",
+      "runs": 16,
+      "ce": 5,
+      "re": 6,
+      "wa": 2,
+      "submits": 4,
+      "sec": 2619,
+      "rt": "0ms (100%)",
+      "mem": "9.8MB (79%)",
+      "hist": [
+        "OK",
+        "RE",
+        "OK",
+        "WA(10/111)",
+        "CE",
+        "OK",
+        "RE",
+        "RE",
+        "RE",
+        "OK",
+        "TLE",
+        "CE",
+        "CE",
+        "OK",
+        "CE",
+        "CE",
+        "RE",
+        "RE",
+        "OK",
+        "AC"
+      ],
+      "rtPct": 100,
+      "memPct": 79,
+      "updatedAt": 1797211872952,
+      "acEvents": [
+        {
+          "id": "r-2026-12-13-cdc89e7e-94e3-447a-9479-c01cb225aaee:ac:1797211872952",
+          "roundId": "r-2026-12-13-cdc89e7e-94e3-447a-9479-c01cb225aaee",
+          "kind": "first",
+          "at": "2026-12-14 09:31",
+          "atMs": 1797211872952,
+          "date": "2026-12-14",
+          "rt": "0ms (100%)",
+          "mem": "9.8MB (79%)",
+          "rtPct": 100,
+          "memPct": 79,
+          "sec": 2584,
+          "hint": "🧠 独立无提示",
+          "lang": "cpp",
+          "codeHash": "84ca297c",
+          "improved": [
+            "rt",
+            "mem"
+          ]
+        }
+      ]
+    }
+  ],
+  "acEvents": [
+    {
+      "id": "r-2026-12-13-cdc89e7e-94e3-447a-9479-c01cb225aaee:ac:1797211872952",
+      "roundId": "r-2026-12-13-cdc89e7e-94e3-447a-9479-c01cb225aaee",
+      "kind": "first",
+      "at": "2026-12-14 09:31",
+      "atMs": 1797211872952,
+      "date": "2026-12-14",
+      "rt": "0ms (100%)",
+      "mem": "9.8MB (79%)",
+      "rtPct": 100,
+      "memPct": 79,
+      "sec": 2584,
+      "hint": "🧠 独立无提示",
+      "lang": "cpp",
+      "codeHash": "84ca297c",
+      "improved": [
+        "rt",
+        "mem"
+      ],
+      "label": "第1刷",
+      "snapshot": "solution-v1-r1-independent.cpp",
+      "codeSha256": "f4cac2411172f56c"
+    }
+  ]
+}
