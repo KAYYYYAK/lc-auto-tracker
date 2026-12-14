@@ -1,0 +1,77 @@
+{
+  "slug": "partition-equal-subset-sum",
+  "qid": 416,
+  "title": "Partition Equal Subset Sum",
+  "rounds": [
+    {
+      "roundId": "r-2026-12-15-9e80e502-c16d-4ffd-ac7a-46c3afe9ced5",
+      "date": "2026-12-15",
+      "hint": "🧠 独立无提示",
+      "lang": "cpp",
+      "runs": 2,
+      "ce": 0,
+      "re": 2,
+      "wa": 0,
+      "submits": 2,
+      "sec": 559,
+      "rt": "20ms (98%)",
+      "mem": "15.5MB (69%)",
+      "hist": [
+        "RE",
+        "OK",
+        "RE",
+        "AC"
+      ],
+      "rtPct": 98,
+      "memPct": 69,
+      "updatedAt": 1797266979254,
+      "acEvents": [
+        {
+          "id": "r-2026-12-15-9e80e502-c16d-4ffd-ac7a-46c3afe9ced5:ac:1797266979254",
+          "roundId": "r-2026-12-15-9e80e502-c16d-4ffd-ac7a-46c3afe9ced5",
+          "kind": "first",
+          "at": "2026-12-15 00:49",
+          "atMs": 1797266979254,
+          "date": "2026-12-15",
+          "rt": "20ms (98%)",
+          "mem": "15.5MB (69%)",
+          "rtPct": 98,
+          "memPct": 69,
+          "sec": 510,
+          "hint": "🧠 独立无提示",
+          "lang": "cpp",
+          "codeHash": "26b6ea84",
+          "improved": [
+            "rt",
+            "mem"
+          ]
+        }
+      ]
+    }
+  ],
+  "acEvents": [
+    {
+      "id": "r-2026-12-15-9e80e502-c16d-4ffd-ac7a-46c3afe9ced5:ac:1797266979254",
+      "roundId": "r-2026-12-15-9e80e502-c16d-4ffd-ac7a-46c3afe9ced5",
+      "kind": "first",
+      "at": "2026-12-15 00:49",
+      "atMs": 1797266979254,
+      "date": "2026-12-15",
+      "rt": "20ms (98%)",
+      "mem": "15.5MB (69%)",
+      "rtPct": 98,
+      "memPct": 69,
+      "sec": 510,
+      "hint": "🧠 独立无提示",
+      "lang": "cpp",
+      "codeHash": "26b6ea84",
+      "improved": [
+        "rt",
+        "mem"
+      ],
+      "label": "第1刷",
+      "snapshot": "solution-v1-r1-independent.cpp",
+      "codeSha256": "8037eb42f43c5c78"
+    }
+  ]
+}
