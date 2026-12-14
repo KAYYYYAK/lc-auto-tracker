@@ -30,7 +30,7 @@
 
 | 题号 | 题目名称 | 所属题型 | 题单 | 独立程度 | 轮次 | 最近日期 | AC 性能 (用时 / 内存) | 代码与评审 |
 | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| 543 | [Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) | Trees | `NC150` | 🧠 独立无提示 | 第1刷 | 2026-12-14 | 0ms (100%) / 23.5MB (96%) | [Code](../solutions/0543-diameter-of-binary-tree/solution-v1-r1-independent.cpp) · [详情](../solutions/0543-diameter-of-binary-tree/README.md) |
+| 543 | [Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) | Trees | `NC150` | 🧠 独立无提示 | 第1刷（+1优化） | 2026-12-14 | 0ms (100%) / 23.8MB (33%) | [Code](../solutions/0543-diameter-of-binary-tree/solution-v2-r1-opt1-independent.cpp) · [详情](../solutions/0543-diameter-of-binary-tree/README.md) |
 | 567 | [Permutation in String](https://leetcode.com/problems/permutation-in-string/) | Sliding Window | `NC150` | 🧠 独立无提示 | 第1刷（+1优化） | 2026-12-14 | 2ms (75%) / 9.8MB (79%) | [Code](../solutions/0567-permutation-in-string/solution-v2-r1-opt1-independent.cpp) · [详情](../solutions/0567-permutation-in-string/README.md) |
 | 621 | [Task Scheduler](https://leetcode.com/problems/task-scheduler/) | Heap / Priority Queue | `NC150` | 📖 看题解复现 | 第1刷（+2优化） | 2026-12-13 | 0ms (100%) / 38.1MB (84%) | [Code](../solutions/0621-task-scheduler/solution-v3-r1-opt2-from-editorial.cpp) · [详情](../solutions/0621-task-scheduler/README.md) |
 | 678 | [Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string/) | Greedy | `NC150` | 📖 看题解复现 | 第1刷（+1优化） | 2026-12-13 | 0ms (100%) / 8MB (75%) | [Code](../solutions/0678-valid-parenthesis-string/solution-v2-r1-opt2-from-editorial.cpp) · [详情](../solutions/0678-valid-parenthesis-string/README.md) |
