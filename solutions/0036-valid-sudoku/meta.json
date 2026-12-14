@@ -6,16 +6,16 @@
     {
       "roundId": "r-2026-12-14-9c140860-9438-43ee-aa0e-b316e4236359",
       "date": "2026-12-14",
-      "hint": "🧠 独立无提示",
+      "hint": "📖 看题解复现",
       "lang": "cpp",
-      "runs": 5,
+      "runs": 6,
       "ce": 3,
       "re": 1,
       "wa": 0,
-      "submits": 3,
-      "sec": 1492,
-      "rt": "1ms (66%)",
-      "mem": "22MB (46%)",
+      "submits": 4,
+      "sec": 1723,
+      "rt": "0ms (100%)",
+      "mem": "21.6MB (89%)",
       "hist": [
         "CE",
         "CE",
@@ -24,11 +24,13 @@
         "OK",
         "AC",
         "AC",
+        "AC",
+        "OK",
         "AC"
       ],
-      "rtPct": 66,
-      "memPct": 46,
-      "updatedAt": 1797263658525,
+      "rtPct": 100,
+      "memPct": 89,
+      "updatedAt": 1797263900972,
       "acEvents": [
         {
           "id": "r-2026-12-14-9c140860-9438-43ee-aa0e-b316e4236359:ac:1797263410822",
@@ -47,6 +49,25 @@
           "codeHash": "05c84304",
           "improved": [
             "rt",
+            "mem"
+          ]
+        },
+        {
+          "id": "r-2026-12-14-9c140860-9438-43ee-aa0e-b316e4236359:ac:1797263900972",
+          "roundId": "r-2026-12-14-9c140860-9438-43ee-aa0e-b316e4236359",
+          "kind": "opt",
+          "at": "2026-12-14 23:58",
+          "atMs": 1797263900972,
+          "date": "2026-12-14",
+          "rt": "0ms (100%)",
+          "mem": "21.6MB (89%)",
+          "rtPct": 100,
+          "memPct": 89,
+          "sec": 1719,
+          "hint": "📖 看题解复现",
+          "lang": "cpp",
+          "codeHash": "a40facad",
+          "improved": [
             "mem"
           ]
         }
@@ -114,6 +135,28 @@
       "label": "第1刷优化2",
       "snapshot": "solution-v2-r1-opt2-independent.cpp",
       "codeSha256": "fdc39648d252169c"
+    },
+    {
+      "id": "r-2026-12-14-9c140860-9438-43ee-aa0e-b316e4236359:ac:1797263900972",
+      "roundId": "r-2026-12-14-9c140860-9438-43ee-aa0e-b316e4236359",
+      "kind": "opt",
+      "at": "2026-12-14 23:58",
+      "atMs": 1797263900972,
+      "date": "2026-12-14",
+      "rt": "0ms (100%)",
+      "mem": "21.6MB (89%)",
+      "rtPct": 100,
+      "memPct": 89,
+      "sec": 1719,
+      "hint": "📖 看题解复现",
+      "lang": "cpp",
+      "codeHash": "a40facad",
+      "improved": [
+        "mem"
+      ],
+      "label": "第1刷优化3",
+      "snapshot": "solution-v3-r1-opt3-from-editorial.cpp",
+      "codeSha256": "9d855c036537f5c4"
     }
   ]
 }
