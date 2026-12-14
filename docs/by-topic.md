@@ -128,7 +128,7 @@
 | ⬜ | 39 | [Combination Sum](https://leetcode.com/problems/combination-sum/) | Medium | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 46 | [Permutations](https://leetcode.com/problems/permutations/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 90 | [Subsets II](https://leetcode.com/problems/subsets-ii/) | Medium | `NC 150` | — | — | — |
-| ✅ | 40 | [Combination Sum II](https://leetcode.com/problems/combination-sum-ii/) | Medium | `NC 150` | 🧠 独立无提示 | 29ms (5%) | [Code](../solutions/0040-combination-sum-ii/solution-v1-r1-independent.cpp) · [详情](../solutions/0040-combination-sum-ii/README.md) |
+| ✅ | 40 | [Combination Sum II](https://leetcode.com/problems/combination-sum-ii/) | Medium | `NC 150` | 🧠 独立无提示 | 0ms (100%) | [Code](../solutions/0040-combination-sum-ii/solution-v2-r1-opt1-independent.cpp) · [详情](../solutions/0040-combination-sum-ii/README.md) |
 | ⬜ | 79 | [Word Search](https://leetcode.com/problems/word-search/) | Medium | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 131 | [Palindrome Partitioning](https://leetcode.com/problems/palindrome-partitioning/) | Medium | `NC 150` | — | — | — |
 | ✅ | 17 | [Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | Medium | `NC 150` | 📖 看题解复现 | 1ms (44%) | [Code](../solutions/0017-letter-combinations-of-a-phone-number/solution-v3-r1-opt2-from-editorial.cpp) · [详情](../solutions/0017-letter-combinations-of-a-phone-number/README.md) |
