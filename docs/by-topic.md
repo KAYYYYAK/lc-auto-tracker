@@ -187,7 +187,7 @@
 | ⬜ | 62 | [Unique Paths](https://leetcode.com/problems/unique-paths/) | Medium | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 1143 | [Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/) | Medium | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 309 | [Best Time to Buy and Sell Stock with Cooldown](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/) | Medium | `NC 150` | — | — | — |
-| ✅ | 518 | [Coin Change II](https://leetcode.com/problems/coin-change-ii/) | Medium | `NC 150` | 📖 看题解复现 | 5ms (90%) | [Code](../solutions/0518-coin-change-ii/solution-v1-r1-with-hint.cpp) · [详情](../solutions/0518-coin-change-ii/README.md) |
+| ✅ | 518 | [Coin Change II](https://leetcode.com/problems/coin-change-ii/) | Medium | `NC 150` | 📖 看题解复现 | 3ms (99%) | [Code](../solutions/0518-coin-change-ii/solution-v2-r1-opt1-from-editorial.cpp) · [详情](../solutions/0518-coin-change-ii/README.md) |
 | ⬜ | 494 | [Target Sum](https://leetcode.com/problems/target-sum/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 97 | [Interleaving String](https://leetcode.com/problems/interleaving-string/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 329 | [Longest Increasing Path in a Matrix](https://leetcode.com/problems/longest-increasing-path-in-a-matrix/) | Hard | `NC 150` | — | — | — |
