@@ -2,7 +2,7 @@
 <!-- generator: tools/build_indexes.py -->
 # 📚 按题型分类刷题索引 (NeetCode 150 & 扩展题库)
 
-- **总计已 AC**: **18** 题 | **NeetCode 150**: **18/150** | **Blind 75**: **0/75**
+- **总计已 AC**: **19** 题 | **NeetCode 150**: **19/150** | **Blind 75**: **0/75**
 - **项目介绍**: [README.md](../README.md) | **总看板**: [dashboard.md](./dashboard.md) | **Blind 75 专属清单**: [blind-75.md](./blind-75.md)
 
 ## Arrays & Hashing (1/9)
@@ -196,13 +196,13 @@
 | ⬜ | 312 | [Burst Balloons](https://leetcode.com/problems/burst-balloons/) | Hard | `NC 150` | — | — | — |
 | ⬜ | 10 | [Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) | Hard | `NC 150` | — | — | — |
 
-## Greedy (1/8)
+## Greedy (2/8)
 
 | 状态 | 题号 | 题目名称 | 难度 | 题单标签 | 独立程度 | AC 性能 | 源码与解析 |
 | :---: | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
 | ⬜ | 53 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Medium | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 55 | [Jump Game](https://leetcode.com/problems/jump-game/) | Medium | `Blind 75` `NC 150` | — | — | — |
-| ⬜ | 45 | [Jump Game II](https://leetcode.com/problems/jump-game-ii/) | Medium | `NC 150` | — | — | — |
+| ✅ | 45 | [Jump Game II](https://leetcode.com/problems/jump-game-ii/) | Medium | `NC 150` | 🧠 独立无提示 | 58ms (19%) | [Code](../solutions/0045-jump-game-ii/solution-v1-r1-independent.cpp) · [详情](../solutions/0045-jump-game-ii/README.md) |
 | ⬜ | 134 | [Gas Station](https://leetcode.com/problems/gas-station/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 846 | [Hand of Straights](https://leetcode.com/problems/hand-of-straights/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 1899 | [Merge Triplets to Form Target Triplet](https://leetcode.com/problems/merge-triplets-to-form-target-triplet/) | Medium | `NC 150` | — | — | — |
