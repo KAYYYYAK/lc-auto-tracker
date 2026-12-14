@@ -36,7 +36,7 @@
 | ⬜ | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 424 | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | Medium | `Blind 75` `NC 150` | — | — | — |
-| ✅ | 567 | [Permutation in String](https://leetcode.com/problems/permutation-in-string/) | Medium | `NC 150` | 🧠 独立无提示 | 0ms (100%) | [Code](../solutions/0567-permutation-in-string/solution-v1-r1-independent.cpp) · [详情](../solutions/0567-permutation-in-string/README.md) |
+| ✅ | 567 | [Permutation in String](https://leetcode.com/problems/permutation-in-string/) | Medium | `NC 150` | 🧠 独立无提示 | 2ms (75%) | [Code](../solutions/0567-permutation-in-string/solution-v2-r1-opt1-independent.cpp) · [详情](../solutions/0567-permutation-in-string/README.md) |
 | ⬜ | 76 | [Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/) | Hard | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 239 | [Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) | Hard | `NC 150` | — | — | — |
 
