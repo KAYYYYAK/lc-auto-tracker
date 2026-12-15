@@ -1,0 +1,82 @@
+{
+  "slug": "permutations",
+  "qid": 46,
+  "title": "Permutations",
+  "rounds": [
+    {
+      "roundId": "r-2026-12-15-9e95f05f-b085-4f04-a67c-956f35a392fd",
+      "date": "2026-12-15",
+      "hint": "🧠 独立无提示",
+      "lang": "cpp",
+      "runs": 8,
+      "ce": 5,
+      "re": 1,
+      "wa": 0,
+      "submits": 1,
+      "sec": 1316,
+      "rt": "0ms (100%)",
+      "mem": "10.2MB (99%)",
+      "hist": [
+        "CE",
+        "CE",
+        "CE",
+        "CE",
+        "CE",
+        "OK",
+        "RE",
+        "OK",
+        "AC"
+      ],
+      "rtPct": 100,
+      "memPct": 99,
+      "updatedAt": 1797306832671,
+      "acEvents": [
+        {
+          "id": "r-2026-12-15-9e95f05f-b085-4f04-a67c-956f35a392fd:ac:1797306832671",
+          "roundId": "r-2026-12-15-9e95f05f-b085-4f04-a67c-956f35a392fd",
+          "kind": "first",
+          "at": "2026-12-15 11:53",
+          "atMs": 1797306832671,
+          "date": "2026-12-15",
+          "rt": "0ms (100%)",
+          "mem": "10.2MB (99%)",
+          "rtPct": 100,
+          "memPct": 99,
+          "sec": 1268,
+          "hint": "🧠 独立无提示",
+          "lang": "cpp",
+          "codeHash": "5a635767",
+          "improved": [
+            "rt",
+            "mem"
+          ]
+        }
+      ]
+    }
+  ],
+  "acEvents": [
+    {
+      "id": "r-2026-12-15-9e95f05f-b085-4f04-a67c-956f35a392fd:ac:1797306832671",
+      "roundId": "r-2026-12-15-9e95f05f-b085-4f04-a67c-956f35a392fd",
+      "kind": "first",
+      "at": "2026-12-15 11:53",
+      "atMs": 1797306832671,
+      "date": "2026-12-15",
+      "rt": "0ms (100%)",
+      "mem": "10.2MB (99%)",
+      "rtPct": 100,
+      "memPct": 99,
+      "sec": 1268,
+      "hint": "🧠 独立无提示",
+      "lang": "cpp",
+      "codeHash": "5a635767",
+      "improved": [
+        "rt",
+        "mem"
+      ],
+      "label": "第1刷",
+      "snapshot": "solution-v1-r1-independent.cpp",
+      "codeSha256": "87ef638225a03bec"
+    }
+  ]
+}
