@@ -1,0 +1,51 @@
+{
+  "slug": "powx-n",
+  "qid": 50,
+  "title": "Pow(x, n)",
+  "rounds": [
+    {
+      "roundId": "r-2026-12-15-07b61fb1-5e64-4eca-af72-1bd88eef9db5",
+      "date": "2026-12-15",
+      "hint": "💡 看Tag/思路提示",
+      "lang": "cpp",
+      "runs": 23,
+      "ce": 1,
+      "re": 2,
+      "wa": 6,
+      "submits": 5,
+      "sec": 2459,
+      "rt": "-",
+      "mem": "-",
+      "hist": [
+        "OK",
+        "TLE",
+        "CE",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "TLE",
+        "TLE",
+        "TLE",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "OK",
+        "RE",
+        "OK",
+        "RE",
+        "OK",
+        "WA(195/309)",
+        "OK",
+        "WA(307/309)"
+      ],
+      "updatedAt": 1797311051793
+    }
+  ]
+}
