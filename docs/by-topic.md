@@ -2,10 +2,10 @@
 <!-- generator: tools/build_indexes.py -->
 # 📚 按题型分类刷题索引 (NeetCode 150 & 扩展题库)
 
-- **总计已 AC**: **21** 题 | **NeetCode 150**: **21/150** | **Blind 75**: **0/75**
+- **总计已 AC**: **1** 题 | **NeetCode 150**: **0/150** | **Blind 75**: **0/75**
 - **项目介绍**: [README.md](../README.md) | **总看板**: [dashboard.md](./dashboard.md) | **Blind 75 专属清单**: [blind-75.md](./blind-75.md)
 
-## Arrays & Hashing (1/9)
+## Arrays & Hashing (0/9)
 
 | 状态 | 题号 | 题目名称 | 难度 | 题单标签 | 独立程度 | AC 性能 | 源码与解析 |
 | :---: | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -16,7 +16,7 @@
 | ⬜ | 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 271 | [Encode and Decode Strings](https://leetcode.com/problems/encode-and-decode-strings/) | Medium | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | `Blind 75` `NC 150` | — | — | — |
-| ✅ | 36 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | Medium | `NC 150` | 📖 看题解复现 | 0ms (100%) | [Code](../solutions/0036-valid-sudoku/solution-v3-r1-opt3-from-editorial.cpp) · [详情](../solutions/0036-valid-sudoku/README.md) |
+| ⬜ | 36 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | `Blind 75` `NC 150` | — | — | — |
 
 ## Two Pointers (0/5)
@@ -29,34 +29,34 @@
 | ⬜ | 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 42 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Hard | `NC 150` | — | — | — |
 
-## Sliding Window (1/6)
+## Sliding Window (0/6)
 
 | 状态 | 题号 | 题目名称 | 难度 | 题单标签 | 独立程度 | AC 性能 | 源码与解析 |
 | :---: | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
 | ⬜ | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 424 | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | Medium | `Blind 75` `NC 150` | — | — | — |
-| ✅ | 567 | [Permutation in String](https://leetcode.com/problems/permutation-in-string/) | Medium | `NC 150` | 🧠 独立无提示 | 2ms (75%) | [Code](../solutions/0567-permutation-in-string/solution-v2-r1-opt1-independent.cpp) · [详情](../solutions/0567-permutation-in-string/README.md) |
+| ⬜ | 567 | [Permutation in String](https://leetcode.com/problems/permutation-in-string/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 76 | [Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/) | Hard | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 239 | [Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) | Hard | `NC 150` | — | — | — |
 
-## Stack (2/7)
+## Stack (0/7)
 
 | 状态 | 题号 | 题目名称 | 难度 | 题单标签 | 独立程度 | AC 性能 | 源码与解析 |
 | :---: | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
 | ⬜ | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 155 | [Min Stack](https://leetcode.com/problems/min-stack/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 150 | [Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/) | Medium | `NC 150` | — | — | — |
-| ✅ | 22 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Medium | `NC 150` | 🧠 独立无提示 | 3ms (89%) | [Code](../solutions/0022-generate-parentheses/solution-v3-r1-opt3-independent.cpp) · [详情](../solutions/0022-generate-parentheses/README.md) |
-| ✅ | 739 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Medium | `NC 150` | 🧠 独立无提示 | 12ms (97%) | [Code](../solutions/0739-daily-temperatures/solution-v1-r1-independent.cpp) · [详情](../solutions/0739-daily-temperatures/README.md) |
+| ⬜ | 22 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | Medium | `NC 150` | — | — | — |
+| ⬜ | 739 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 853 | [Car Fleet](https://leetcode.com/problems/car-fleet/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 84 | [Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) | Hard | `NC 150` | — | — | — |
 
-## Binary Search (1/7)
+## Binary Search (0/7)
 
 | 状态 | 题号 | 题目名称 | 难度 | 题单标签 | 独立程度 | AC 性能 | 源码与解析 |
 | :---: | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
-| ✅ | 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Easy | `NC 150` | 🧠 独立无提示 | 0ms (100%) | [Code](../solutions/0704-binary-search/solution-v1-r1-independent.cpp) · [详情](../solutions/0704-binary-search/README.md) |
+| ⬜ | 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Easy | `NC 150` | — | — | — |
 | ⬜ | 74 | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 875 | [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 153 | [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | Medium | `Blind 75` `NC 150` | — | — | — |
@@ -80,13 +80,13 @@
 | ⬜ | 23 | [Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | Hard | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 25 | [Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | Hard | `NC 150` | — | — | — |
 
-## Trees (1/15)
+## Trees (0/15)
 
 | 状态 | 题号 | 题目名称 | 难度 | 题单标签 | 独立程度 | AC 性能 | 源码与解析 |
 | :---: | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
 | ⬜ | 226 | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | Easy | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 104 | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | Easy | `Blind 75` `NC 150` | — | — | — |
-| ✅ | 543 | [Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) | Easy | `NC 150` | 🧠 独立无提示 | 0ms (100%) | [Code](../solutions/0543-diameter-of-binary-tree/solution-v2-r1-opt1-independent.cpp) · [详情](../solutions/0543-diameter-of-binary-tree/README.md) |
+| ⬜ | 543 | [Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) | Easy | `NC 150` | — | — | — |
 | ⬜ | 110 | [Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/) | Easy | `NC 150` | — | — | — |
 | ⬜ | 100 | [Same Tree](https://leetcode.com/problems/same-tree/) | Easy | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 572 | [Subtree of Another Tree](https://leetcode.com/problems/subtree-of-another-tree/) | Easy | `Blind 75` `NC 150` | — | — | — |
@@ -108,38 +108,38 @@
 | ⬜ | 211 | [Design Add and Search Words Data Structure](https://leetcode.com/problems/design-add-and-search-words-data-structure/) | Medium | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 212 | [Word Search II](https://leetcode.com/problems/word-search-ii/) | Hard | `Blind 75` `NC 150` | — | — | — |
 
-## Heap / Priority Queue (2/7)
+## Heap / Priority Queue (0/7)
 
 | 状态 | 题号 | 题目名称 | 难度 | 题单标签 | 独立程度 | AC 性能 | 源码与解析 |
 | :---: | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
-| ✅ | 703 | [Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/) | Easy | `NC 150` | 🧠 独立无提示 | 18ms (79%) | [Code](../solutions/0703-kth-largest-element-in-a-stream/solution-v2-r1-opt1-independent.cpp) · [详情](../solutions/0703-kth-largest-element-in-a-stream/README.md) |
+| ⬜ | 703 | [Kth Largest Element in a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/) | Easy | `NC 150` | — | — | — |
 | ⬜ | 1046 | [Last Stone Weight](https://leetcode.com/problems/last-stone-weight/) | Easy | `NC 150` | — | — | — |
 | ⬜ | 973 | [K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 215 | [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | Medium | `NC 150` | — | — | — |
-| ✅ | 621 | [Task Scheduler](https://leetcode.com/problems/task-scheduler/) | Medium | `NC 150` | 📖 看题解复现 | 0ms (100%) | [Code](../solutions/0621-task-scheduler/solution-v3-r1-opt2-from-editorial.cpp) · [详情](../solutions/0621-task-scheduler/README.md) |
+| ⬜ | 621 | [Task Scheduler](https://leetcode.com/problems/task-scheduler/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 355 | [Design Twitter](https://leetcode.com/problems/design-twitter/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 295 | [Find Median from Data Stream](https://leetcode.com/problems/find-median-from-data-stream/) | Hard | `Blind 75` `NC 150` | — | — | — |
 
-## Backtracking (3/9)
+## Backtracking (0/9)
 
 | 状态 | 题号 | 题目名称 | 难度 | 题单标签 | 独立程度 | AC 性能 | 源码与解析 |
 | :---: | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
 | ⬜ | 78 | [Subsets](https://leetcode.com/problems/subsets/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 39 | [Combination Sum](https://leetcode.com/problems/combination-sum/) | Medium | `Blind 75` `NC 150` | — | — | — |
-| ✅ | 46 | [Permutations](https://leetcode.com/problems/permutations/) | Medium | `NC 150` | 🧠 独立无提示 | 0ms (100%) | [Code](../solutions/0046-permutations/solution-v3-r1-opt2-independent.cpp) · [详情](../solutions/0046-permutations/README.md) |
+| ⬜ | 46 | [Permutations](https://leetcode.com/problems/permutations/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 90 | [Subsets II](https://leetcode.com/problems/subsets-ii/) | Medium | `NC 150` | — | — | — |
-| ✅ | 40 | [Combination Sum II](https://leetcode.com/problems/combination-sum-ii/) | Medium | `NC 150` | 🧠 独立无提示 | 0ms (100%) | [Code](../solutions/0040-combination-sum-ii/solution-v2-r1-opt1-independent.cpp) · [详情](../solutions/0040-combination-sum-ii/README.md) |
+| ⬜ | 40 | [Combination Sum II](https://leetcode.com/problems/combination-sum-ii/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 79 | [Word Search](https://leetcode.com/problems/word-search/) | Medium | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 131 | [Palindrome Partitioning](https://leetcode.com/problems/palindrome-partitioning/) | Medium | `NC 150` | — | — | — |
-| ✅ | 17 | [Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | Medium | `NC 150` | 📖 看题解复现 | 1ms (44%) | [Code](../solutions/0017-letter-combinations-of-a-phone-number/solution-v3-r1-opt2-from-editorial.cpp) · [详情](../solutions/0017-letter-combinations-of-a-phone-number/README.md) |
+| ⬜ | 17 | [Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 51 | [N-Queens](https://leetcode.com/problems/n-queens/) | Hard | `NC 150` | — | — | — |
 
-## Graphs (2/13)
+## Graphs (0/13)
 
 | 状态 | 题号 | 题目名称 | 难度 | 题单标签 | 独立程度 | AC 性能 | 源码与解析 |
 | :---: | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
 | ⬜ | 200 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | Medium | `Blind 75` `NC 150` | — | — | — |
-| ✅ | 695 | [Max Area of Island](https://leetcode.com/problems/max-area-of-island/) | Medium | `NC 150` | 🧠 独立无提示 | 1ms (86%) | [Code](../solutions/0695-max-area-of-island/solution-v2-r1-opt3-independent.cpp) · [详情](../solutions/0695-max-area-of-island/README.md) |
+| ⬜ | 695 | [Max Area of Island](https://leetcode.com/problems/max-area-of-island/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 133 | [Clone Graph](https://leetcode.com/problems/clone-graph/) | Medium | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 286 | [Walls and Gates](https://leetcode.com/problems/walls-and-gates/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 994 | [Rotting Oranges](https://leetcode.com/problems/rotting-oranges/) | Medium | `NC 150` | — | — | — |
@@ -149,7 +149,7 @@
 | ⬜ | 210 | [Course Schedule II](https://leetcode.com/problems/course-schedule-ii/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 261 | [Graph Valid Tree](https://leetcode.com/problems/graph-valid-tree/) | Medium | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 323 | [Number of Connected Components in an Undirected Graph](https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/) | Medium | `Blind 75` `NC 150` | — | — | — |
-| ✅ | 684 | [Redundant Connection](https://leetcode.com/problems/redundant-connection/) | Medium | `NC 150` | 📖 看题解复现 | 0ms (100%) | [Code](../solutions/0684-redundant-connection/solution-v2-r1-opt2-from-editorial.cpp) · [详情](../solutions/0684-redundant-connection/README.md) |
+| ⬜ | 684 | [Redundant Connection](https://leetcode.com/problems/redundant-connection/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 127 | [Word Ladder](https://leetcode.com/problems/word-ladder/) | Hard | `NC 150` | — | — | — |
 
 ## Advanced Graphs (0/6)
@@ -163,12 +163,12 @@
 | ⬜ | 269 | [Alien Dictionary](https://leetcode.com/problems/alien-dictionary/) | Hard | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 787 | [Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/) | Medium | `NC 150` | — | — | — |
 
-## 1-D DP (2/12)
+## 1-D DP (0/12)
 
 | 状态 | 题号 | 题目名称 | 难度 | 题单标签 | 独立程度 | AC 性能 | 源码与解析 |
 | :---: | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
 | ⬜ | 70 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | Easy | `Blind 75` `NC 150` | — | — | — |
-| ✅ | 746 | [Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs/) | Easy | `NC 150` | 🧠 独立无提示 | 0ms (100%) | [Code](../solutions/0746-min-cost-climbing-stairs/solution-v1-r1-independent.cpp) · [详情](../solutions/0746-min-cost-climbing-stairs/README.md) |
+| ⬜ | 746 | [Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs/) | Easy | `NC 150` | — | — | — |
 | ⬜ | 198 | [House Robber](https://leetcode.com/problems/house-robber/) | Medium | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 213 | [House Robber II](https://leetcode.com/problems/house-robber-ii/) | Medium | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 5 | [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | Medium | `Blind 75` `NC 150` | — | — | — |
@@ -178,17 +178,17 @@
 | ⬜ | 152 | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) | Medium | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 139 | [Word Break](https://leetcode.com/problems/word-break/) | Medium | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 300 | [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/) | Medium | `Blind 75` `NC 150` | — | — | — |
-| ✅ | 416 | [Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) | Medium | `NC 150` | 🧠 独立无提示 | 60ms (89%) | [Code](../solutions/0416-partition-equal-subset-sum/solution-v2-r1-opt2-independent.cpp) · [详情](../solutions/0416-partition-equal-subset-sum/README.md) |
+| ⬜ | 416 | [Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/) | Medium | `NC 150` | — | — | — |
 
-## 2-D DP (2/11)
+## 2-D DP (0/11)
 
 | 状态 | 题号 | 题目名称 | 难度 | 题单标签 | 独立程度 | AC 性能 | 源码与解析 |
 | :---: | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
 | ⬜ | 62 | [Unique Paths](https://leetcode.com/problems/unique-paths/) | Medium | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 1143 | [Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/) | Medium | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 309 | [Best Time to Buy and Sell Stock with Cooldown](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/) | Medium | `NC 150` | — | — | — |
-| ✅ | 518 | [Coin Change II](https://leetcode.com/problems/coin-change-ii/) | Medium | `NC 150` | 📖 看题解复现 | 3ms (99%) | [Code](../solutions/0518-coin-change-ii/solution-v2-r1-opt1-from-editorial.cpp) · [详情](../solutions/0518-coin-change-ii/README.md) |
-| ✅ | 494 | [Target Sum](https://leetcode.com/problems/target-sum/) | Medium | `NC 150` | 📖 看题解复现 | 0ms (100%) | [Code](../solutions/0494-target-sum/solution-v1-r1-from-editorial.cpp) · [详情](../solutions/0494-target-sum/README.md) |
+| ⬜ | 518 | [Coin Change II](https://leetcode.com/problems/coin-change-ii/) | Medium | `NC 150` | — | — | — |
+| ⬜ | 494 | [Target Sum](https://leetcode.com/problems/target-sum/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 97 | [Interleaving String](https://leetcode.com/problems/interleaving-string/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 329 | [Longest Increasing Path in a Matrix](https://leetcode.com/problems/longest-increasing-path-in-a-matrix/) | Hard | `NC 150` | — | — | — |
 | ⬜ | 115 | [Distinct Subsequences](https://leetcode.com/problems/distinct-subsequences/) | Hard | `NC 150` | — | — | — |
@@ -196,18 +196,18 @@
 | ⬜ | 312 | [Burst Balloons](https://leetcode.com/problems/burst-balloons/) | Hard | `NC 150` | — | — | — |
 | ⬜ | 10 | [Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) | Hard | `NC 150` | — | — | — |
 
-## Greedy (2/8)
+## Greedy (0/8)
 
 | 状态 | 题号 | 题目名称 | 难度 | 题单标签 | 独立程度 | AC 性能 | 源码与解析 |
 | :---: | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
 | ⬜ | 53 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Medium | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 55 | [Jump Game](https://leetcode.com/problems/jump-game/) | Medium | `Blind 75` `NC 150` | — | — | — |
-| ✅ | 45 | [Jump Game II](https://leetcode.com/problems/jump-game-ii/) | Medium | `NC 150` | 💡 看Tag/思路提示 | 0ms (100%) | [Code](../solutions/0045-jump-game-ii/solution-v2-r1-opt2-with-hint.cpp) · [详情](../solutions/0045-jump-game-ii/README.md) |
+| ⬜ | 45 | [Jump Game II](https://leetcode.com/problems/jump-game-ii/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 134 | [Gas Station](https://leetcode.com/problems/gas-station/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 846 | [Hand of Straights](https://leetcode.com/problems/hand-of-straights/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 1899 | [Merge Triplets to Form Target Triplet](https://leetcode.com/problems/merge-triplets-to-form-target-triplet/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 763 | [Partition Labels](https://leetcode.com/problems/partition-labels/) | Medium | `NC 150` | — | — | — |
-| ✅ | 678 | [Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string/) | Medium | `NC 150` | 📖 看题解复现 | 0ms (100%) | [Code](../solutions/0678-valid-parenthesis-string/solution-v2-r1-opt2-from-editorial.cpp) · [详情](../solutions/0678-valid-parenthesis-string/README.md) |
+| ⬜ | 678 | [Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string/) | Medium | `NC 150` | — | — | — |
 
 ## Intervals (0/6)
 
@@ -220,7 +220,7 @@
 | ⬜ | 253 | [Meeting Rooms II](https://leetcode.com/problems/meeting-rooms-ii/) | Medium | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 1851 | [Minimum Interval to Include Each Query](https://leetcode.com/problems/minimum-interval-to-include-each-query/) | Hard | `NC 150` | — | — | — |
 
-## Math & Geometry (2/8)
+## Math & Geometry (0/8)
 
 | 状态 | 题号 | 题目名称 | 难度 | 题单标签 | 独立程度 | AC 性能 | 源码与解析 |
 | :---: | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -229,8 +229,8 @@
 | ⬜ | 73 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) | Medium | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 202 | [Happy Number](https://leetcode.com/problems/happy-number/) | Easy | `NC 150` | — | — | — |
 | ⬜ | 66 | [Plus One](https://leetcode.com/problems/plus-one/) | Easy | `NC 150` | — | — | — |
-| ✅ | 50 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Medium | `NC 150` | 📖 看题解复现 | 0ms (100%) | [Code](../solutions/0050-powx-n/solution-v1-r1-opt1-from-editorial.cpp) · [详情](../solutions/0050-powx-n/README.md) |
-| ✅ | 43 | [Multiply Strings](https://leetcode.com/problems/multiply-strings/) | Medium | `NC 150` | 💡 看Tag/思路提示 | 4ms (43%) | [Code](../solutions/0043-multiply-strings/solution-v2-r1-opt1-with-hint.cpp) · [详情](../solutions/0043-multiply-strings/README.md) |
+| ⬜ | 50 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Medium | `NC 150` | — | — | — |
+| ⬜ | 43 | [Multiply Strings](https://leetcode.com/problems/multiply-strings/) | Medium | `NC 150` | — | — | — |
 | ⬜ | 2013 | [Detect Squares](https://leetcode.com/problems/detect-squares/) | Medium | `NC 150` | — | — | — |
 
 ## Bit Manipulation (0/7)
@@ -244,3 +244,9 @@
 | ⬜ | 268 | [Missing Number](https://leetcode.com/problems/missing-number/) | Easy | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 371 | [Sum of Two Integers](https://leetcode.com/problems/sum-of-two-integers/) | Medium | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 7 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Medium | `NC 150` | — | — | — |
+
+## Extra / Company High-Frequency (1)
+
+| 状态 | 题号 | 题目名称 | 独立程度 | AC 性能 | 源码与解析 |
+| :---: | :---: | :--- | :---: | :---: | :---: |
+| ✅ | 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | 🧠 独立无提示 | 14ms (78%) | [Code](../solutions/0009-palindrome-number/solution-v2-r1-opt1-independent.java) · [详情](../solutions/0009-palindrome-number/README.md) |
