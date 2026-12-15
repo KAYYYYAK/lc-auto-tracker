@@ -229,7 +229,7 @@
 | ⬜ | 73 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) | Medium | `Blind 75` `NC 150` | — | — | — |
 | ⬜ | 202 | [Happy Number](https://leetcode.com/problems/happy-number/) | Easy | `NC 150` | — | — | — |
 | ⬜ | 66 | [Plus One](https://leetcode.com/problems/plus-one/) | Easy | `NC 150` | — | — | — |
-| ✅ | 50 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Medium | `NC 150` | 💡 看Tag/思路提示 | - | [详情](../solutions/0050-powx-n/README.md) |
+| ✅ | 50 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Medium | `NC 150` | 📖 看题解复现 | 0ms (100%) | [Code](../solutions/0050-powx-n/solution-v1-r1-opt1-from-editorial.cpp) · [详情](../solutions/0050-powx-n/README.md) |
 | ✅ | 43 | [Multiply Strings](https://leetcode.com/problems/multiply-strings/) | Medium | `NC 150` | 💡 看Tag/思路提示 | 4ms (43%) | [Code](../solutions/0043-multiply-strings/solution-v2-r1-opt1-with-hint.cpp) · [详情](../solutions/0043-multiply-strings/README.md) |
 | ⬜ | 2013 | [Detect Squares](https://leetcode.com/problems/detect-squares/) | Medium | `NC 150` | — | — | — |
 
